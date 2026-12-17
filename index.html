@@ -1,36 +1,50 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="zh-CN" data-theme="auto"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>白嫖巡查 · 免费福利实测库</title>
 <meta name="description" content="每日巡查免费 API、服务器、域名、住宅代理等福利，标注额度、领取条件与实测结论。">
+<script>(function(){try{var t=localStorage.getItem('freebie-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})()</script>
 <style>
-:root{--bg:#0f1115;--card:#1a1d24;--tx:#e8eaf0;--mut:#9aa3b2;--ac:#4ade80;--warn:#fbbf24;--end:#f87171;--bd:#2a2e38}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
-.wrap{max-width:960px;margin:0 auto;padding:24px 16px 60px}
-h1{font-size:26px;margin:8px 0 4px}.sub{color:var(--mut);margin-bottom:18px}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-input,select{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:9px 12px;font-size:14px}
-input{flex:1;min-width:180px}
-.chip{border:1px solid var(--bd);background:var(--card);color:var(--mut);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:13px}
-.chip.on{color:#0f1115;background:var(--ac);border-color:var(--ac);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
+:root{color-scheme:light dark;--bg:#fff8ec;--bg2:#ffedd5;--card:rgba(255,255,255,.78);--card-solid:#fffdf8;--tx:#292018;--mut:#6b5d4f;--ac:#b45309;--ac2:#ea580c;--on-ac:#fff;--warn:#92400e;--end:#b91c1c;--ok:#15803d;--bd:rgba(180,83,9,.22);--link:#9a3412;--glow:rgba(245,158,11,.35);--grid:rgba(217,119,6,.09);--shadow:0 8px 30px rgba(146,64,14,.12)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120d0a;--bg2:#1c1108;--card:rgba(38,26,18,.72);--card-solid:#20150e;--tx:#fdeeda;--mut:#c4a88f;--ac:#f59e0b;--ac2:#fb923c;--on-ac:#1c1005;--warn:#fbbf24;--end:#f87171;--ok:#4ade80;--bd:rgba(245,158,11,.28);--link:#fdba74;--glow:rgba(245,158,11,.45);--grid:rgba(245,158,11,.07);--shadow:0 8px 32px rgba(0,0,0,.45)}}
+:root[data-theme="dark"]{--bg:#120d0a;--bg2:#1c1108;--card:rgba(38,26,18,.72);--card-solid:#20150e;--tx:#fdeeda;--mut:#c4a88f;--ac:#f59e0b;--ac2:#fb923c;--on-ac:#1c1005;--warn:#fbbf24;--end:#f87171;--ok:#4ade80;--bd:rgba(245,158,11,.28);--link:#fdba74;--glow:rgba(245,158,11,.45);--grid:rgba(245,158,11,.07);--shadow:0 8px 32px rgba(0,0,0,.45)}
+*{box-sizing:border-box}body{margin:0;color:var(--tx);font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(900px 500px at 85% -10%,var(--glow),transparent 60%),radial-gradient(700px 420px at -10% 20%,var(--glow),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2));min-height:100vh;transition:background.3s,color.3s}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
+.wrap{position:relative;max-width:1020px;margin:0 auto;padding:28px 16px 60px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+h1{font-size:28px;margin:8px 0 4px;letter-spacing:.02em;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);margin-bottom:18px}
+.theme{display:flex;gap:6px;background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:4px;backdrop-filter:blur(12px)}
+.theme button{border:0;background:transparent;color:var(--mut);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:13px;min-height:36px}
+.theme button.on{background:linear-gradient(90deg,var(--ac),var(--ac2));color:var(--on-ac);font-weight:700;box-shadow:0 0 16px var(--glow)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+input,select{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;font-size:14px;backdrop-filter:blur(12px)}
+input{flex:1;min-width:180px}input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--mut);border-radius:999px;padding:7px 15px;cursor:pointer;font-size:13px;min-height:38px;backdrop-filter:blur(12px)}
+.chip.on{color:var(--on-ac);background:linear-gradient(90deg,var(--ac),var(--ac2));border-color:transparent;font-weight:700;box-shadow:0 0 16px var(--glow)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;backdrop-filter:blur(14px);box-shadow:var(--shadow);transition:transform.18s,border-color.18s}
+.card:hover{transform:translateY(-3px);border-color:var(--ac)}
 .card h3{margin:0 0 6px;font-size:16px}
 .meta{color:var(--mut);font-size:12px;margin-bottom:8px}
-.q{font-size:13px;color:#c9d1de;word-break:break-word}
-.st{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
-.ok{color:var(--ac);border:1px solid var(--ac)}.wait{color:var(--warn);border:1px solid var(--warn)}.end{color:var(--end);border:1px solid var(--end)}
-a{color:#7dd3fc;text-decoration:none;font-size:13px}a:hover{text-decoration:underline}
+.q{font-size:13px;word-break:break-word;opacity:.92}
+.st{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.ok{color:var(--ok);border:1px solid var(--ok)}.wait{color:var(--warn);border:1px solid var(--warn)}.end{color:var(--end);border:1px solid var(--end)}
+a{color:var(--link);text-decoration:none;font-size:13px;font-weight:600}a:hover{text-decoration:underline}
 .foot{color:var(--mut);font-size:12px;margin-top:36px;border-top:1px solid var(--bd);padding-top:14px}
-.dl{color:var(--warn);font-size:12px}
+.dl{color:var(--warn);font-size:12px;font-weight:700}
+@media(max-width:560px){h1{font-size:23px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
 </style></head><body><div class="wrap">
-<h1>白嫖巡查 · 免费福利实测库</h1>
-<div class="sub">每日巡查免费 API / 服务器 / 域名 / 住宅代理等福利，实测后标注真免费还是绑卡墙。更新至 2026-12-17 · 共 <span id="n"></span> 条</div>
-<div class="bar"><input id="q" placeholder="搜索服务名 / 额度…">
-<select id="cat"><option value="">全部分类</option></select></div>
+<div class="top"><div><h1>白嫖巡查 · 免费福利实测库</h1>
+<div class="sub">每日巡查免费 API / 服务器 / 域名 / 住宅代理等福利，实测后标注真免费还是绑卡墙。更新至 2026-12-17 · 共 <span id="n"></span> 条</div></div>
+<div class="theme" role="group" aria-label="主题"><button data-t="auto">自动</button><button data-t="light">白天</button><button data-t="dark">黑夜</button></div></div>
+<div class="bar"><input id="q" placeholder="搜索服务名 / 额度…" aria-label="搜索">
+<select id="cat" aria-label="分类"><option value="">全部分类</option></select></div>
 <div class="bar" id="sts"></div>
 <div class="grid" id="grid"></div>
-<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。标注【非chat】的为语音/生图/视频等非对话类额度。</div>
+<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
 </div>
 <script>
 const DATA={
@@ -1600,30 +1614,34 @@ const DATA={
  ]
 };
 let st="";
+const themeBtns=[...document.querySelectorAll('.theme button')];
+function setTheme(t){document.documentElement.dataset.theme=t;try{t==='auto'?localStorage.removeItem('freebie-theme'):localStorage.setItem('freebie-theme',t)}catch(e){}themeBtns.forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
+themeBtns.forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
+setTheme(document.documentElement.dataset.theme||'auto');
 const cats=[...new Set(DATA.items.map(i=>i.category))];
 const catSel=document.getElementById('cat');
 cats.forEach(c=>{const o=document.createElement('option');o.value=o.textContent=c;catSel.append(o)});
 const sts=document.getElementById('sts');
 ["","已实测可用","待验证","已结束"].forEach(s=>{
- const b=document.createElement('button');b.className='chip'+(s===st?' on':'');
- b.textContent=s||'全部状态';b.onclick=()=>{st=s;[...sts.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
- sts.append(b)});
+const b=document.createElement('button');b.className='chip'+(s===st?' on':'');
+b.textContent=s||'全部状态';b.onclick=()=>{st=s;[...sts.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
+sts.append(b)});
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function render(){
- const q=document.getElementById('q').value.trim().toLowerCase(),cat=catSel.value;
- const items=DATA.items.filter(i=>(!st||i.status===st)&&(!cat||i.category===cat)
-   &&(!q||(i.service+i.quota).toLowerCase().includes(q)));
- document.getElementById('n').textContent=items.length;
- document.getElementById('grid').innerHTML=items.map(i=>{
-  const cls=i.status==='已实测可用'?'ok':i.status==='已结束'?'end':'wait';
-  const links=[i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">官网/控制台</a>':'',
-               i.api?'<a href="'+esc(i.api)+'" target="_blank" rel="noopener noreferrer">API</a>':''].filter(Boolean).join(' · ');
-  return '<div class="card"><h3>'+esc(i.service)+'</h3>'
-   +'<div class="meta">'+esc(i.category)+' · 发现 '+esc(i.date)+' <span class="st '+cls+'">'+esc(i.status)+'</span>'
-   +(i.deadline?' <span class="dl">截止 '+esc(i.deadline)+'</span>':'')+'</div>'
-   +'<div class="q">'+esc(i.quota||'额度见官网')+'</div>'
-   +(links?'<div style="margin-top:8px">'+links+'</div>':'')+'</div>'}).join('')
-  ||'<div class="sub">没有匹配条目</div>';
+const q=document.getElementById('q').value.trim().toLowerCase(),cat=catSel.value;
+const items=DATA.items.filter(i=>(!st||i.status===st)&&(!cat||i.category===cat)
+&&(!q||(i.service+i.quota).toLowerCase().includes(q)));
+document.getElementById('n').textContent=items.length;
+document.getElementById('grid').innerHTML=items.map(i=>{
+const cls=i.status==='已实测可用'?'ok':i.status==='已结束'?'end':'wait';
+const links=[i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">官网/控制台</a>':'',
+i.api?'<a href="'+esc(i.api)+'" target="_blank" rel="noopener noreferrer">API</a>':''].filter(Boolean).join(' · ');
+return '<div class="card"><h3>'+esc(i.service)+'</h3>'
++'<div class="meta">'+esc(i.category)+' · 发现 '+esc(i.date)+' <span class="st '+cls+'">'+esc(i.status)+'</span>'
++(i.deadline?' <span class="dl">截止 '+esc(i.deadline)+'</span>':'')+'</div>'
++'<div class="q">'+esc(i.quota||'额度见官网')+'</div>'
++(links?'<div style="margin-top:8px">'+links+'</div>':'')+'</div>'}).join('')
+||'<div class="sub">没有匹配条目</div>';
 }
 document.getElementById('q').oninput=render;catSel.onchange=render;render();
 </script></body></html>
