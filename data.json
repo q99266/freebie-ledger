@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 161,
+ "count": 173,
  "items": [
   {
    "service": "NeoHeberg 免费 VPS",
@@ -331,6 +331,138 @@
    "url": "",
    "api": "",
    "deadline": "2026-12-31"
+  },
+  {
+   "service": "腾讯小程序成长计划10亿Token",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AgentRun合作额度",
+   "category": "API",
+   "quota": "宣传$1010合作额度，12-10实查仅剩约$30（Particle/OpenAI/Cash各$10），大额$500 OpenAI等已抢空，90天有效",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://agentrun.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】AMD Gaming送Discord Nitro 1个月",
+   "category": "福利",
+   "quota": "AMD Gaming会员领码，Discord Nitro免费1个月；到期自动续费需支付方式",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://support.discord.com/hc/en-us/articles/45166234926615-1-Month-of-Free-Nitro-for-AMD-Gaming-Members",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】Hibino AKG耳机/CTM耳返抽奖",
+   "category": "抽奖",
+   "quota": "AKG K240 MKⅡ-Y3耳机1名+CTM CE110 CLEAR耳返2名+收纳包20名，免费参与",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.hibino.com/blog/news/sns-cp202612",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "【抽奖】洛克人亚克力面板抽奖",
+   "category": "抽奖",
+   "quota": "Capcom洛克人非卖品亚克力面板8名，免费参与",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/ROCKMAN_UNITY/status/2133338232922439894",
+   "api": "",
+   "deadline": "2027-01-08"
+  },
+  {
+   "service": "【抽奖】FamilyMart 1万日元礼品抽奖",
+   "category": "抽奖",
+   "quota": "可选礼品1万日元×10名，免费参与",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/famima_now/status/2132430398298759443",
+   "api": "",
+   "deadline": "2027-01-11"
+  },
+  {
+   "service": "【现金】DLDX028涨粉挑战100元",
+   "category": "现金",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/DLDX028",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Lloyds英国免费eSIM 1GB",
+   "category": "福利",
+   "quota": "Lloyds App Travel Hub免费1GB/30天英国eSIM，原价£4实付£0口径",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】芬兰奥卢大学免费课教育邮箱",
+   "category": "福利",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://opiskelemaan.peppi.oulu.fi/en/2052",
+   "api": "",
+   "deadline": "2027-02-17"
+  },
+  {
+   "service": "moonbase免费托管",
+   "category": "服务器",
+   "quota": "Free 3项目/250MB存储，Node/Python动态项目每项目1个托管PostgreSQL，免绑卡",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://moonbase.cloud/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "LiveKit Cloud【语音非chat】",
+   "category": "API",
+   "quota": "Build $0无绑卡实测：5000 WebRTC分钟/100GB下行/1000 Agent分钟/1000 STT分钟/10万TTS字符/月，Agents并发5，免费项目寿命30天",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://cloud.livekit.io/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Runable免费档",
+   "category": "积分",
+   "quota": "Free 1500 credits/天，月上限15000，当天清零，免绑卡",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://runable.com/",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "Google Conversational Agents 赠金",
