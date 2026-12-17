@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 150,
+ "count": 161,
  "items": [
   {
    "service": "NeoHeberg 免费 VPS",
@@ -203,13 +203,134 @@
   {
    "service": "9HTTP",
    "category": "家宽",
-   "quota": "动态住宅500MB免费试用待客服发放（195+国家，HTTP/SOCKS5，粘性≤120min）；钱包$0",
+   "quota": "动态住宅500MB免费试用，客服已回复已添加测试流量（额度/有效期未说明，待核控制台）",
    "date": "2026-12-17",
    "status": "待验证",
    "claim": "联系客服发放",
    "url": "https://dashboard.9http.com/overview",
-   "api": "https://server.9http.com/api",
+   "api": "",
    "deadline": ""
+  },
+  {
+   "service": "豆包桌面版 DS 0.01x",
+   "category": "API",
+   "quota": "豆包工作电脑版 DeepSeek V4.1 Flash/豆包2.1 Lite 额度消耗0.01x限时",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Landbase【数据API非chat】",
+   "category": "API",
+   "quota": "新号1000 credits免绑卡不过期，MCP/CLI查公司联系人数据",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Krea【生图非chat】",
+   "category": "积分",
+   "quota": "免费档100算力/天免绑卡次日补满，无商用授权",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "JetBrains Junie Lite",
+   "category": "其他",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "DeepL API Developer【翻译非chat】",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Ultralytics【GPU训练非chat】",
+   "category": "积分",
+   "quota": "新号$5、工作邮箱验证共$25云GPU训练额度免绑卡不过期",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Articul8 Bivia【决策非chat】",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Gemini Live【语音非chat】",
+   "category": "API",
+   "quota": "Gemini Live/Duplex免费档可调（巡查口径）",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Openference",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "Google Vids【视频非chat】",
+   "category": "积分",
+   "quota": "节日福利免费25个AI视频/月至2027-01-31",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": "2027-01-31"
+  },
+  {
+   "service": "Vercel Raven-1【评分非chat】",
+   "category": "API",
+   "quota": "轨迹评分模型免费至2026-12-31，5M上下文",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-31"
   },
   {
    "service": "Google Conversational Agents 赠金",
@@ -568,7 +689,7 @@
    "category": "其他",
    "quota": "新号100 credits免绑卡约10次，每日1次免费换脸，积分不过期，未首充带水印",
    "date": "2026-12-16",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://nanopocket.ai/auth/login",
    "api": "",
