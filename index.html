@@ -24,6 +24,19 @@ input{flex:1;min-width:180px}input:focus,select:focus,button:focus-visible,a:foc
 .chip{border:1px solid var(--bd);background:var(--card);color:var(--mut);border-radius:999px;padding:7px 15px;cursor:pointer;font-size:13px;min-height:38px;backdrop-filter:blur(12px)}
 .chip.on{color:var(--on-ac);background:linear-gradient(90deg,var(--ac),var(--ac2));border-color:transparent;font-weight:700;box-shadow:0 0 16px var(--glow)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.groupbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:2px 0 12px;color:var(--mut);font-size:13px}
+.groupbar .acts{display:flex;gap:6px}
+.date-group{margin-bottom:14px}
+.date-group>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 16px;backdrop-filter:blur(12px);box-shadow:var(--shadow);font-weight:800;font-size:16px}
+.date-group>summary::-webkit-details-marker{display:none}
+.date-group>summary::before{content:"▶";color:var(--ac);font-size:12px;transition:transform.18s}
+.date-group[open]>summary::before{transform:rotate(90deg)}
+.date-group>summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.date-group>summary:hover{border-color:var(--ac)}
+.date-rel{color:var(--ac);font-size:12px;font-weight:700;border:1px solid var(--ac);border-radius:999px;padding:1px 9px}
+.date-count{color:var(--on-ac);background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:999px;padding:1px 10px;font-size:12px}
+.date-stat{color:var(--mut);font-size:12px;font-weight:600}
+.date-group .grid{margin-top:12px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;backdrop-filter:blur(14px);box-shadow:var(--shadow);transition:transform.18s,border-color.18s}
 .card:hover{transform:translateY(-3px);border-color:var(--ac)}
 .card h3{margin:0 0 6px;font-size:16px}
@@ -138,7 +151,9 @@ sed -i 's/^ZSH_THEME=.*/ZSH_THEME="robbyrussell"/' ~/.zshrc</pre>
 <div class="bar"><input id="q" placeholder="搜索服务名 / 额度…" aria-label="搜索">
 <select id="cat" aria-label="分类"><option value="">全部分类</option></select></div>
 <div class="bar" id="sts"></div>
-<div class="grid" id="grid"></div>
+<div class="groupbar"><span>按发现日期分组 · 最新在前（点日期展开/收起）</span>
+<span class="acts"><button class="chip" id="expandAll" type="button">展开全部</button><button class="chip" id="collapseAll" type="button">收起全部</button></span></div>
+<div id="groups"></div>
 <div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
 </div>
 <script>
@@ -1662,21 +1677,50 @@ const b=document.createElement('button');b.className='chip'+(s===st?' on':'');
 b.textContent=s||'全部状态';b.onclick=()=>{st=s;[...sts.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
 sts.append(b)});
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function card(i){
+const cls=i.status==='已实测可用'?'ok':i.status==='已结束'?'end':'wait';
+const links=[i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">官网/控制台</a>':'',
+i.api?'<a href="'+esc(i.api)+'" target="_blank" rel="noopener noreferrer">API</a>':''].filter(Boolean).join(' · ');
+return '<div class="card"><h3>'+esc(i.service)+'</h3>'
++'<div class="meta">'+esc(i.category)+' <span class="st '+cls+'">'+esc(i.status)+'</span>'
++(i.deadline?' <span class="dl">截止 '+esc(i.deadline)+'</span>':'')+'</div>'
++'<div class="q">'+esc(i.quota||'额度见官网')+'</div>'
++(links?'<div style="margin-top:8px">'+links+'</div>':'')+'</div>';
+}
+function dateLabel(d){
+const dt=new Date(d+'T00:00:00'),now=new Date();
+const day=x=>new Date(x.getFullYear(),x.getMonth(),x.getDate());
+const diff=Math.round((day(now)-day(dt))/864e5);
+const rel=diff===0?'今天':diff===1?'昨天':diff===2?'前天':'';
+const wk='周'+'日一二三四五六'[dt.getDay()];
+return {rel:rel,wk:wk};
+}
 function render(){
 const q=document.getElementById('q').value.trim().toLowerCase(),cat=catSel.value;
 const items=DATA.items.filter(i=>(!st||i.status===st)&&(!cat||i.category===cat)
 &&(!q||(i.service+i.quota).toLowerCase().includes(q)));
 document.getElementById('n').textContent=items.length;
-document.getElementById('grid').innerHTML=items.map(i=>{
-const cls=i.status==='已实测可用'?'ok':i.status==='已结束'?'end':'wait';
-const links=[i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">官网/控制台</a>':'',
-i.api?'<a href="'+esc(i.api)+'" target="_blank" rel="noopener noreferrer">API</a>':''].filter(Boolean).join(' · ');
-return '<div class="card"><h3>'+esc(i.service)+'</h3>'
-+'<div class="meta">'+esc(i.category)+' · 发现 '+esc(i.date)+' <span class="st '+cls+'">'+esc(i.status)+'</span>'
-+(i.deadline?' <span class="dl">截止 '+esc(i.deadline)+'</span>':'')+'</div>'
-+'<div class="q">'+esc(i.quota||'额度见官网')+'</div>'
-+(links?'<div style="margin-top:8px">'+links+'</div>':'')+'</div>'}).join('')
-||'<div class="sub">没有匹配条目</div>';
+const filtering=!!(q||cat||st);
+const groups=new Map();
+items.forEach(i=>{if(!groups.has(i.date))groups.set(i.date,[]);groups.get(i.date).push(i)});
+let idx=0;
+document.getElementById('groups').innerHTML=[...groups.entries()].map(([date,list])=>{
+const lb=dateLabel(date);
+const ok=list.filter(i=>i.status==='已实测可用').length;
+const wait=list.filter(i=>i.status==='待验证').length;
+const end=list.filter(i=>i.status==='已结束').length;
+const stat=[ok?'已实测可用 '+ok:'',wait?'待验证 '+wait:'',end?'已结束 '+end:''].filter(Boolean).join(' · ');
+const open=(filtering||idx===0)?' open':'';
+idx++;
+return '<details class="date-group"'+open+'><summary>'
++'<span>'+esc(date)+' '+lb.wk+'</span>'
++(lb.rel?'<span class="date-rel">'+lb.rel+'</span>':'')
++'<span class="date-count">'+list.length+' 条</span>'
++'<span class="date-stat">'+esc(stat)+'</span></summary>'
++'<div class="grid">'+list.map(card).join('')+'</div></details>';
+}).join('')||'<div class="sub">没有匹配条目</div>';
 }
+document.getElementById('expandAll').onclick=()=>document.querySelectorAll('.date-group').forEach(g=>g.open=true);
+document.getElementById('collapseAll').onclick=()=>document.querySelectorAll('.date-group').forEach(g=>g.open=false);
 document.getElementById('q').oninput=render;catSel.onchange=render;render();
 </script></body></html>
