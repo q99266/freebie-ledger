@@ -63,37 +63,39 @@ a{color:var(--link);text-decoration:none;font-size:13px;font-weight:600}a:hover{
 .guide pre{background:var(--bg2);border:1px solid var(--bd);border-radius:10px;padding:10px;overflow:auto;font-size:12px;line-height:1.55}
 .guide table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
 .guide th,.guide td{border:1px solid var(--bd);padding:7px 8px;text-align:left;vertical-align:top}
-.heat-banner{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 18px;margin-bottom:16px;backdrop-filter:blur(14px);box-shadow:var(--shadow);overflow:hidden}
-.heat-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.heat-head h2{margin:0;font-size:17px}.heat-sub{color:var(--mut);font-size:12px;margin-top:2px;max-width:560px}
-.heat-stats{display:flex;gap:8px;flex-wrap:wrap}
-.heat-stat{border:1px solid var(--bd);border-radius:12px;padding:6px 12px;text-align:center;background:var(--card-solid);min-width:76px}
-.heat-stat b{display:block;font-size:18px;line-height:1.2;color:var(--ac)}
+/* compact heat banner ~1/3 height (user 2026-12-17) */
+.heat-banner{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 12px;margin-bottom:12px;backdrop-filter:blur(14px);box-shadow:var(--shadow);overflow:hidden}
+.heat-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.heat-head h2{margin:0;font-size:13px;display:inline}
+.heat-sub{color:var(--mut);font-size:11px;margin-left:8px}
+.heat-stats{display:flex;gap:4px;flex-wrap:wrap}
+.heat-stat{border:1px solid var(--bd);border-radius:999px;padding:1px 8px;text-align:center;background:var(--card-solid);font-size:11px;color:var(--mut);white-space:nowrap}
+.heat-stat b{font-size:12px;color:var(--ac);margin-right:3px}
 .heat-stat span{font-size:11px;color:var(--mut)}
-.heat-scroll{overflow-x:auto;padding:10px 2px 4px;scrollbar-width:thin}
-.heat-months{display:grid;gap:3px;margin:0 0 4px 26px;color:var(--mut);font-size:10px;min-width:560px}
-.heat-body{display:flex;gap:6px;min-width:560px}
-.heat-days{display:grid;grid-template-rows:repeat(7,12px);gap:3px;color:var(--mut);font-size:10px;line-height:12px;width:20px;text-align:right}
-.heat-grid{display:grid;grid-template-rows:repeat(7,12px);grid-auto-flow:column;gap:3px;flex:1}
-.heat-dot{width:12px;height:12px;border-radius:3px;background:var(--heat0);justify-self:center;align-self:center;transition:transform.15s}
-.heat-dot:hover{transform:scale(1.35)!important;outline:1px solid var(--ac)}
+.heat-scroll{overflow-x:auto;padding:4px 0 1px;scrollbar-width:thin}
+.heat-months{display:none}
+.heat-body{display:flex;gap:5px;min-width:240px;align-items:center}
+.heat-days{display:grid;grid-template-rows:repeat(7,6px);gap:2px;color:var(--mut);font-size:9px;line-height:6px;width:14px;text-align:right}
+.heat-grid{display:grid;grid-template-rows:repeat(7,6px);grid-auto-flow:column;gap:2px;flex:1}
+.heat-dot{width:6px;height:6px;border-radius:2px;background:var(--heat0);justify-self:center;align-self:center;transition:transform.15s}
+.heat-dot:hover{transform:scale(1.6)!important;outline:1px solid var(--ac)}
 .heat-dot.l0{background:var(--heat0);transform:scale(.55)}
 .heat-dot.l1{background:var(--heat1);transform:scale(.72)}
 .heat-dot.l2{background:var(--heat2);transform:scale(.85)}
 .heat-dot.l3{background:var(--heat3);transform:scale(.95)}
-.heat-dot.l4{background:var(--heat4);transform:scale(1.08);box-shadow:0 0 7px var(--glow)}
+.heat-dot.l4{background:var(--heat4);transform:scale(1.15);box-shadow:0 0 5px var(--glow)}
 .heat-dot.future{opacity:.25}
-.heat-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:11px;margin-top:6px}
-.heat-legend{display:flex;align-items:center;gap:3px}
+.heat-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:10px;margin-top:3px}
+.heat-legend{display:flex;align-items:center;gap:2px}
 .heat-legend .heat-dot:hover{transform:none!important;outline:none}
-.traffic-strip{border-top:1px dashed var(--bd);margin-top:10px;padding-top:10px;font-size:12px;color:var(--mut)}
+.traffic-strip{border-top:1px dashed var(--bd);margin-top:5px;padding-top:5px;font-size:11px;color:var(--mut);line-height:1.45}
 .traffic-strip b{color:var(--tx)}
-.quota-bar{height:8px;border-radius:999px;background:var(--heat0);overflow:hidden;margin-top:6px}
+.quota-bar{height:4px;border-radius:999px;background:var(--heat0);overflow:hidden;margin-top:3px}
 .quota-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--ac),var(--ac2));min-width:2px;transition:width.4s}
 :root{--heat0:rgba(180,83,9,.14);--heat1:#fcd9a8;--heat2:#f5b45a;--heat3:#ea860c;--heat4:#b45309}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--heat0:rgba(245,158,11,.13);--heat1:#7c4a12;--heat2:#b45309;--heat3:#f59e0b;--heat4:#fcd34d}}
 :root[data-theme="dark"]{--heat0:rgba(245,158,11,.13);--heat1:#7c4a12;--heat2:#b45309;--heat3:#f59e0b;--heat4:#fcd34d}
-@media(max-width:560px){h1{font-size:23px}.grid{grid-template-columns:1fr}.heat-stat{min-width:64px;padding:5px 8px}}
+@media(max-width:560px){h1{font-size:23px}.grid{grid-template-columns:1fr}.heat-stat{padding:1px 6px}.heat-sub{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
 </style></head><body><div class="wrap">
 <div class="top"><div><h1>白嫖巡查 · 免费福利实测库</h1>
@@ -101,7 +103,7 @@ a{color:var(--link);text-decoration:none;font-size:13px;font-weight:600}a:hover{
 <div class="theme" role="group" aria-label="主题"><button data-t="auto">自动</button><button data-t="light">白天</button><button data-t="dark">黑夜</button></div></div>
 <section class="heat-banner" aria-label="网站流量看板与巡查热力图">
 <div class="heat-head"><div><h2>流量看板 · 巡查热力</h2>
-<div class="heat-sub">GitHub 贡献图式点阵：每格一天，点越大、颜色越深，当天巡查新增福利越多（近 26 周）。</div></div>
+<div class="heat-sub">每格一天，点越大颜色越深=当日新增越多（近26周）</div></div>
 <div class="heat-stats" id="heatStats"></div></div>
 <div class="heat-scroll"><div class="heat-months" id="heatMonths" aria-hidden="true"></div>
 <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>一</span><span></span><span>三</span><span></span><span>五</span><span></span><span>日</span></div>
@@ -1893,8 +1895,8 @@ const t=TRAFFIC||{},views=t.views14||0,uniq=t.uniques14||0,clones=t.clones14||0;
 const gzipKB=t.gzipKB||12.5,estGB=views*gzipKB/1048576,pct=Math.min(100,estGB/100*100);
 const carry=Math.round(100*1048576/gzipKB/10000);
 document.getElementById('trafficStrip').innerHTML=
-'站点流量（近14天仓库访问代理信号，GitHub 不提供 Pages 访问量）：访问 <b>'+views+'</b> · 独立访客 <b>'+uniq+'</b> · 克隆 <b>'+clones+'</b>'
-+' · 页面约 <b>'+gzipKB+' KB</b>/次（gzip）· 月软额度 <b>100 GB</b> 约可承载 <b>'+carry+' 万次</b>浏览 · 估算占用 <b>'+pct.toFixed(2)+'%</b>'
+'流量(近14天代理信号)：访问 <b>'+views+'</b> · 独立访客 <b>'+uniq+'</b> · 克隆 <b>'+clones+'</b>'
++' · <b>'+gzipKB+' KB</b>/次 · 100GB≈<b>'+carry+'万次</b> · 占用 <b>'+pct.toFixed(2)+'%</b>'
 +'<div class="quota-bar" role="img" aria-label="流量额度估算占用 '+pct.toFixed(2)+'%"><div class="quota-fill" style="width:'+Math.max(pct,.4)+'%"></div></div>';
 })();
 const themeBtns=[...document.querySelectorAll('.theme button')];
