@@ -40,6 +40,7 @@ a{color:var(--link);text-decoration:none;font-size:13px;font-weight:600}a:hover{
 .guide .warnbox{border:1px solid var(--warn);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:13px}
 .guide details{border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--card-solid)}
 .guide summary{cursor:pointer;font-weight:800;font-size:15px;color:var(--ac)}
+.guide>summary{font-size:19px;color:var(--tx);list-style-position:outside}.guide>summary:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}.guide-title{font-weight:800}.guide-hint{display:block;margin-top:4px;font-size:12px;font-weight:600;color:var(--mut)}.guide[open]>summary{margin-bottom:10px}.guide[open]>summary .guide-hint{display:none}
 .guide details[open] summary{margin-bottom:8px}
 .guide code{background:var(--bg2);border:1px solid var(--bd);border-radius:6px;padding:1px 5px;font-size:12px;word-break:break-all}
 .guide pre{background:var(--bg2);border:1px solid var(--bd);border-radius:10px;padding:10px;overflow:auto;font-size:12px;line-height:1.55}
@@ -51,11 +52,11 @@ a{color:var(--link);text-decoration:none;font-size:13px;font-weight:600}a:hover{
 <div class="top"><div><h1>白嫖巡查 · 免费福利实测库</h1>
 <div class="sub">每日巡查免费 API / 服务器 / 域名 / 住宅代理等福利，实测后标注真免费还是绑卡墙。更新至 2026-12-17 · 共 <span id="n"></span> 条</div></div>
 <div class="theme" role="group" aria-label="主题"><button data-t="auto">自动</button><button data-t="light">白天</button><button data-t="dark">黑夜</button></div></div>
-<section class="guide" aria-label="甲骨文 Oracle Cloud 免费永久 VPS 指南">
-<h2>甲骨文 Oracle Cloud：注册流程与永久免费 VPS 升级说明</h2>
+<details class="guide" aria-label="甲骨文 Oracle Cloud 免费永久 VPS 指南">
+<summary><span class="guide-title">甲骨文 Oracle Cloud：注册流程与永久免费 VPS 升级说明</span><span class="guide-hint">注册流程 · 注册坑 · 住址填法 · 永久免费额度 · PAYG 升级 · 开荒 · 终端美化 — 点击展开</span></summary>
 <p>Oracle Cloud Free Tier 分两部分：新账号的 <b>Free Trial</b>（US$300 赠金、30 天）和长期有效的 <b>Always Free</b>。试用结束账号不会自动消失，Always Free 资源可继续保留。点下面每一项展开看细节。</p>
 
-<details open><summary>一、注册前准备与流程</summary>
+<details><summary>一、注册前准备与流程</summary>
 <ol>
 <li>准备：常用邮箱、手机号、本人名下 Visa/Mastercard 等信用卡（部分无 PIN 借记卡也可；虚拟卡、预付卡、一次性卡通常不接受）。</li>
 <li>从官网 <a href="https://www.oracle.com/cloud/free/" target="_blank" rel="noopener noreferrer">oracle.com/cloud/free</a> 点 Start for free，填国家/地区、姓名、邮箱并验证邮箱。</li>
@@ -133,7 +134,7 @@ sed -i 's/^ZSH_THEME=.*/ZSH_THEME="robbyrussell"/' ~/.zshrc</pre>
 </details>
 
 <div class="warnbox">提醒：政策与额度以 Oracle 官网和你账号控制台显示为准，随时可能调整。本页只作流程说明，不提供账号、代注册或代绑卡；注册资料与卡请使用本人真实信息，示例地址为虚构格式演示。</div>
-</section>
+</details>
 <div class="bar"><input id="q" placeholder="搜索服务名 / 额度…" aria-label="搜索">
 <select id="cat" aria-label="分类"><option value="">全部分类</option></select></div>
 <div class="bar" id="sts"></div>
