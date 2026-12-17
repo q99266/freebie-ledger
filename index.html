@@ -44,6 +44,10 @@ input{flex:1;min-width:180px}input:focus,select:focus,button:focus-visible,a:foc
 .q{font-size:13px;word-break:break-word;opacity:.92}
 .st{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
 .ok{color:var(--ok);border:1px solid var(--ok)}.wait{color:var(--warn);border:1px solid var(--warn)}.end{color:var(--end);border:1px solid var(--end)}
+.claim{font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.claim-instant{color:var(--on-ac);background:linear-gradient(90deg,var(--ac),var(--ac2))}
+.claim-support{color:var(--warn);border:1px dashed var(--warn)}
+.claim-other{color:var(--mut);border:1px solid var(--bd)}
 a{color:var(--link);text-decoration:none;font-size:13px;font-weight:600}a:hover{text-decoration:underline}
 .foot{color:var(--mut);font-size:12px;margin-top:36px;border-top:1px solid var(--bd);padding-top:14px}
 .dl{color:var(--warn);font-size:12px;font-weight:700}
@@ -192,10 +196,11 @@ sed -i 's/^ZSH_THEME=.*/ZSH_THEME="robbyrussell"/' ~/.zshrc</pre>
 <div class="bar"><input id="q" placeholder="搜索服务名 / 额度…" aria-label="搜索">
 <select id="cat" aria-label="分类"><option value="">全部分类</option></select></div>
 <div class="bar" id="sts"></div>
+<div class="bar" id="claims" aria-label="领取方式筛选"></div>
 <div class="groupbar"><span>按发现日期分组 · 最新在前（点日期展开/收起）</span>
 <span class="acts"><button class="chip" id="expandAll" type="button">展开全部</button><button class="chip" id="collapseAll" type="button">收起全部</button></span></div>
 <div id="groups"></div>
-<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
+<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。领取方式：注册即得=注册/登录后自动到账或自助开通；联系客服发放=注册后还须找在线客服/TG/邮件人工发额度，别只注册就等到账；另有需审核验证、签到任务、抽奖领取。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
 </div>
 <script>
 const DATA={
@@ -208,6 +213,7 @@ const DATA={
    "quota": "VPS FREE 0 Coin/月：1vCPU/512MB/5GB SSD/250GB流量/IPv6 only，Debian 13 LXC，网速上限10Mbps",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://dash.neoheberg.fr/login",
    "api": "https://dash.neoheberg.fr/mcp",
    "deadline": ""
@@ -218,6 +224,7 @@ const DATA={
    "quota": "免费1台 4vCPU/8GiB/20GiB数据盘, 100GiB/月出站, 空闲30min暂停, 单次最长480min",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://dashboard.instabox.sh/",
    "api": "https://api.instabox.sh/",
    "deadline": ""
@@ -228,6 +235,7 @@ const DATA={
    "quota": "Free托管200项目/140-150GB带宽/2M函数/10DB/10GB；另免费VPN 50GB/月待领",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://deploy.enzonic.com/",
    "api": "",
    "deadline": ""
@@ -238,6 +246,7 @@ const DATA={
    "quota": "Free档名义20次/天/模型(gpt-oss-120b/gemma-4-31B-it 128k)，实测402要求绑支付方式不可用",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://cloud.sambanova.ai/",
    "api": "https://api.sambanova.ai/v1",
    "deadline": ""
@@ -248,6 +257,7 @@ const DATA={
    "quota": "$1 trial Bronze；数据API 100次/天【非chat】",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://www.sandbase.ai/console/keys",
    "api": "https://api.sandbase.ai/v1",
    "deadline": ""
@@ -258,6 +268,7 @@ const DATA={
    "quota": "核心功能永久免费，Win/macOS，环境隔离+窗口同步+本地API",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://ovobrowser.com/help/install-ovobrowser",
    "api": "",
    "deadline": ""
@@ -268,6 +279,7 @@ const DATA={
    "quota": "登录限时DeepSeek V4.1 Flash等无限不扣额度，其他模型每日额度UTC午夜回补数额不公开，免费档最多4并发",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://freepi.ai/cli",
    "api": "",
    "deadline": ""
@@ -278,6 +290,7 @@ const DATA={
    "quota": "【3D非chat】Free档200 credits/月约13模型公开非商用；GameJam无2.5万积分赠送（口径不实，只有现金奖池，提交截止2027-01-31）",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://studio.tripo3d.ai/event/gamejam-2027",
    "api": "",
    "deadline": "2027-01-31"
@@ -288,6 +301,7 @@ const DATA={
    "quota": "7天体验卡，支持GLM-5.4，仅新用户（bigmodel.cn活动）",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -298,6 +312,7 @@ const DATA={
    "quota": "极致档限免至12-21 23:59，仅个人付费档每日专属额度0x计费；免费/Lite只有0.8x折扣",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": "2026-12-21"
@@ -308,6 +323,7 @@ const DATA={
    "quota": "Trial 1000次/月 Chat20RPM免绑卡",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://dashboard.cohere.com/",
    "api": "https://api.cohere.ai/compatibility/v1",
    "deadline": ""
@@ -318,6 +334,7 @@ const DATA={
    "quota": "Free公测¥0免绑卡，6.9 Flash/U1.6 Lite，通用池12万/5h+120万/周口径",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "https://token.sensenova.cn/v1",
    "deadline": ""
@@ -328,6 +345,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": "2026-12-30"
@@ -338,6 +356,7 @@ const DATA={
    "quota": "《碧海黑帆》豪华版免费+神秘游戏24h",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": "2026-12-18"
@@ -348,6 +367,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://app.dashpup.ai/",
    "api": "",
    "deadline": ""
@@ -358,6 +378,7 @@ const DATA={
    "quota": "savant-1.4 4M/250min据docs, 期限未知",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://console.subq.ai/",
    "api": "https://api.subq.ai/v1",
    "deadline": ""
@@ -368,6 +389,7 @@ const DATA={
    "quota": "Free credits $100（另$100绑卡不领）",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://app.daytona.io/dashboard",
    "api": "https://app.daytona.io/api",
    "deadline": ""
@@ -378,6 +400,7 @@ const DATA={
    "quota": "10GB/2仓库永久免费免绑卡",
    "date": "2026-12-17",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://www.borgbase.com/",
    "api": "",
    "deadline": ""
@@ -388,6 +411,7 @@ const DATA={
    "quota": "动态住宅500MB免费试用待客服发放（195+国家，HTTP/SOCKS5，粘性≤120min）；钱包$0",
    "date": "2026-12-17",
    "status": "待验证",
+   "claim": "联系客服发放",
    "url": "https://dashboard.9http.com/overview",
    "api": "https://server.9http.com/api",
    "deadline": ""
@@ -398,6 +422,7 @@ const DATA={
    "quota": "Flows $600 + Playbooks $1000，首次使用自动激活，12个月过期",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://cloud.google.com/products/conversational-agents/pricing",
    "api": "",
    "deadline": ""
@@ -408,6 +433,7 @@ const DATA={
    "quota": "学生验证3个月Creator；edu邮箱1年ElevenReader Ultra【TTS/阅读非chat】",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -418,6 +444,7 @@ const DATA={
    "quota": "每周2500积分+语音转写8h/合成4万字【语音非chat】",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -428,6 +455,7 @@ const DATA={
    "quota": "Red Bull 1.1GB/Bitrefill 1GB/Plaza 1GB/Kolet 1GB/JetFi最高1GB/Roamless约500MB/GoHub 300MB",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -438,6 +466,7 @@ const DATA={
    "quota": "250MB已领(125 Premium+125 Exclusive，dashboard显示266MB)，2026-12-22到期",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "联系客服发放",
    "url": "https://dashboard.rainproxy.io/",
    "api": "",
    "deadline": ""
@@ -448,6 +477,7 @@ const DATA={
    "quota": "1GB 住宅流量未到账",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "联系客服发放",
    "url": "https://panel.redscrape.com/",
    "api": "",
    "deadline": ""
@@ -458,6 +488,7 @@ const DATA={
    "quota": "192MB级，免费10天靠赞助广告续",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://vpsfree.io/terms",
    "api": "",
    "deadline": ""
@@ -468,6 +499,7 @@ const DATA={
    "quota": "当前300/300无货",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://cloud.ascsonoway.com/vps-micro",
    "api": "https://cloud.ascsonoway.com/api/free-micro/stock",
    "deadline": ""
@@ -478,6 +510,7 @@ const DATA={
    "quota": "$250 introductory credit，约1个月有效，无长期免费档",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://www.civo.com/pricing",
    "api": "",
    "deadline": ""
@@ -488,6 +521,7 @@ const DATA={
    "quota": "【工具API，非chat】Hobby $0免绑卡 100,000 tool calls/月+50,000 triggers/月；$2 Starter Credit",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://dashboard.composio.dev/",
    "api": "https://backend.composio.dev/api/v3.1",
    "deadline": ""
@@ -498,6 +532,7 @@ const DATA={
    "quota": "200MB已领，Traffic Left 0.19GB，流量不过期",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://dashboard.quarkip.com/",
    "api": "",
    "deadline": ""
@@ -508,6 +543,7 @@ const DATA={
    "quota": "免费PaaS 5应用/512MB/10GB，免绑卡",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -518,6 +554,7 @@ const DATA={
    "quota": "匿名2 RPM/IP/模型，33模型（含非chat）",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
    "deadline": ""
@@ -528,6 +565,7 @@ const DATA={
    "quota": "4容器×512MB/0.25核，100容器小时/月，免绑卡",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://snapdeploy.dev/",
    "api": "",
    "deadline": ""
@@ -538,6 +576,7 @@ const DATA={
    "quota": "proximus-preview 预览付费 €2/10 已禁用",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://chat.merkium.nl/",
    "api": "https://chat.merkium.nl/api/v1",
    "deadline": ""
@@ -548,6 +587,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "https://blockrun.ai/api/v1",
    "deadline": ""
@@ -558,6 +598,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -568,6 +609,7 @@ const DATA={
    "quota": "Premium免费3个月，需绑卡",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -578,6 +620,7 @@ const DATA={
    "quota": "$100额度，需绑支付方式",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -588,6 +631,7 @@ const DATA={
    "quota": "科研20000 credits，需机构邮箱",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": "2026-12-20"
@@ -598,6 +642,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -608,6 +653,7 @@ const DATA={
    "quota": "1500次/月，绑卡校验",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -618,6 +664,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://yunamo.com/domains/manage/platform/26554/dns",
    "api": "",
    "deadline": ""
@@ -628,6 +675,7 @@ const DATA={
    "quota": ".cv首年$0，续费$10/年",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://ola.cv/checkout",
    "api": "",
    "deadline": ""
@@ -638,6 +686,7 @@ const DATA={
    "quota": "100 RPM + 125,000 credits/天，43 coding模型",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "https://api.voidai.app/v1",
    "deadline": ""
@@ -648,6 +697,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://xkiro.com/dashboard",
    "api": "https://api.xkiro.com/v1",
    "deadline": ""
@@ -658,6 +708,7 @@ const DATA={
    "quota": "另语音/转写【非chat】",
    "date": "2026-12-16",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "",
    "api": "https://vaaya.ai/api/llm/v1",
    "deadline": ""
@@ -668,6 +719,7 @@ const DATA={
    "quota": "钱包$0未绑卡",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "https://api.inferway.ai/v1",
    "deadline": ""
@@ -678,6 +730,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://kitani.ai/",
    "api": "https://api.kitani.ai/v1",
    "deadline": ""
@@ -688,6 +741,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-16",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "https://www.grexlabs.in/api/v1",
    "deadline": ""
@@ -698,6 +752,7 @@ const DATA={
    "quota": "2核8GB/50GB NVMe/10TB/IPv4+/64抽10台免费12个月，不自动续费免付款方式",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "抽奖领取",
    "url": "https://lowendtalk.com/discussion/225045/st-hosting-frankfurt-kvm-8-gb-ram-50-gb-nvme-49-yr-recurring-excl-vat-10-1-year-giveaway",
    "api": "",
    "deadline": "2026-12-22"
@@ -708,6 +763,7 @@ const DATA={
    "quota": "Arrow 2.5 Free（限免至2026-12-18）；Free用户$5/30天credits；Telos付费勿调",
    "date": "2026-12-16",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
    "api": "",
    "deadline": "2026-12-18"
@@ -718,6 +774,7 @@ const DATA={
    "quota": "新号100 credits免绑卡约10次，每日1次免费换脸，积分不过期，未首充带水印",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://nanopocket.ai/auth/login",
    "api": "",
    "deadline": ""
@@ -728,6 +785,7 @@ const DATA={
    "quota": "新用户500MB动态住宅流量，免绑卡免实名",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "联系客服发放",
    "url": "https://novproxy.com/",
    "api": "",
    "deadline": ""
@@ -738,6 +796,7 @@ const DATA={
    "quota": "坦帕KVM最低1核512MB $2.63/月、独立IPv4、按小时扣额度",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://layeronecloud.com/pricing",
    "api": "",
    "deadline": ""
@@ -748,6 +807,7 @@ const DATA={
    "quota": "Free $0免绑卡：1 server app 256MB/0.25核+500MB持久盘+100MB Postgres，3静态站，60min无访问休眠",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://c.neolo.com/login",
    "api": "",
    "deadline": ""
@@ -758,6 +818,7 @@ const DATA={
    "quota": "新号45积分【视频/生图，非chat】，每人每设备一次",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -768,6 +829,7 @@ const DATA={
    "quota": "瑞士eSIM免费+10瑞郎，须护照实名",
    "date": "2026-12-16",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -778,6 +840,7 @@ const DATA={
    "quota": "$100免费额度已到账确认；无卡最多4台、单台最高4vCPU/16GB，闲置可休眠",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://smolmachines.com/console/keys",
    "api": "",
    "deadline": ""
@@ -788,6 +851,7 @@ const DATA={
    "quota": "Explore档1000免费credits已确认，自动充值关",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://ade.landing.ai/un4v05x6llk0/settings/api-key",
    "api": "https://api.ade.landing.ai/v2/parse",
    "deadline": ""
@@ -798,6 +862,7 @@ const DATA={
    "quota": "帖称亚太Visa按等级领：金/普卡1GB/7天，白金1GB/15天，御玺3GB，无限卡25GB/1年；纯流量无号码",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://www.gigsky.com/zh-cn/visa/apac",
    "api": "",
    "deadline": ""
@@ -808,6 +873,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://console.aihubmix.com/",
    "api": "https://aihubmix.com/v1",
    "deadline": ""
@@ -818,6 +884,7 @@ const DATA={
    "quota": "帖称每天2000次免费API调用（DeepSeek/GLM等），免绑卡，限额动态调整",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://modelscope.cn/",
    "api": "",
    "deadline": ""
@@ -828,6 +895,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://proxy001.com/register",
    "api": "",
    "deadline": ""
@@ -838,6 +906,7 @@ const DATA={
    "quota": "帖称符合条件Mastercard：World领1GB、World Elite领3GB，15天有效，覆盖150+国家含大陆，每年可再领",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://gdr.flexiroam.com/",
    "api": "",
    "deadline": ""
@@ -848,6 +917,7 @@ const DATA={
    "quota": "帖称符合条件新用户：192GB AMD GPU显存+200GB内存+100小时免费GPU额度",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://www.modelscope.cn/events/247",
    "api": "",
    "deadline": ""
@@ -858,6 +928,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://today.ai/today",
    "api": "",
    "deadline": ""
@@ -868,6 +939,7 @@ const DATA={
    "quota": "免费计划候补已提交",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://builder.aws.com/community/community-builders",
    "api": "",
    "deadline": ""
@@ -878,6 +950,7 @@ const DATA={
    "quota": "Free plan实际5,000/5,000 credits（非宣传最高20,000），另3/3 HeyGen Video 1，Jan 1重置",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://platform.heygen.com/api-keys",
    "api": "",
    "deadline": ""
@@ -888,6 +961,7 @@ const DATA={
    "quota": "新户 100MB 免费流量，端口有效期 1 个月，免绑卡",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://astroproxy.com/en/blog/free-proxy-trial",
    "api": "",
    "deadline": ""
@@ -898,6 +972,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "签到任务",
    "url": "https://api.duduplus.cv/",
    "api": "https://api.duduplus.cv/v1",
    "deadline": ""
@@ -908,6 +983,7 @@ const DATA={
    "quota": "新注册送5元额度（帖称），尚未注册到账",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://liapi.com/",
    "api": "",
    "deadline": ""
@@ -918,6 +994,7 @@ const DATA={
    "quota": "永久 Pro，限 1000 份领完为止",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://apps.apple.com/redeem",
    "api": "",
    "deadline": ""
@@ -928,6 +1005,7 @@ const DATA={
    "quota": "credits 0/400（2026-12-31重置）；deepseek-v4.1-flash与hy4flash-free限免实测credit=0",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "签到任务",
    "url": "https://www.workbuddy.ai/",
    "api": "https://www.workbuddy.ai/v2",
    "deadline": "2026-12-31"
@@ -938,6 +1016,7 @@ const DATA={
    "quota": "单笔充值>100元升每日10亿（不建议）",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "api": "https://api.qnaigc.com/v1",
    "deadline": ""
@@ -948,6 +1027,7 @@ const DATA={
    "quota": "Unlimited Pro住宅1小时/10Mbps不限流量，已领取未开始计时",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://trueproxies.com/free-trial",
    "api": "",
    "deadline": ""
@@ -958,6 +1038,7 @@ const DATA={
    "quota": "1GB/3天试用未到账，仅App内可领",
    "date": "2026-12-15",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://pi.nomadesim.com/documents/landing-trial-plan",
    "api": "",
    "deadline": ""
@@ -968,6 +1049,7 @@ const DATA={
    "quota": "$100额度30天过期需申请说明GPU计划",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://devcloud.amd.com/login",
    "api": "",
    "deadline": ""
@@ -978,6 +1060,7 @@ const DATA={
    "quota": "$200一次性额度免绑卡【STT/TTS语音，非chat】",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://console.deepgram.com/signup",
    "api": "",
    "deadline": ""
@@ -988,6 +1071,7 @@ const DATA={
    "quota": "宣传永久免费1vCPU/1GB/10GiB，前7天4GB，闲置30分钟休眠；实际免绑卡直开不可用",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://weeny.cloud/dashboard/start",
    "api": "",
    "deadline": ""
@@ -998,6 +1082,7 @@ const DATA={
    "quota": "Free €5已suspended",
    "date": "2026-12-15",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://cloud.infercom.ai/",
    "api": "https://api.infercom.ai/v1",
    "deadline": ""
@@ -1008,6 +1093,7 @@ const DATA={
    "quota": "Free每月10000 credits，1月15重置",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://app.oriane.xyz/",
    "api": "https://connect.oriane.xyz/",
    "deadline": ""
@@ -1018,6 +1104,7 @@ const DATA={
    "quota": "12月全模型免费【任务模型，非chat】",
    "date": "2026-12-15",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://www.scaledown.ai/dashboard",
    "api": "https://api.scaledown.ai/v1",
    "deadline": ""
@@ -1028,6 +1115,7 @@ const DATA={
    "quota": "100MB住宅或移动二选一、72h、免绑卡不自动付费",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://aeonproxy.com/free-proxy-trial",
    "api": "",
    "deadline": ""
@@ -1038,6 +1126,7 @@ const DATA={
    "quota": "帖称最高$1000额度不过期，审核定额；需已上线真实产品+公司邮箱，纯概念/waitlist不行",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1048,6 +1137,7 @@ const DATA={
    "quota": "$250 Cloud Sandbox额度领取后6月过期活动至2027-01-31",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1058,6 +1148,7 @@ const DATA={
    "quota": "免费GPU笔记本(4核/32GB，可挂RTX Pro 6000 96GB)，公开预览",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://accounts.marimo.io/waitlist",
    "api": "",
    "deadline": ""
@@ -1068,6 +1159,7 @@ const DATA={
    "quota": "动态住宅试用已到账0.20GB/500MB，差300MB待补",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "联系客服发放",
    "url": "https://console.zooproxy.com/traffic",
    "api": "",
    "deadline": ""
@@ -1078,6 +1170,7 @@ const DATA={
    "quota": "FREE500MB未见,现25%off",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://www.eskimo.travel/en/signup",
    "api": "",
    "deadline": ""
@@ -1088,6 +1181,7 @@ const DATA={
    "quota": "180天免费Premium截止12-28",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://account.popvpn.app/login",
    "api": "",
    "deadline": ""
@@ -1098,6 +1192,7 @@ const DATA={
    "quota": "每日领取$200补满（2026-12-16已补满$200.00），gpt-6.1-sol/gpt-6-astra可用，gpt-6.3-astra上游暂停已停用",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "签到任务",
    "url": "https://openminds.one/dashboard",
    "api": "https://openminds.one/v1",
    "deadline": ""
@@ -1108,6 +1203,7 @@ const DATA={
    "quota": "12月全模型免费；extract/classify/summarize/compress/toolcall【非chat】",
    "date": "2026-12-15",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://www.scaledown.ai/dashboard",
    "api": "https://api.scaledown.ai/v1",
    "deadline": ""
@@ -1118,6 +1214,7 @@ const DATA={
    "quota": "轮换住宅15分钟最高1Gbps，另机房1小时",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://proxiesfood.com/help/rotating-residential-proxies-free-trial",
    "api": "",
    "deadline": ""
@@ -1128,6 +1225,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://www.beautiful.ai/education",
    "api": "",
    "deadline": ""
@@ -1138,6 +1236,7 @@ const DATA={
    "quota": ".tech域名首年免费",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://get.tech/",
    "api": "",
    "deadline": ""
@@ -1148,6 +1247,7 @@ const DATA={
    "quota": "100MB Premium Residential免费测试申请已发待人工发放；3天Pro试用需绑卡不取",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "联系客服发放",
    "url": "https://www.buyproxy.org/signup",
    "api": "",
    "deadline": ""
@@ -1158,6 +1258,7 @@ const DATA={
    "quota": "$10 credit，333分钟HD【视频非chat】，无支付方式",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://chunkify.dev/",
    "api": "",
    "deadline": ""
@@ -1168,6 +1269,7 @@ const DATA={
    "quota": "$10 Grant Available；fugu/fugu-max/fugu-ultra/namazu等11模型；小额无补充不进主链",
    "date": "2026-12-15",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://console.sakana.ai/api-keys",
    "api": "https://api.sakana.ai/v1",
    "deadline": ""
@@ -1178,6 +1280,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1188,6 +1291,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-15",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1198,6 +1302,7 @@ const DATA={
    "quota": "新加坡 Debian13 4GiB/125%CPU/15GiB，Always Free无到期",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://console.altare.gg/",
    "api": "",
    "deadline": ""
@@ -1208,6 +1313,7 @@ const DATA={
    "quota": "入选给 6 个月 ChatGPT Pro（含 Codex）+ Codex Security 条件访问 + API credits",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1218,6 +1324,7 @@ const DATA={
    "quota": "称邮箱注册首签 $300、前 3 天每天 $100，仅支持 Codex 调用",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "签到任务",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1228,6 +1335,7 @@ const DATA={
    "quota": "免费 1 个月：2核2G/3M、2核4G/5M、4核8G/12M（gaoyy9 2026-12-14 CST 帖）",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://cloud.tencent.com/act/pro/free",
    "api": "",
    "deadline": ""
@@ -1238,6 +1346,7 @@ const DATA={
    "quota": "免费ChatGPT Plus/Codex access-code名额",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://www.geeksforgeeks.org/build-with-codex-access-code",
    "api": "",
    "deadline": ""
@@ -1248,6 +1357,7 @@ const DATA={
    "quota": "WinX MediaTrans终身许可证（无免费更新）",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://www.winxdvd.com/giveaway/advent-calendar.htm",
    "api": "",
    "deadline": ""
@@ -1258,6 +1368,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://app.engelmann.com/r/moviejack/en",
    "api": "",
    "deadline": ""
@@ -1268,6 +1379,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://dev.nebius.com/builders",
    "api": "",
    "deadline": ""
@@ -1278,6 +1390,7 @@ const DATA={
    "quota": "帖称免费 eSIM 1GB/7 天、免绑卡，人工审核 12-24 小时，覆盖地区未核实",
    "date": "2026-12-14",
    "status": "已结束",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1288,6 +1401,7 @@ const DATA={
    "quota": "SwifDoo PDF Pro Windows 已激活",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://www.swifdoo.com/usercenter",
    "api": "",
    "deadline": ""
@@ -1298,6 +1412,7 @@ const DATA={
    "quota": "ssh new@hypervm.sh 15分钟1核512MB Ubuntu，免注册免绑卡",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://hypervm.sh/",
    "api": "",
    "deadline": ""
@@ -1308,6 +1423,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://inference.dahl.global/",
    "api": "",
    "deadline": ""
@@ -1318,6 +1434,7 @@ const DATA={
    "quota": "帖称入选送一年 X Ultra（标价 $2400）+ 旧金山启动会差旅 + 黑客松差旅报销",
    "date": "2026-12-14",
    "status": "已结束",
+   "claim": "需审核验证",
    "url": "https://grok.com/campus-leads",
    "api": "",
    "deadline": ""
@@ -1328,6 +1445,7 @@ const DATA={
    "quota": "帖称认证通过送6个月专属会员+每月专属积分（未核实官网）",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1338,6 +1456,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://getip.online/dashboard",
    "api": "",
    "deadline": ""
@@ -1348,6 +1467,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://opencsg.com/",
    "api": "https://opencsg.com/aigateway/v1",
    "deadline": ""
@@ -1358,6 +1478,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://www.ucloud-global.com/zh/promotion/token-offer",
    "api": "",
    "deadline": ""
@@ -1368,6 +1489,7 @@ const DATA={
    "quota": "帖称注册送$30、日签约$3，可用Astra",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "签到任务",
    "url": "https://velunqi.asia/",
    "api": "",
    "deadline": ""
@@ -1378,6 +1500,7 @@ const DATA={
    "quota": "450 credits（450/450，≈$4.50）",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://app.pwr.build/billing",
    "api": "https://app.pwr.build/",
    "deadline": ""
@@ -1388,6 +1511,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "https://synap402.com/v1",
    "deadline": ""
@@ -1398,6 +1522,7 @@ const DATA={
    "quota": "Free Tier零成本，typhoon-v2.5-30b-a3b-instruct与typhoon-v2.1-12b-instruct",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://opentyphoon.ai/",
    "api": "https://api.opentyphoon.ai/",
    "deadline": ""
@@ -1408,6 +1533,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "https://www.teleai.com.cn/",
    "api": "",
    "deadline": "2026-12-15"
@@ -1418,6 +1544,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1428,6 +1555,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "已结束",
+   "claim": "需审核验证",
    "url": "https://console.byteplus.com/",
    "api": "https://ark.ap-southeast.bytepluses.com/api/v3",
    "deadline": ""
@@ -1438,6 +1566,7 @@ const DATA={
    "quota": "每日50免费额度；500积分需连首个AI+首调",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://waypoint.ing/dashboard",
    "api": "",
    "deadline": ""
@@ -1448,6 +1577,7 @@ const DATA={
    "quota": "30积分已耗尽，nex-n2.6已没",
    "date": "2026-12-14",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://platform.moss.cn/app/api-keys",
    "api": "https://api.mosi.cn/",
    "deadline": ""
@@ -1458,6 +1588,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://ultra-fast-buildathon.fireworks.ai/",
    "api": "",
    "deadline": ""
@@ -1468,6 +1599,7 @@ const DATA={
    "quota": "Credits left 0，₹100免费额度未到账",
    "date": "2026-12-14",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://indus.sarvam.ai/key-management",
    "api": "https://api.sarvam.ai/",
    "deadline": ""
@@ -1478,6 +1610,7 @@ const DATA={
    "quota": "gpt-6.3-astra已下线，只剩gpt-6.1-sol",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "签到任务",
    "url": "",
    "api": "https://sub.omniai.cc/v1/responses",
    "deadline": ""
@@ -1488,6 +1621,7 @@ const DATA={
    "quota": "公益站额度待核实",
    "date": "2026-12-14",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1498,6 +1632,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "签到任务",
    "url": "https://keyruo.com/redeem",
    "api": "",
    "deadline": ""
@@ -1508,6 +1643,7 @@ const DATA={
    "quota": "免费邮箱",
    "date": "2026-12-14",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://emayler.com/",
    "api": "",
    "deadline": ""
@@ -1518,6 +1654,7 @@ const DATA={
    "quota": "Free 2核 / 5GB 笔记本环境，闲置 15 分钟关机、连续 8 小时停，无 GPU",
    "date": "2026-12-13",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://deepnote.com/",
    "api": "https://api.deepnote.com/",
    "deadline": ""
@@ -1528,6 +1665,7 @@ const DATA={
    "quota": "钱包$0，靠免费模型gpt-6.2-astra-free 640K",
    "date": "2026-12-13",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "https://app.pirouter.ai/",
    "api": "https://api.pirouter.ai/v1",
    "deadline": ""
@@ -1538,6 +1676,7 @@ const DATA={
    "quota": "Free 8000 credits（2027-01-13重置），并发5，s3-pro-free免费",
    "date": "2026-12-13",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://fish.audio/",
    "api": "https://api.fish.audio/",
    "deadline": ""
@@ -1548,6 +1687,7 @@ const DATA={
    "quota": "官网核实新户$10 credits free",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://app.hoonify.ai/sign-up",
    "api": "",
    "deadline": ""
@@ -1558,6 +1698,7 @@ const DATA={
    "quota": "首年 0 元（优惠码活动），第二年起付费",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1568,6 +1709,7 @@ const DATA={
    "quota": "免费长期空间最高 205TB（年限每满 1 年 5TB + 付费支持空间）",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": "2027-02-20"
@@ -1578,6 +1720,7 @@ const DATA={
    "quota": "免费2GB全球流量/5天，eSIM",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://www.knowroaming.com/zh/traveloffer",
    "api": "",
    "deadline": ""
@@ -1588,6 +1731,7 @@ const DATA={
    "quota": "0.5 核 / 512MB+1GB swap / 5GB NVMe / 公网 IPv6 / root+Docker，无到期日",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1598,6 +1742,7 @@ const DATA={
    "quota": "免费 1 个月标准版 4核8G/50M/120G",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": "2026-12-30"
@@ -1608,6 +1753,7 @@ const DATA={
    "quota": "新户 3000 积分 + 日签 300",
    "date": "2026-12-13",
    "status": "待验证",
+   "claim": "签到任务",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1618,6 +1764,7 @@ const DATA={
    "quota": "Spark €0：1 核 / 2GB RAM / 2GB 盘，500 CPU 秒/天，常驻",
    "date": "2026-12-12",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://portal.uppcoder.com/cust-portal/stacks/7031",
    "api": "",
    "deadline": ""
@@ -1628,6 +1775,7 @@ const DATA={
    "quota": "Dawn计划；LA KVM 100%CPU/5GB/25GB需100 Sun",
    "date": "2026-12-12",
    "status": "待验证",
+   "claim": "签到任务",
    "url": "https://me.solare.cc/",
    "api": "",
    "deadline": ""
@@ -1638,6 +1786,7 @@ const DATA={
    "quota": "基础档 $5/天、60次/分钟；三模型",
    "date": "2026-12-12",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "https://developer.amd.com.cn/",
    "api": "https://developer.amd.com.cn/radeon/api/v1",
    "deadline": ""
@@ -1648,6 +1797,7 @@ const DATA={
    "quota": "deepseek-v4.1-flash-1017曾$0输入/$0输出，无卡",
    "date": "2026-12-12",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "",
    "api": "https://api.runcomputer.id/v1",
    "deadline": ""
@@ -1658,6 +1808,7 @@ const DATA={
    "quota": "免费 NAT VPS Plan A：1 核共享 / 256MB / 5GB SSD / 20Mbps 不限流量 / 1 SSH + 5 转发端口",
    "date": "2026-12-12",
    "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1668,6 +1819,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-12",
    "status": "待验证",
+   "claim": "联系客服发放",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1678,6 +1830,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-12",
    "status": "已结束",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1688,6 +1841,7 @@ const DATA={
    "quota": "免费扩容 1T",
    "date": "2026-12-12",
    "status": "待验证",
+   "claim": "需审核验证",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1698,6 +1852,7 @@ const DATA={
    "quota": "永久免费档 USW1：10GB 流量/月、1M HTTP 请求/月、4 CPU 时/月，无卡",
    "date": "2026-12-01",
    "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
@@ -1705,7 +1860,7 @@ const DATA={
  ]
 };
 const TRAFFIC={"views14": 0, "uniques14": 0, "clones14": 0, "gzipKB": 12.2};
-let st="";
+let st="",claim="";
 (function renderHeat(){
 const byDate={};
 DATA.items.forEach(i=>{byDate[i.date]=(byDate[i.date]||0)+1});
@@ -1754,13 +1909,22 @@ const sts=document.getElementById('sts');
 const b=document.createElement('button');b.className='chip'+(s===st?' on':'');
 b.textContent=s||'全部状态';b.onclick=()=>{st=s;[...sts.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
 sts.append(b)});
+const claimsEl=document.getElementById('claims');
+["","注册即得","联系客服发放","需审核验证","签到任务","抽奖领取"].forEach(s=>{
+const n=s?DATA.items.filter(i=>i.claim===s).length:DATA.items.length;
+if(s&&!n)return;
+const b=document.createElement('button');b.className='chip'+(s===claim?' on':'');
+b.textContent=(s||'全部领取方式')+' '+n;b.onclick=()=>{claim=s;[...claimsEl.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
+claimsEl.append(b)});
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function card(i){
 const cls=i.status==='已实测可用'?'ok':i.status==='已结束'?'end':'wait';
 const links=[i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">官网/控制台</a>':'',
 i.api?'<a href="'+esc(i.api)+'" target="_blank" rel="noopener noreferrer">API</a>':''].filter(Boolean).join(' · ');
+const ccls=i.claim==='注册即得'?'claim-instant':i.claim==='联系客服发放'?'claim-support':'claim-other';
 return '<div class="card"><h3>'+esc(i.service)+'</h3>'
 +'<div class="meta">'+esc(i.category)+' <span class="st '+cls+'">'+esc(i.status)+'</span>'
++(i.claim?' <span class="claim '+ccls+'">'+esc(i.claim)+'</span>':'')
 +(i.deadline?' <span class="dl">截止 '+esc(i.deadline)+'</span>':'')+'</div>'
 +'<div class="q">'+esc(i.quota||'额度见官网')+'</div>'
 +(links?'<div style="margin-top:8px">'+links+'</div>':'')+'</div>';
@@ -1776,9 +1940,10 @@ return {rel:rel,wk:wk};
 function render(){
 const q=document.getElementById('q').value.trim().toLowerCase(),cat=catSel.value;
 const items=DATA.items.filter(i=>(!st||i.status===st)&&(!cat||i.category===cat)
-&&(!q||(i.service+i.quota).toLowerCase().includes(q)));
+&&(!claim||i.claim===claim)
+&&(!q||(i.service+i.quota+(i.claim||'')).toLowerCase().includes(q)));
 document.getElementById('n').textContent=items.length;
-const filtering=!!(q||cat||st);
+const filtering=!!(q||cat||st||claim);
 const groups=new Map();
 items.forEach(i=>{if(!groups.has(i.date))groups.set(i.date,[]);groups.get(i.date).push(i)});
 let idx=0;
