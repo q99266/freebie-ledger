@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 341,
+ "count": 350,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1682,6 +1682,105 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://www.zhuanyes.com/xianbao/730957.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "ZCode 周末送1亿 GLM-5.4 tokens（12-18 19:54）",
+   "category": "API",
+   "quota": "两批先到先得；使用期至12-21 09:00；Start Plan使用",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://zcode.z.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】iuiu 网页小游戏挑战赛 $500 现金池（12-18 19:22）",
+   "category": "现金",
+   "quota": "第一名$200+1年Studio；其余合格作品平分$300；Top10送1年Studio",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://11i.xyz/jam",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "【福利】AnyStitch iOS长截图永久Pro送码（12-18 19:21）",
+   "category": "福利",
+   "quota": "100枚永久码+100枚年度码（原¥19.80）；评论区先放20枚先兑先得",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/ShuaiMilo/status/2133885340603863294",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Arena API 赠$25额度（12-18 18:45）",
+   "category": "API",
+   "quota": "$25额度；40+模型含Opus/GPT/Gemini/DeepSeek",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://platform.arena.ai/signup",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "SureThing 免卡注册约2000分（12-18 19:46）",
+   "category": "API",
+   "quota": "注册500分+新手任务750分；合计约2000分；含对话/生图/视频模型",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "http://surething.io/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "GitHub Codespaces 个人免费档（12-18 21:00）",
+   "category": "服务器",
+   "quota": "2核8GB；每月120核小时+15GB存储",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://github.com/codespaces",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Roboflow 免费档每月10 credits【视觉非chat】（12-18 18:07）",
+   "category": "API",
+   "quota": "每月10 credits约训30个视觉模型/8万次推理；20项目；Serverless API",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://roboflow.com/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "CubePath $200 绑卡验证到账（12-18 17:52）",
+   "category": "服务器",
+   "quota": "$200可开VPS/K8s；不能用于AI Gateway；码WELCOME200",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://x.com/kangkangqiseso/status/2133862997986611470",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Extend $100文档API/Krisp $30等汇总待核（12-18 17:52）",
+   "category": "API",
+   "quota": "Extend $100约1万页解析【文档非chat】；Krisp $30人声隔离约166小时/12个月【语音非chat】；defectly.ai $10浏览器测试；Retell $10语音约80-90分钟；Wispbyte 512MB免费托管每14天登录；Qdrant Cloud免费向量库闲置4周删",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/kangkangqiseso/status/2133862997986611470",
    "api": "",
    "deadline": ""
   },
