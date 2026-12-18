@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 241,
+ "count": 242,
  "items": [
   {
    "service": "国家超算互联网",
@@ -608,14 +608,14 @@
    "deadline": ""
   },
   {
-   "service": "Enzonic Deploy",
-   "category": "服务器",
-   "quota": "Deploy免费托管200项目/140-150GB带宽；VPN免费100GB/月WireGuard 1设备50Mbit/s",
-   "date": "2026-12-17",
-   "status": "已实测可用",
+   "service": "AssemblyAI",
+   "category": "API",
+   "quota": "$50 free credits【语音非chat】",
+   "date": "2026-12-18",
+   "status": "待验证",
    "claim": "注册即得",
-   "url": "https://vpn.enzonic.com/app",
-   "api": "",
+   "url": "https://www.assemblyai.com/dashboard/home",
+   "api": "https://api.assemblyai.com/",
    "deadline": ""
   },
   {
@@ -627,6 +627,39 @@
    "claim": "注册即得",
    "url": "https://dash.neoheberg.fr/login",
    "api": "https://dash.neoheberg.fr/mcp",
+   "deadline": ""
+  },
+  {
+   "service": "InstaBox",
+   "category": "服务器",
+   "quota": "免费1台 4vCPU/8GiB/20GiB数据盘；100GiB/月出站；空闲30min暂停",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://dashboard.instabox.sh/machines",
+   "api": "https://api.instabox.sh/",
+   "deadline": ""
+  },
+  {
+   "service": "Simular Box Free",
+   "category": "服务器",
+   "quota": "",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://platform.simular.ai/",
+   "api": "https://mcp.box.simular.ai/mcp",
+   "deadline": ""
+  },
+  {
+   "service": "Enzonic Deploy",
+   "category": "服务器",
+   "quota": "Deploy免费托管200项目/140-150GB带宽；VPN免费100GB/月WireGuard 1设备50Mbit/s",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://vpn.enzonic.com/app",
+   "api": "",
    "deadline": ""
   },
   {
@@ -803,17 +836,6 @@
    "claim": "联系客服发放",
    "url": "https://dashboard.9http.com/overview",
    "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "InstaBox",
-   "category": "服务器",
-   "quota": "免费1台 4vCPU/8GiB/20GiB数据盘；100GiB/月出站；空闲30min暂停",
-   "date": "2026-12-17",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://dashboard.instabox.sh/machines",
-   "api": "https://api.instabox.sh/",
    "deadline": ""
   },
   {
@@ -1078,17 +1100,6 @@
    "claim": "抽奖领取",
    "url": "https://www.nodeseek.com/post-1131052-1",
    "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Simular Box Free",
-   "category": "服务器",
-   "quota": "",
-   "date": "2026-12-17",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://platform.simular.ai/",
-   "api": "https://mcp.box.simular.ai/mcp",
    "deadline": ""
   },
   {
@@ -2071,6 +2082,17 @@
    "deadline": ""
   },
   {
+   "service": "Altare 免费服务器",
+   "category": "服务器",
+   "quota": "Debian13 4GiB/125%CPU/15GiB；Always Free无到期",
+   "date": "2026-12-14",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://console.altare.gg/",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "OpenAI Codex for OSS",
    "category": "API",
    "quota": "入选给 6 个月 ChatGPT Pro（含 Codex）+ Codex Security 条件访问 + API credits",
@@ -2210,17 +2232,6 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Altare 免费服务器",
-   "category": "服务器",
-   "quota": "Debian13 4GiB/125%CPU/15GiB；Always Free无到期",
-   "date": "2026-12-14",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://console.altare.gg/",
    "api": "",
    "deadline": ""
   },
