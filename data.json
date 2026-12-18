@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 287,
+ "count": 296,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1114,6 +1114,83 @@
    "deadline": ""
   },
   {
+   "service": "【抽奖】美的抽1800+份实物（12-18 16:29）",
+   "category": "线报活动",
+   "quota": "美的Midea微信小程序抽奖；1800+份实物；非必中；奖品明细/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488078.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】华硕中北活动非必中（12-18 16:23）",
+   "category": "线报活动",
+   "quota": "华硕中北微信活动试试；非必中；奖品/门槛/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488079.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】南银法巴金融新活动（12-18 16:25）",
+   "category": "线报活动",
+   "quota": "南银法巴金融新活动；奖品/金额/门槛/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488080.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】工行湘约1元立减金补了（12-18 16:42）",
+   "category": "线报活动",
+   "quota": "工行湘约1元立减金已补货；入口/门槛/截止未明示；疑限湖南",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488084.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】贝因美小程序试实物反馈益生菌（12-18 16:56）",
+   "category": "线报活动",
+   "quota": "贝因美官网微信小程序试实物；有反馈中益生菌；非必中；截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488085.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】工行小程序领1元立减金（12-18 17:05）",
+   "category": "线报活动",
+   "quota": "工行微信小程序可领1元立减金；门槛/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/730915.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】甜啦啦集卡抽3000份免单+1000张8元兑换券（12-18 17:09）",
+   "category": "线报活动",
+   "quota": "甜啦啦两个抽奖：集卡抽3000份免单；另一抽1000张8元兑换券；入口/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "NeoHeberg 免费 VPS",
    "category": "服务器",
    "quota": "VPS FREE 0 Coin/月：1vCPU/512MB/5GB SSD/250GB流量/IPv6 only；Debian 13 LXC；网速上限10Mbps",
@@ -2111,6 +2188,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/xiaodigu/7781873.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】三网超流量扣费退回反馈66元（12-16 22:12）",
+   "category": "线报活动",
+   "quota": "移动/电信/联通今年超流量扣话费可找App人工客服申请退回；反馈66元秒到；非必退",
+   "date": "2026-12-16",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.iqnew.com/activity/217074.html",
    "api": "",
    "deadline": ""
   },
@@ -3134,6 +3222,17 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】移动网龄领2G日流量+免费会员+30元电影票（12-11 22:09）",
+   "category": "线报活动",
+   "quota": "移动用户最少2G免费日流量包；按网龄领2-3张30元电影票；V3-V5等级每月领免费会员",
+   "date": "2026-12-11",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488083.htm",
    "api": "",
    "deadline": ""
   },
