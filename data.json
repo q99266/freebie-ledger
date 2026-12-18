@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 282,
+ "count": 287,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1056,6 +1056,61 @@
    "claim": "注册即得",
    "url": "https://app.diffbot.com/",
    "api": "https://api.diffbot.com/v3",
+   "deadline": ""
+  },
+  {
+   "service": "Jina AI",
+   "category": "API",
+   "quota": "Search 100RPM【搜索/抽取非chat】",
+   "date": "2026-12-18",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://jina.ai/",
+   "api": "https://r.jina.ai/ ; https://s.jina.ai",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招行浏览抽好礼抽0.1-88元现金红包（12-18 15:52）",
+   "category": "线报活动",
+   "quota": "微信打开活动地址跳转招行；完成浏览任务得1次抽奖机会；抽0.1-88元现金红包；概率中大奖；截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.iqnew.com/activity/217073.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】东方财富成就分享红包2个（12-18 16:08）",
+   "category": "线报活动",
+   "quota": "东方财富成就分享红包2个；金额/门槛/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488075.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】联通数村弹窗任务抽红包（12-18 16:10）",
+   "category": "线报活动",
+   "quota": "联通数村小程序弹窗做任务抽红包；抽到红包需加入村庄提现；金额/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488076.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】芒果TV福袋抽实物+打卡领现金/实物（12-18 16:11）",
+   "category": "线报活动",
+   "quota": "芒果TV App搜芒果福袋；双旦好礼抽不停做任务赚钻石抽实物；下拉打卡免费得好礼可得现金/实物；概率低；截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488073.htm",
+   "api": "",
    "deadline": ""
   },
   {
