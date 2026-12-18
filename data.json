@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 313,
+ "count": 314,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1375,6 +1375,17 @@
    "claim": "注册即得",
    "url": "https://www.zhuanyes.com/xianbao/730918.html",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "MegaNova AI 免费API",
+   "category": "API",
+   "quota": "10模型各50请求/天合计500/天；60RPM/200K TPM",
+   "date": "2026-12-18",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://console.meganova.ai/",
+   "api": "https://api.meganova.ai/v1",
    "deadline": ""
   },
   {
