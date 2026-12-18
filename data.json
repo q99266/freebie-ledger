@@ -2865,11 +2865,11 @@
   {
    "service": "AMD Developer Cloud $100",
    "category": "服务器",
-   "quota": "$100额度30天过期需申请说明GPU计划",
+   "quota": "AMD AI Developer Program会员；Developer Cloud $100 introductory credit；申请审核后激活；激活后30天过期",
    "date": "2026-12-15",
    "status": "待验证",
-   "claim": "需审核验证",
-   "url": "https://devcloud.amd.com/login",
+   "claim": "注册即得",
+   "url": "https://developer.amd.com/cloud-credit",
    "api": "",
    "deadline": ""
   },
