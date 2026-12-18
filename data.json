@@ -1,51 +1,7 @@
 {
  "updated": "2026-12-18",
- "count": 196,
+ "count": 198,
  "items": [
-  {
-   "service": "VLM Run",
-   "category": "API",
-   "quota": "新号$10一次性余额免绑卡10次/分钟【文档/图片/视频理解非chat】",
-   "date": "2026-12-18",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://vlm.run/pricing",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Qoder × Flova 无限创作",
-   "category": "积分",
-   "quota": "200 Flova积分(150 Wan3.0+50通用)【视频生成非chat】，视频大赛奖金池5万-10万元",
-   "date": "2026-12-18",
-   "status": "待验证",
-   "claim": "其他",
-   "url": "https://docs.qoder.com/events/flova-video-challenge",
-   "api": "",
-   "deadline": "2026-12-22"
-  },
-  {
-   "service": "Epic 圣诞连送《沙石镇时光》",
-   "category": "其他",
-   "quota": "【福利】限免游戏一份",
-   "date": "2026-12-18",
-   "status": "待验证",
-   "claim": "其他",
-   "url": "",
-   "api": "",
-   "deadline": "2026-12-19"
-  },
-  {
-   "service": "zone.cf 免费域名",
-   "category": "域名",
-   "quota": "免费域名3年支持自定义NS，GitHub账号满6个月+邀请码",
-   "date": "2026-12-18",
-   "status": "待验证",
-   "claim": "其他",
-   "url": "http://zone.cf/",
-   "api": "",
-   "deadline": ""
-  },
   {
    "service": "国家超算互联网",
    "category": "API",
@@ -93,12 +49,12 @@
   {
    "service": "Decodo Web Data API",
    "category": "API",
-   "quota": "$5 free credit/每月最高10K请求",
+   "quota": "$5 free credit/每月最高10K请求【爬虫非chat】",
    "date": "2026-12-18",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
-   "url": "https://decodo.com/web-data-api",
-   "api": "",
+   "url": "https://dashboard.decodo.com/web-data/playground",
+   "api": "https://data.decodo.com/v1/scrape",
    "deadline": ""
   },
   {
@@ -172,7 +128,7 @@
    "category": "API",
    "quota": "free models 200 req/day + 20/min，每日重置，免绑卡",
    "date": "2026-12-18",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://app.requesty.ai/",
    "api": "https://router.requesty.ai/v1",
@@ -196,6 +152,72 @@
    "date": "2026-12-18",
    "status": "待验证",
    "claim": "抽奖领取",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Epic 圣诞连送《沙石镇时光》",
+   "category": "其他",
+   "quota": "【福利】限免游戏一份",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-19"
+  },
+  {
+   "service": "Qoder × Flova 无限创作",
+   "category": "积分",
+   "quota": "200 Flova积分(150 Wan3.0+50通用)【视频生成非chat】",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://docs.qoder.com/events/flova-video-challenge",
+   "api": "",
+   "deadline": "2026-12-22"
+  },
+  {
+   "service": "VLM Run",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://vlm.run/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "zone.cf 免费域名",
+   "category": "域名",
+   "quota": "免费域名3年支持自定义NS不需积分",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "http://zone.cf/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "线报站巡检（爱Q/好赚网/网猴）",
+   "category": "其他",
+   "quota": "公众号活动/抽奖/现金/立减金/实物/话费电费券/银行立减金/免费会员/游戏礼包/课程资格/网盘扩容",
+   "date": "2026-12-18",
+   "status": "已实测可用",
+   "claim": "抽奖领取",
+   "url": "https://www.iqnew.com/post/new_100",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "合并订阅6组简化",
+   "category": "其他",
+   "quota": "6组简化分组：手动/自动/故障转移/自建/家宽/三网通",
+   "date": "2026-12-18",
+   "status": "已实测可用",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
