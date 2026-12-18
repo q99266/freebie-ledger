@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 281,
+ "count": 282,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1045,6 +1045,17 @@
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488059.htm",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Diffbot Free",
+   "category": "API",
+   "quota": "10,000 credits/月；1 thread；免绑卡",
+   "date": "2026-12-18",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://app.diffbot.com/",
+   "api": "https://api.diffbot.com/v3",
    "deadline": ""
   },
   {
