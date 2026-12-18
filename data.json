@@ -206,7 +206,7 @@
    "quota": "公众号活动/抽奖/现金/立减金/实物/话费电费券/银行立减金/免费会员/游戏礼包/课程资格/网盘扩容",
    "date": "2026-12-18",
    "status": "已实测可用",
-   "claim": "抽奖领取",
+   "claim": "公众号/小程序",
    "url": "https://www.iqnew.com/post/new_100",
    "api": "",
    "deadline": ""
@@ -569,7 +569,7 @@
    "quota": "",
    "date": "2026-12-17",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "公众号/小程序",
    "url": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
    "api": "",
    "deadline": ""
@@ -2065,7 +2065,7 @@
    "quota": "免费 1 个月标准版 4核8G/50M/120G",
    "date": "2026-12-13",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "公众号/小程序",
    "url": "",
    "api": "",
    "deadline": "2026-12-30"
