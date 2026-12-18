@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 251,
+ "count": 258,
  "items": [
   {
    "service": "国家超算互联网",
@@ -714,6 +714,83 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488032.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Steel Launch 云浏览器",
+   "category": "API",
+   "quota": "$30一次性额度90天【云浏览器非chat】约300浏览器小时",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://steel.dev/docs/platform/pricing",
+   "api": "https://api.steel.dev/",
+   "deadline": ""
+  },
+  {
+   "service": "MixRoute",
+   "category": "API",
+   "quota": "$5免费额度永不过期；先只跑免费模型",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://console.mixroute.ai/",
+   "api": "https://api.mixroute.ai/v1",
+   "deadline": ""
+  },
+  {
+   "service": "Exa for Startups",
+   "category": "API",
+   "quota": "审核通过起始额度（帖称$2500；6个月）+充值1:1匹配最高$5000【搜索非chat】",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://exa.ai/startups",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Bitdefender Premium Security 90天试用",
+   "category": "福利",
+   "quota": "90天免费试用5台设备含无限流量VPN；免绑卡",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.bitdefender.com/pages/consumer/en/new/trial/ps-summer",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Lovable 移动端App活动",
+   "category": "积分",
+   "quota": "最高20免费credits",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://docs.lovable.dev/features/mobile-apps",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】轻轻相册清理 Pro终身版兑换",
+   "category": "福利",
+   "quota": "Pro终身版（国区¥68）通用兑换码人人可兑",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://apps.apple.com/cn/app/id6801997805",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "Vyce Cloud Vps-Mini",
+   "category": "服务器",
+   "quota": "1核2GB/6GB盘/公网IPv6/root SSH",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
    "api": "",
    "deadline": ""
   },
