@@ -205,7 +205,7 @@ sed -i 's/^ZSH_THEME=.*/ZSH_THEME="robbyrussell"/' ~/.zshrc</pre>
 <div class="groupbar"><span>按发现日期分组 · 最新在前（点日期展开/收起）</span>
 <span class="acts"><button class="chip" id="expandAll" type="button">展开全部</button><button class="chip" id="collapseAll" type="button">收起全部</button></span></div>
 <div id="groups"></div>
-<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。领取方式：注册即得=注册/登录后自动到账或自助开通；联系客服发放=注册后还须找在线客服/TG/邮件人工发额度，别只注册就等到账；另有需审核验证、签到任务、抽奖领取、公众号/小程序（微信公众号/小程序内参与，线报站巡查的活动多属此类）。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
+<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。领取方式：注册即得=注册/登录后自动到账或自助开通；联系客服发放=注册后还须找在线客服/TG/邮件人工发额度，别只注册就等到账；另有需审核验证、签到任务、抽奖领取、公众号/小程序（微信公众号/小程序内参与）。分类里「线报活动」为线报站巡查到的具体活动（公众号/小程序抽奖、立减金、实物等），与服务器/API 白嫖分开，标题后为最早发布时间。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
 </div>
 <script>
 const DATA={
@@ -412,7 +412,7 @@ const DATA={
   },
   {
    "service": "【抽奖】平安好车主抽奖（12-18 08:14）",
-   "category": "抽奖",
+   "category": "线报活动",
    "quota": "奖品心相印抽纸8包等实物；微信小程序每日抽1次非必中；截止未明示",
    "date": "2026-12-18",
    "status": "待验证",
@@ -940,7 +940,7 @@ const DATA={
   },
   {
    "service": "【抽奖】中华百日同庆抽奖（12-17 11:34）",
-   "category": "抽奖",
+   "category": "线报活动",
    "quota": "奖品中华香烟2包/中华马克杯等实物；微信公众号注册登录后抽奖；截止未明示",
    "date": "2026-12-17",
    "status": "待验证",
@@ -951,7 +951,7 @@ const DATA={
   },
   {
    "service": "【福利】瑞幸x原神试抽（12-17 10:27）",
-   "category": "福利",
+   "category": "线报活动",
    "quota": "3万份咖啡兔箪+3万份升杯券；瑞幸咖啡小程序每日抽1次；截止未明示",
    "date": "2026-12-17",
    "status": "待验证",
@@ -962,7 +962,7 @@ const DATA={
   },
   {
    "service": "【现金】农行信用卡微信摇一摇（12-17 11:37）",
-   "category": "现金",
+   "category": "线报活动",
    "quota": "反馈50元立减金；需农行信用卡；微信小程序摇一摇；截止未知",
    "date": "2026-12-17",
    "status": "待验证",
@@ -1391,7 +1391,7 @@ const DATA={
   },
   {
    "service": "【现金】光大银行抽微信立减金（12-16 15:27）",
-   "category": "现金",
+   "category": "线报活动",
    "quota": "亲测20元微信立减金；微信打开完成任务答题抽奖；截止未明示",
    "date": "2026-12-16",
    "status": "待验证",
@@ -2467,9 +2467,12 @@ const themeBtns=[...document.querySelectorAll('.theme button')];
 function setTheme(t){document.documentElement.dataset.theme=t;try{t==='auto'?localStorage.removeItem('freebie-theme'):localStorage.setItem('freebie-theme',t)}catch(e){}themeBtns.forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
 themeBtns.forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
 setTheme(document.documentElement.dataset.theme||'auto');
-const cats=[...new Set(DATA.items.map(i=>i.category))];
+const catOrder=["线报活动","服务器","API","家宽","网盘","域名","积分","现金","抽奖","福利","其他"];
+const cats=[...new Set(DATA.items.map(i=>i.category))]
+.sort((a,b)=>{const x=catOrder.indexOf(a),y=catOrder.indexOf(b);return (x<0?99:x)-(y<0?99:y)});
 const catSel=document.getElementById('cat');
-cats.forEach(c=>{const o=document.createElement('option');o.value=o.textContent=c;catSel.append(o)});
+cats.forEach(c=>{const o=document.createElement('option');o.value=c;
+o.textContent=c+' '+DATA.items.filter(i=>i.category===c).length;catSel.append(o)});
 const sts=document.getElementById('sts');
 ["","已实测可用","待验证","已结束"].forEach(s=>{
 const b=document.createElement('button');b.className='chip'+(s===st?' on':'');
