@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 350,
+ "count": 353,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1781,6 +1781,39 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://x.com/kangkangqiseso/status/2133862997986611470",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】小米应用商店种果树签到领实物（12-18 21:03）",
+   "category": "线报活动",
+   "quota": "种树得水果/现金/牛奶/月卡/瑞幸",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://www.zhuanyes.com/xianbao/730965.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】微信摇优惠霸王买一赠一/工行达标券（12-18 21:27）",
+   "category": "线报活动",
+   "quota": "霸王买一赠一券；工行达标券；每7天金币换提现券",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/730968.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】微信小店卡包签到7天得5元无门槛券（12-18 21:34）",
+   "category": "线报活动",
+   "quota": "待核实）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://www.zhuanyes.com/xianbao/730970.html",
    "api": "",
    "deadline": ""
   },
