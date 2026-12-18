@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 230,
+ "count": 239,
  "items": [
   {
    "service": "国家超算互联网",
@@ -484,6 +484,105 @@
    "claim": "注册即得",
    "url": "https://dashboard.exa.ai/",
    "api": "https://api.exa.ai/",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】天下抽两次0.8元提现（12-18 11:35）",
+   "category": "线报活动",
+   "quota": "抽两次0.8元可提现（反馈1分多钟到账）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488006.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】vivo和平精英回归领6Q币（12-18 11:44）",
+   "category": "线报活动",
+   "quota": "6Q币",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488009.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】煲珠公炼珠成金抽券（12-18 11:53）",
+   "category": "线报活动",
+   "quota": "饮品券等（奖品未明示）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488011.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝数币节领16元/转盘抽奖（12-18 11:54）",
+   "category": "线报活动",
+   "quota": "16元交行/网商银行权益（微博口径）+转盘每日抽",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488014.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】电信App翻牌赢2元话费（12-18 12:00）",
+   "category": "线报活动",
+   "quota": "2元话费",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488012.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】毛铺草本荟小程序积分种实物（12-18 12:04）",
+   "category": "线报活动",
+   "quota": "积分种实物（具体实物未明示）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488016.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】天下预约抽红包可提现（12-18 12:09）",
+   "category": "线报活动",
+   "quota": "预约抽红包可直接提现（金额未明示）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488014.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】元宝App期末宝典抽京东e卡等（12-18 12:10）",
+   "category": "线报活动",
+   "quota": "每天抽10.5万份京东1/2/3/5元e卡+腾讯视频月卡/酷狗音乐等",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488015.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】工行四个活动概率中1.08元（12-18 12:14）",
+   "category": "线报活动",
+   "quota": "概率中1.08元（非必中）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488018.htm",
+   "api": "",
    "deadline": ""
   },
   {
