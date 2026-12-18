@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 436,
+ "count": 442,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -406,6 +406,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/haodan/7808765.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "ChatGPT Free/Go免费试用Codex",
+   "category": "API",
+   "quota": "用量有限；额度未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://chatgpt.com/codex/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】FolioPDF终身Pro内购限免（12-19 01:45）",
+   "category": "福利",
+   "quota": "原价$19.99终身Pro限免",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://apps.apple.com/app/id6843590176",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AWS Quick每月10小时免费额度",
+   "category": "API",
+   "quota": "每月10小时；每月1号重置（帖称未核实）",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "http://aws.amazon.com/cn/quick",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "HyperFrames开源本地渲染",
+   "category": "其他",
+   "quota": "",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】酷安网易云音乐会员（12-19 01:19）",
+   "category": "线报活动",
+   "quota": "网易云会员时长未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kuan/7808569.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】芯查查新用户注册免费领数据线（12-19 05:24）",
+   "category": "线报活动",
+   "quota": "数据线1条；帖称只剩3个",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kuan/7808878.html",
    "api": "",
    "deadline": ""
   },
