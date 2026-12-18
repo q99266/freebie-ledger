@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 408,
+ "count": 423,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -98,6 +98,171 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7808218.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "DSHAPI免费领10.88亿Token",
+   "category": "API",
+   "quota": "注册满1小时可领；领取后36小时有效；最多15并发；主要DeepSeek V4.1 Flash；兼容OpenAI/Anthropic",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dshapi.icu/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "localhost.cc免费子域名",
+   "category": "域名",
+   "quota": "xxx.localhost.cc自选前缀；可改解析绑服务器/CDN/HTTPS；帖称每年免费续一次",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://localhost.cc/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "VIP Cloud 12月免费机洛杉矶1核2G",
+   "category": "服务器",
+   "quota": "洛杉矶1核2G/20G硬盘/30Mbps/100G流量；帖称独立原生IP；免费实例禁止搭代理",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.vipserver.cloud/cart/goods.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Agnes AI agnes-3.0-flash API限时0元",
+   "category": "API",
+   "quota": "pro至12-31夜间周末7折",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.agnes-ai.com/en/docs/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Hanzo AI新号5美元试用额度",
+   "category": "API",
+   "quota": "注册送5美元30天有效",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://zen.hanzo.ai/docs/api/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Impulse AI免费档自主ML工程师",
+   "category": "其他",
+   "quota": "自主ML工程师Agent可接Claude/Codex等MCP；OAuth注册帖称免绑卡；用量上限未公布",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dddd.zone/post/impulse-ai-offers-free-access-to-its-autonomous-ml-engineer-agent",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AtomicMail免费加密邮箱",
+   "category": "其他",
+   "quota": "免费邮箱加10个别名；帖称无限存储无试用期不用绑卡无需手机号",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://atomicmail.io/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Gemini Helium进AI Studio免费档",
+   "category": "API",
+   "quota": "模型gemini-helium 1M上下文；AI Studio免费档可直接用；API标价输入1.5输出7.5美元每M",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://aistudio.google.com/prompts/new_chat",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "defi.com入选开户送域名",
+   "category": "域名",
+   "quota": "入选开户送一个域名",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "http://defi.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Claude Sheets向免费用户开放",
+   "category": "其他",
+   "quota": "Claude Sheets与Whiteboards转正式版免费用户可用",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招行金卡达标抽红包16-88元（12-19 00:49）",
+   "category": "线报活动",
+   "quota": "深圳达标5万抽16-66元红包；达标20万抽25-88元；佛山中山江门更大；多地区自测",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.zhuanyes.com/xianbao/730990.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】高德打车福利中心抽网易云月卡（12-19 00:29）",
+   "category": "线报活动",
+   "quota": "反馈有网易云音乐月卡非必中；每10里程抽1次",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://new.xianbao.fun/weibo/7808312.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】华夏银行2026年度账单抽还款金（12-19 01:00）",
+   "category": "线报活动",
+   "quota": "还款金金额未明示待核实",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7808495.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】中行信用卡摇一摇小水（12-19 00:30）",
+   "category": "线报活动",
+   "quota": "金额未明示待核实",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7808322.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】农行养老社区体验赢好礼（12-19 00:39）",
+   "category": "线报活动",
+   "quota": "奖品未明示待核实",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7808381.html",
    "api": "",
    "deadline": ""
   },
