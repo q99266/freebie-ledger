@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 386,
+ "count": 387,
  "items": [
   {
    "service": "国家超算互联网",
@@ -2177,6 +2177,17 @@
    "status": "待验证",
    "claim": "签到任务",
    "url": "https://iehou.com/xianbao-488141.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】移动组队通话最高得10元话费（12-18 22:53）",
+   "category": "线报活动",
+   "quota": "3/5/10人组队分别得1/3/10元话费；组满完成通话人人都有",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488152.htm",
    "api": "",
    "deadline": ""
   },
