@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 202,
+ "count": 201,
  "items": [
   {
    "service": "国家超算互联网",
@@ -197,17 +197,6 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "http://zone.cf/",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "合并订阅6组简化",
-   "category": "其他",
-   "quota": "6组简化分组：手动/自动/故障转移/自建/家宽/三网通",
-   "date": "2026-12-18",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "",
    "api": "",
    "deadline": ""
   },
