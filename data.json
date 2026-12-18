@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 198,
+ "count": 202,
  "items": [
   {
    "service": "国家超算互联网",
@@ -201,17 +201,6 @@
    "deadline": ""
   },
   {
-   "service": "线报站巡检（爱Q/好赚网/网猴）",
-   "category": "其他",
-   "quota": "公众号活动/抽奖/现金/立减金/实物/话费电费券/银行立减金/免费会员/游戏礼包/课程资格/网盘扩容",
-   "date": "2026-12-18",
-   "status": "已实测可用",
-   "claim": "公众号/小程序",
-   "url": "https://www.iqnew.com/post/new_100",
-   "api": "",
-   "deadline": ""
-  },
-  {
    "service": "合并订阅6组简化",
    "category": "其他",
    "quota": "6组简化分组：手动/自动/故障转移/自建/家宽/三网通",
@@ -219,6 +208,17 @@
    "status": "已实测可用",
    "claim": "注册即得",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】平安好车主抽奖",
+   "category": "抽奖",
+   "quota": "奖品心相印抽纸8包等实物；微信小程序每日抽1次非必中；截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://www.iqnew.com/activity/216972.html",
    "api": "",
    "deadline": ""
   },
@@ -740,6 +740,39 @@
    "deadline": ""
   },
   {
+   "service": "【现金】农行信用卡微信摇一摇",
+   "category": "现金",
+   "quota": "反馈50元立减金；需农行信用卡；微信小程序摇一摇；截止未知",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://www.iqnew.com/activity/216939.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】瑞幸x原神试抽",
+   "category": "福利",
+   "quota": "3万份咖啡兔箪+3万份升杯券；瑞幸咖啡小程序每日抽1次；截止未明示",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://iehou.com/xianbao-487801.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】中华百日同庆抽奖",
+   "category": "抽奖",
+   "quota": "奖品中华香烟2包/中华马克杯等实物；微信公众号注册登录后抽奖；截止未明示",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://www.iqnew.com/activity/217054.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "Google Conversational Agents 赠金",
    "category": "API",
    "quota": "Flows $600 + Playbooks $1000，首次使用自动激活，12个月过期",
@@ -1154,6 +1187,17 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】光大银行抽微信立减金",
+   "category": "现金",
+   "quota": "亲测20元微信立减金；微信打开完成任务答题抽奖；截止未明示",
+   "date": "2026-12-16",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://www.iqnew.com/activity/217049.html",
    "api": "",
    "deadline": ""
   },
