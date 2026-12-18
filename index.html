@@ -205,7 +205,7 @@ sed -i 's/^ZSH_THEME=.*/ZSH_THEME="robbyrussell"/' ~/.zshrc</pre>
 <div class="groupbar"><span>按发现日期分组 · 最新在前（点日期展开/收起）</span>
 <span class="acts"><button class="chip" id="expandAll" type="button">展开全部</button><button class="chip" id="collapseAll" type="button">收起全部</button></span></div>
 <div id="groups"></div>
-<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。领取方式：注册即得=注册/登录后自动到账或自助开通；联系客服发放=注册后还须找在线客服/TG/邮件人工发额度，别只注册就等到账；另有需审核验证、签到任务、抽奖领取。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
+<div class="foot">说明：信息来自公开渠道巡查与个人实测，额度与政策以官网为准，随时可能变更或关停。本站不提供账号、密钥或代领服务；领取请走官网正规流程，注意辨别钓鱼站。领取方式：注册即得=注册/登录后自动到账或自助开通；联系客服发放=注册后还须找在线客服/TG/邮件人工发额度，别只注册就等到账；另有需审核验证、签到任务、抽奖领取、公众号/小程序（微信公众号/小程序内参与，线报站巡查的活动多属此类）。标注的为语音/生图/视频等非对话类额度。主题默认跟随你的系统白天/黑夜，也可手动切换。</div>
 </div>
 <script>
 const DATA={
@@ -416,7 +416,7 @@ const DATA={
    "quota": "公众号活动/抽奖/现金/立减金/实物/话费电费券/银行立减金/免费会员/游戏礼包/课程资格/网盘扩容",
    "date": "2026-12-18",
    "status": "已实测可用",
-   "claim": "抽奖领取",
+   "claim": "公众号/小程序",
    "url": "https://www.iqnew.com/post/new_100",
    "api": "",
    "deadline": ""
@@ -779,7 +779,7 @@ const DATA={
    "quota": "",
    "date": "2026-12-17",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "公众号/小程序",
    "url": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
    "api": "",
    "deadline": ""
@@ -2275,7 +2275,7 @@ const DATA={
    "quota": "免费 1 个月标准版 4核8G/50M/120G",
    "date": "2026-12-13",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "公众号/小程序",
    "url": "",
    "api": "",
    "deadline": "2026-12-30"
@@ -2443,7 +2443,7 @@ const b=document.createElement('button');b.className='chip'+(s===st?' on':'');
 b.textContent=s||'全部状态';b.onclick=()=>{st=s;[...sts.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
 sts.append(b)});
 const claimsEl=document.getElementById('claims');
-["","注册即得","联系客服发放","需审核验证","签到任务","抽奖领取"].forEach(s=>{
+["","注册即得","联系客服发放","需审核验证","签到任务","抽奖领取","公众号/小程序"].forEach(s=>{
 const n=s?DATA.items.filter(i=>i.claim===s).length:DATA.items.length;
 if(s&&!n)return;
 const b=document.createElement('button');b.className='chip'+(s===claim?' on':'');
