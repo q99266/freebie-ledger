@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 296,
+ "count": 313,
  "items": [
   {
    "service": "国家超算互联网",
@@ -1187,6 +1187,193 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://iehou.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】美的抽1.8k+份实物（12-18 16:29）",
+   "category": "线报活动",
+   "quota": "实物1800+份抽奖",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.zhuanyes.com/xianbao/730909.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】移动免费会员+30元电影票+2G日流量包（12-18 16:38）",
+   "category": "线报活动",
+   "quota": "免费会员+30元电影票+至少2G日流量包",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.zhuanyes.com/xianbao/730914.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "B站 Index-Translate 免费翻译API【翻译非chat】",
+   "category": "API",
+   "quota": "额度/限速未公布",
+   "date": "2026-12-18",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://x.com/jhl880617/status/2133836465175974199",
+   "api": "https://index-translate.bilibili.com/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】PocketDownload永久买断0元（12-18 13:15）",
+   "category": "福利",
+   "quota": "永久买断0元",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://apps.apple.com/us/app/pocketdownload-video-saver/id6843383845",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】三网超出流量扣费退回办法（12-18 16:36）",
+   "category": "线报活动",
+   "quota": "退回超流量扣费（反馈66元）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.iqnew.com/activity/217074.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NBAPI 公益站新用户送$10",
+   "category": "API",
+   "quota": "新用户$10",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://nbapi.moyuhut.top/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "腾讯云国际站 Free Tier 免费3个月",
+   "category": "服务器",
+   "quota": "Lighthouse2核2G/30M免费3月、CVM S5 2核4G免费3月、COS 50GB免费6月",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/linkeverythingy/status/2133805139060310031",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】邮储微信查余额抽最高66元立减金（12-18 13:32）",
+   "category": "现金",
+   "quota": "最高66元立减金",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/milesfroqx/status/2133797459931566201",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "蚂蚁数科 DTMaaS 免费Credits",
+   "category": "API",
+   "quota": "新客1000-2000 Credits起",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://maas.antdigital.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】River Rivermas Challenge（12-18 16:38）",
+   "category": "抽奖",
+   "quota": "30名额瓜分$500等值代币+实物",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/kuk47377341/status/2133844299628560772",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Parallel 免费MCP读网页【非chat】",
+   "category": "API",
+   "quota": "额度未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://parallel.ai/mcp",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Exa 初创额度$2500",
+   "category": "API",
+   "quota": "初创$2500额度(审核)",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://exa.ai/startups",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】广电免费领12个月50G流量（12-18 16:01）",
+   "category": "福利",
+   "quota": "12个月50G流量",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/gaoyy9/status/2133834969684529378",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】农行广东应邀抽微信立减金（12-18 17:19）",
+   "category": "线报活动",
+   "quota": "农行广东应邀用户抽微信立减金；金额/入口/截止未明示；疑限广东应邀",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7804392.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝小荷包捐5枚荷包蛋领1.88元红包（12-18 17:32）",
+   "category": "线报活动",
+   "quota": "支付宝搜小荷包；守护流浪动物插件捐5枚荷包蛋领1.88元小荷包红包；荷包圈发布/审批随机小红包；截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/730917.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】中科冠积分商城抽奖可放弃积分重抽（12-18 17:34）",
+   "category": "线报活动",
+   "quota": "微信小程序中科冠积分商城抽奖；抽到积分可放弃再抽一次；奖品池/截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.zhuanyes.com/xianbao/730920.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】广发基金自选中心加自选领约0.5元红包（12-18 17:39）",
+   "category": "线报活动",
+   "quota": "支付宝广发基金财富号底部自选中心加自选；一般0.5元红包；可配合碰一下等红包使用；截止未明示",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/730918.html",
    "api": "",
    "deadline": ""
   },
