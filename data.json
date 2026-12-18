@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-18",
- "count": 242,
+ "count": 251,
  "items": [
   {
    "service": "国家超算互联网",
@@ -616,6 +616,105 @@
    "claim": "注册即得",
    "url": "https://www.assemblyai.com/dashboard/home",
    "api": "https://api.assemblyai.com/",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】百度网盘签到瓜分10w现金（12-18 09:10）",
+   "category": "线报活动",
+   "quota": "瓜分10万元现金；12-23截",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/weibo/7800039.html",
+   "api": "",
+   "deadline": "2026-12-23"
+  },
+  {
+   "service": "【现金】红色火箭13点口令9.90元（12-18 11:47）",
+   "category": "线报活动",
+   "quota": "口令9.90元；今日13点场",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488027.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】腾讯出行组队答题瓜分红包（12-18 12:20）",
+   "category": "线报活动",
+   "quota": "答对10题瓜分；概率6.6元红包随机；每日9:00-21:00；12-20结束",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488020.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】伊利问卷报名抽e卡（12-18 12:32）",
+   "category": "线报活动",
+   "quota": "抽京东e卡等（面额未明示）；报名问卷后弹窗抽",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488022.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】茶百道打卡领10万份暖宝宝（12-18 12:42）",
+   "category": "线报活动",
+   "quota": "星布谷地暖宝宝共10万份；到活动门店完成指定打卡得；12-20截",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488024.htm",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "【现金】农行趣味夹好礼抽微信立减金（12-18 12:47）",
+   "category": "线报活动",
+   "quota": "微信立减金（金额未明示）；东莞专区限邀约；至12-20",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488031.htm",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "【现金】支付宝碰友节合成美食整点摇6.6元（12-18 12:51）",
+   "category": "线报活动",
+   "quota": "整点摇随机6.6元红包+合成0.88-1.12元红包；每天8-18点整点",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488028.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】林里抽2000张兔箪（12-18 12:56）",
+   "category": "线报活动",
+   "quota": "抽2000张兔箪免单类券；12-20截；微博称限制上海可用",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488029.htm",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "【现金】闲鱼交行转账30-4/30-2券（12-18 13:06）",
+   "category": "线报活动",
+   "quota": "交通银行转账30-4券3次+30-2券3次",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488032.htm",
+   "api": "",
    "deadline": ""
   },
   {
