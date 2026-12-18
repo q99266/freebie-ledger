@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 442,
+ "count": 460,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -472,6 +472,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/kuan/7808878.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "E2B Hobby $100 sandbox额度",
+   "category": "API",
+   "quota": "Hobby $100 credit免绑卡【sandbox非chat】",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】京东黑五新一期点赞3帖有水（12-19 06:23）",
+   "category": "线报活动",
+   "quota": "京东黑五新一期3个帖子逐个点赞后退回再进稍等弹提示；奖励金额未明示（帖称有水）；提示不能点赞的先取消往期点赞",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/730994.html",
    "api": "",
    "deadline": ""
   },
@@ -1853,7 +1875,7 @@
   {
    "service": "MegaNova AI 免费API",
    "category": "API",
-   "quota": "10模型各50请求/天合计500/天；60RPM/200K TPM",
+   "quota": "Tier1 8个chat模型各50请求/天合计400/天；另embedding/reranker各50/天【非chat】；00:00 UTC重置免绑卡",
    "date": "2026-12-18",
    "status": "待验证",
    "claim": "注册即得",
@@ -2205,7 +2227,7 @@
   {
    "service": "SureThing 免卡注册约2000分（12-18 19:46）",
    "category": "API",
-   "quota": "注册500分+新手任务750分；合计约2000分；含对话/生图/视频模型",
+   "quota": "官方up to 500 credits免绑卡（非2000）；每日刷新150、每月5天；无API仅网页端",
    "date": "2026-12-18",
    "status": "待验证",
    "claim": "注册即得",
@@ -2793,6 +2815,182 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7807961.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Zylora Builder $100 GPU额度",
+   "category": "服务器",
+   "quota": "Builder $100 GPU额度；人工审核；6个月有效口径【GPU待用户启用】",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Super Protocol $5000 confidential GPU",
+   "category": "服务器",
+   "quota": "$5000 confidential GPU额度；12月窗口审核不计时口径【GPU待用户启用】",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Serv00 免费托管",
+   "category": "服务器",
+   "quota": "3GB/512MB/SSH；unlimited口径；90天保活；禁proxy/VPN仅托管",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Anyscale $100 credits",
+   "category": "服务器",
+   "quota": "过期未公布【GPU待用户启用】",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "fal 免费额度/Startup $1000",
+   "category": "API",
+   "quota": "dashboard Credits $0.00；$1000为Startup Program申请审核口径",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AWS Free Plan up to $200",
+   "category": "服务器",
+   "quota": "新客户$100+$100活动up to $200；Free plan 6个月关停不扣费口径",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AnyRouter $100+签到$25",
+   "category": "API",
+   "quota": "需LinuxDO LV2口径",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Vertex Nodes 免费VPS",
+   "category": "服务器",
+   "quota": "2C4G50G IPv6口径；实际免费机需绑Discord邀5人得1k BOLTs",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "HidenCloud 免费容器",
+   "category": "服务器",
+   "quota": "€0/周；2核ARM64/3G/15G",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Maxlayer $100额度",
+   "category": "API",
+   "quota": "$100额度；领取后30天过期口径",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AceCloud $200额度",
+   "category": "服务器",
+   "quota": "约$200额度；7天窗口口径",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "LongCat 1000万token",
+   "category": "API",
+   "quota": "需实名口径",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Inception Mercury 3 免费额度",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-18",
+   "status": "已结束",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AgentRouter 免费额度",
+   "category": "API",
+   "quota": "",
+   "date": "2026-12-18",
+   "status": "已结束",
+   "claim": "签到任务",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NYTimes Developer API",
+   "category": "API",
+   "quota": "约500 requests/天、5/min per API；非商用【新闻数据非chat】",
+   "date": "2026-12-18",
+   "status": "已结束",
+   "claim": "注册即得",
+   "url": "https://developer.nytimes.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NodeSeek 邀请码申请",
+   "category": "其他",
+   "quota": "邀请码1个（审核中未下发）",
+   "date": "2026-12-18",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
    "api": "",
    "deadline": ""
   },
@@ -4045,7 +4243,7 @@
    "quota": "宣传永久免费1vCPU/1GB/10GiB；前7天4GB；闲置30分钟休眠；实际免绑卡直开不可用",
    "date": "2026-12-15",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "需审核验证",
    "url": "https://weeny.cloud/dashboard/start",
    "api": "",
    "deadline": ""
@@ -4396,10 +4594,10 @@
    "category": "API",
    "quota": "OpenAI兼容",
    "date": "2026-12-14",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://inference.dahl.global/",
-   "api": "",
+   "api": "https://inference.dahl.global/v1",
    "deadline": ""
   },
   {
@@ -4757,7 +4955,7 @@
   {
    "service": "Solare",
    "category": "服务器",
-   "quota": "Dawn计划；LA KVM 100%CPU/5GB/25GB需100 Sun",
+   "quota": "Dawn计划；下次约2026-12-19 CST可领+8；LA KVM 100%CPU/5GB/25GB需100 Sun",
    "date": "2026-12-12",
    "status": "待验证",
    "claim": "签到任务",
