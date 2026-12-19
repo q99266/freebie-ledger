@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 460,
+ "count": 472,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -494,6 +494,138 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://www.zhuanyes.com/xianbao/730994.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "heyweb首站免费托管12个月前1000名",
+   "category": "服务器",
+   "quota": "一个站点自有域名上线免费12个月（原价$12/月）；仅静态站；已确认保留",
+   "date": "2026-12-19",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://app.heyweb.ai/1000",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Arena限时免费GPT-6.3 Astra Direct Mode",
+   "category": "API",
+   "quota": "GPT-6.3 Astra (Medium)聊天+Code模式限时免费；免Plus",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://arena.ai/text/direct",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Fish Audio S3 Pro免费API【TTS非chat】",
+   "category": "API",
+   "quota": "S3 Pro免费API $0调用；model填s3-pro-free【TTS非chat】",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "http://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "AOMEI圣诞赠礼21款付费工具免费领",
+   "category": "其他",
+   "quota": "21款付费工具免费领；10款终身版（备份/分区工具）",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.aomeitech.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Verdict-27B公益免费API",
+   "category": "API",
+   "quota": "27B多模态决策/路由/重排OpenAI格式；网页通道12次/分80次/时",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://verdict.galiais.online/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Google AI Studio免费部署10应用送子域名",
+   "category": "其他",
+   "quota": "免费部署涨到10个应用；各送.ai.studio子域名",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "http://developers.googleblog.com/publish-more-apps-google-ai-studio",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "River Pilot免费Kimi 3.1 Pro编程工具",
+   "category": "API",
+   "quota": "开源多智能体编程工具免费Kimi 3.1 Pro；帖称每月最多$200未核实",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://river.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "ScanTap/拾光日终身版iOS限免",
+   "category": "其他",
+   "quota": "ScanTap终身版原价148元需iOS26+；拾光日终身版需iOS17+",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://apps.apple.com/cn/app/scan-to-pdf-scantap/id6785374058",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Epic圣诞限免速速上菜PlateUp（12-19 07:58）",
+   "category": "福利",
+   "quota": "原价$19.99限免永久入库；移动端黑暗牧场限免至12-25",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "TweeTok送40个Pro买断兑换码",
+   "category": "其他",
+   "quota": "iOS/安卓各20个Pro买断码原价68元；38元折扣码至2027-01-31",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://tweetok.github.io/zh-hans",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】购飞机火车票立减15元（12-19 08:31）",
+   "category": "线报活动",
+   "quota": "购飞机/火车票立减15元",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7809366.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】腾讯理财通体验金（12-19 09:03）",
+   "category": "线报活动",
+   "quota": "体验金金额未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7809602.html",
    "api": "",
    "deadline": ""
   },
