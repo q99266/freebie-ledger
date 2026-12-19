@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 490,
+ "count": 494,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -825,6 +825,50 @@
    "claim": "注册即得",
    "url": "https://apitoken.fun/",
    "api": "https://apitoken.fun/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】瑞幸咖啡下拉抽800张兔箪（12-19 10:34）",
+   "category": "线报活动",
+   "quota": "抽800张兔箪（券种/面额未明示）",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7810510.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】星巴克周五六日11/12/13点整点场抽券（12-19 10:50）",
+   "category": "线报活动",
+   "quota": "整点场反馈多；帖标12.1元（券种未明示）",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7810683.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】一只酸奶牛11点横幅1000张券（12-19 10:52）",
+   "category": "线报活动",
+   "quota": "11点横幅1000张；券种/题目未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7810710.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】淘宝闪购年度报告领外卖券投票抽全年免单卡（12-19爱Q）",
+   "category": "线报活动",
+   "quota": "外卖券（部分人无门槛）+投票抽最高全年免单卡",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.iqnew.com/news/217078.html",
+   "api": "",
    "deadline": ""
   },
   {
