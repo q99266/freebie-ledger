@@ -753,9 +753,9 @@
   {
    "service": "【现金】BrainChain 数学问题赏金赚 USDC（12-19）",
    "category": "现金活动",
-   "quota": "47道数学问题赏金共24,750 USDC（Base链）；44道Lean 4形式化证明；含哥德巴赫/孪生素数等难题",
+   "quota": "47道数学问题赏金共24,750 USDC（Base链）；含哥德巴赫等难题；观察/放弃：312题0解出、提交付0.25 USDC",
    "date": "2026-12-19",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://x.com/usebrainchain/status/2126645922293498274",
    "api": "",
@@ -764,9 +764,9 @@
   {
    "service": "【现金】ClawTasks agent赏金市场赚 USDC（12-19）",
    "category": "现金活动",
-   "quota": "AI agent接赏金任务；USDC托管结算；任务金额以平台为准",
+   "quota": "AI agent接赏金任务USDC托管结算；观察/放弃：付费赏金暂停、接任务押赏金10%",
    "date": "2026-12-19",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://x.com/koltregaskes/status/2017848147511591331",
    "api": "",
