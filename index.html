@@ -5730,14 +5730,14 @@ o.textContent=c+' '+DATA.items.filter(i=>i.category===c).length;catSel.append(o)
 const sts=document.getElementById('sts');
 ["","已实测可用","待验证","已结束"].forEach(s=>{
 const b=document.createElement('button');b.className='chip';b.dataset.v=s;
-b.textContent=s||'全部状态';b.onclick=()=>{st=s;if(s==='已结束'){hideEnd=false;dueOnly=false}resolveConflict('st');render()};
+b.textContent=s||'全部状态';b.onclick=()=>{st=(s&&st===s)?'':s;if(st==='已结束'){hideEnd=false;dueOnly=false}resolveConflict('st');render()};
 sts.append(b)});
 const claimsEl=document.getElementById('claims');
 ["","注册即得","联系客服发放","需审核验证","签到任务","抽奖领取"].forEach(s=>{
 const n=s?DATA.items.filter(i=>i.claim===s).length:DATA.items.length;
 if(s&&!n)return;
 const b=document.createElement('button');b.className='chip';b.dataset.v=s;
-b.textContent=(s||'全部领取方式')+' '+n;b.onclick=()=>{claim=s;resolveConflict('claim');render()};
+b.textContent=(s||'全部领取方式')+' '+n;b.onclick=()=>{claim=(s&&claim===s)?'':s;resolveConflict('claim');render()};
 claimsEl.append(b)});
 const xbN=DATA.items.filter(i=>i.category==='线报活动').length;
 const xb=document.createElement('button');xb.className='chip';xb.id='xianbaoChip';
@@ -5758,26 +5758,28 @@ const dlDiff=i=>i.deadline?Math.round((new Date(i.deadline+'T00:00:00')-new Date
 const dueN=DATA.items.filter(i=>{const d=dlDiff(i);return d!==null&&d>=0&&d<=3&&i.status!=='已结束'}).length;
 const due=document.createElement('button');due.className='chip due';due.id='dueChip';
 due.textContent='⏰ 3天内截止 '+dueN;
-due.onclick=()=>{dueOnly=!dueOnly;if(dueOnly){sortBy='deadline';document.getElementById('sort').value='deadline';if(st==='已结束')st=''}render()};
+due.onclick=()=>{dueOnly=!dueOnly;if(dueOnly){sortBy='deadline';document.getElementById('sort').value='deadline';if(st==='已结束')st=''}resolveConflict('due');render()};
 claimsEl.append(due);
 const he=document.createElement('button');he.className='chip';he.id='hideEndChip';
 he.textContent='隐藏已结束 '+DATA.items.filter(i=>i.status==='已结束').length;
-he.onclick=()=>{hideEnd=!hideEnd;if(hideEnd&&st==='已结束')st='';render()};
+he.onclick=()=>{hideEnd=!hideEnd;if(hideEnd&&st==='已结束')st='';resolveConflict('hideEnd');render()};
 claimsEl.append(he);
 const rs=document.createElement('button');rs.className='chip';rs.id='resetChip';rs.textContent='↺ 清除全部筛选';rs.hidden=true;
 rs.onclick=()=>resetFilters();
 claimsEl.append(rs);
 let notice='';
-function comboN(cat,cl,stF){return DATA.items.filter(i=>(!cat||i.category===cat)&&(!cl||i.claim===cl)&&(!stF||i.status===stF)).length}
-// Last click wins: if the new filter conflicts with older ones (0 items),
-// drop the older dimension instead of showing an empty dead end.
+function comboN(){return DATA.items.filter(i=>(!catSel.value||i.category===catSel.value)&&(!claim||i.claim===claim)&&(!st||i.status===st)&&(!hideEnd||i.status!=='已结束')&&(!dueOnly||(()=>{const d=dlDiff(i);return d!==null&&d>=0&&d<=3&&i.status!=='已结束'})())).length}
+// Unified filter logic: every chip toggles (click again to cancel); last
+// click wins — if the combination is empty, drop older dimensions (never
+// the one just clicked) one by one until items show, with a notice.
 function resolveConflict(changed){
-if(comboN(catSel.value,claim,st)>0)return;
-if(changed==='cat'){if(claim){claim='';notice='已自动清除冲突的领取方式筛选'}}
-else if(changed==='claim'){if(catSel.value){catSel.value='';notice='已自动清除冲突的分类筛选'}}
-else if(changed==='st'){if(claim){claim='';notice='已自动清除冲突的领取方式筛选'}}
-if(comboN(catSel.value,claim,st)===0&&changed!=='st'&&st){st='';notice='已自动清除冲突的状态筛选'}
-if(comboN(catSel.value,claim,st)===0&&changed==='st'&&catSel.value){catSel.value='';notice='已自动清除冲突的分类筛选'}
+if(comboN()>0)return;
+const drops=[['claim',()=>claim,()=>claim='','领取方式'],['cat',()=>catSel.value,()=>catSel.value='','分类'],['st',()=>st,()=>st='','状态'],['due',()=>dueOnly,()=>dueOnly=false,'3天内截止'],['hideEnd',()=>hideEnd,()=>hideEnd=false,'隐藏已结束']];
+for(const [k,get,clear,label] of drops){
+if(k===changed||!get())continue;
+clear();notice='已自动清除冲突的'+label+'筛选';
+if(comboN()>0)return;
+}
 }
 function resetFilters(){st='';claim='';hideEnd=false;dueOnly=false;sortBy='date';
 document.getElementById('q').value='';catSel.value='';document.getElementById('sort').value='date';render()}
