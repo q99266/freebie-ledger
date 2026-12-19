@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 497,
+ "count": 500,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -872,17 +872,6 @@
    "deadline": ""
   },
   {
-   "service": "【电费券】网上国网成长金抽0.5-66元电费券（12-19）",
-   "category": "线报活动",
-   "quota": "50成长金抽1次；抽0.5-66元电费券非必中；亲测中2+1+0.5元",
-   "date": "2026-12-19",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://www.iqnew.com/activity/216909.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
    "service": "【福利】京东近几个月买过伊利可领兑换码（12-19 11:27）",
    "category": "线报活动",
    "quota": "兑换码内容/价值未明示；待核实",
@@ -901,6 +890,39 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7811233.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【电费券】网上国网成长金抽0.5-66元电费券（12-19）",
+   "category": "线报活动",
+   "quota": "50成长金抽1次；抽0.5-66元电费券非必中；亲测中2+1+0.5元",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.iqnew.com/activity/216909.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Vercel AI Gateway【$5小额，需绑卡解锁】",
+   "category": "API和公益站",
+   "quota": "$5免费额度；实测403 customer_verification_required；需在Vercel控制台绑信用卡才解锁；不绑卡不可用；未绑卡、未付费",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://vercel.com/dashboard",
+   "api": "https://ai-gateway.vercel.sh/",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】公众号虚拟赣州对话费中了就是话费（12-19 12:23）",
+   "category": "线报活动",
+   "quota": "话费金额未明示；非必中",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/731038.html",
    "api": "",
    "deadline": ""
   },
@@ -5235,6 +5257,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-487801.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】招行掌上生活集喵赢好礼锦鲤迎新年（12-14 20:25）",
+   "category": "线报活动",
+   "quota": "累计消费得喵喵兑换好礼；奖品未明示；第一轮兑换12-21 14:00",
+   "date": "2026-12-14",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/731037.html",
    "api": "",
    "deadline": ""
   },
