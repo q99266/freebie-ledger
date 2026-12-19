@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 483,
+ "count": 485,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -103,7 +103,7 @@
   },
   {
    "service": "DSHAPI免费领10.88亿Token",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "注册满1小时可领；领取后36小时有效；最多15并发；主要DeepSeek V4.1 Flash；兼容OpenAI/Anthropic",
    "date": "2026-12-19",
    "status": "待验证",
@@ -136,7 +136,7 @@
   },
   {
    "service": "Agnes AI agnes-3.0-flash API限时0元",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "pro至12-31夜间周末7折",
    "date": "2026-12-19",
    "status": "待验证",
@@ -147,7 +147,7 @@
   },
   {
    "service": "Hanzo AI新号5美元试用额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "注册送5美元30天有效",
    "date": "2026-12-19",
    "status": "待验证",
@@ -180,7 +180,7 @@
   },
   {
    "service": "Gemini Helium进AI Studio免费档",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "模型gemini-helium 1M上下文；AI Studio免费档可直接用；API标价输入1.5输出7.5美元每M",
    "date": "2026-12-19",
    "status": "待验证",
@@ -411,7 +411,7 @@
   },
   {
    "service": "ChatGPT Free/Go免费试用Codex",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "用量有限；额度未明示",
    "date": "2026-12-19",
    "status": "待验证",
@@ -433,7 +433,7 @@
   },
   {
    "service": "AWS Quick每月10小时免费额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "每月10小时；每月1号重置（帖称未核实）",
    "date": "2026-12-19",
    "status": "待验证",
@@ -477,7 +477,7 @@
   },
   {
    "service": "E2B Hobby $100 sandbox额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Hobby $100 credit免绑卡【sandbox非chat】",
    "date": "2026-12-19",
    "status": "待验证",
@@ -510,7 +510,7 @@
   },
   {
    "service": "Arena限时免费GPT-6.3 Astra Direct Mode",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "GPT-6.3 Astra (Medium)聊天+Code模式限时免费；免Plus",
    "date": "2026-12-19",
    "status": "待验证",
@@ -521,7 +521,7 @@
   },
   {
    "service": "Fish Audio S3 Pro免费API【TTS非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "S3 Pro免费API $0调用；model填s3-pro-free【TTS非chat】",
    "date": "2026-12-19",
    "status": "待验证",
@@ -543,7 +543,7 @@
   },
   {
    "service": "Verdict-27B公益免费API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "27B多模态决策/路由/重排OpenAI格式；网页通道12次/分80次/时",
    "date": "2026-12-19",
    "status": "待验证",
@@ -565,7 +565,7 @@
   },
   {
    "service": "River Pilot免费Kimi 3.1 Pro编程工具",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "开源多智能体编程工具免费Kimi 3.1 Pro；帖称每月最多$200未核实",
    "date": "2026-12-19",
    "status": "待验证",
@@ -751,8 +751,30 @@
    "deadline": "2026-12-20"
   },
   {
+   "service": "【现金】BrainChain 数学问题赏金赚 USDC（12-19）",
+   "category": "现金活动",
+   "quota": "47道数学问题赏金共24,750 USDC（Base链）；44道Lean 4形式化证明；含哥德巴赫/孪生素数等难题",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/usebrainchain/status/2126645922293498274",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】ClawTasks agent赏金市场赚 USDC（12-19）",
+   "category": "现金活动",
+   "quota": "AI agent接赏金任务；USDC托管结算；任务金额以平台为准",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/koltregaskes/status/2017848147511591331",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "国家超算互联网",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-18",
    "status": "待验证",
@@ -763,7 +785,7 @@
   },
   {
    "service": "Gladia",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "€50 credit【语音非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -785,7 +807,7 @@
   },
   {
    "service": "Unstructured",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$150 free credit one time",
    "date": "2026-12-18",
    "status": "待验证",
@@ -796,7 +818,7 @@
   },
   {
    "service": "Decodo Web Data API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$5 free credit/每月最高10K请求【爬虫非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -862,7 +884,7 @@
   },
   {
    "service": "Pollinations",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-18",
    "status": "待验证",
@@ -873,7 +895,7 @@
   },
   {
    "service": "Requesty Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "free models 200 req/day + 20/min；每日重置；免绑卡",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -884,7 +906,7 @@
   },
   {
    "service": "Langfuse Hobby",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "50k units/月30天2users【observability非chat】EU Hobby",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -928,7 +950,7 @@
   },
   {
    "service": "VLM Run",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "新号$2 credit免绑卡；10次/分钟【文档/图片/视频理解非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1192,7 +1214,7 @@
   },
   {
    "service": "Firecrawl keyless搜索【爬虫非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1203,7 +1225,7 @@
   },
   {
    "service": "Tavily 搜索API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Researcher免费档1000 credits/月免绑卡【搜索非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1214,7 +1236,7 @@
   },
   {
    "service": "Keenable 搜索API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "免费档最高10万次/月免绑卡【搜索非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1225,7 +1247,7 @@
   },
   {
    "service": "Exa 搜索API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "免费档搜索额度免绑卡【搜索非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1335,7 +1357,7 @@
   },
   {
    "service": "Kilo Gateway匿名免费",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "匿名免费chat；11个:free模型含kilo-auto/free 256k、glm-5.3:free 1M",
    "date": "2026-12-18",
    "status": "待验证",
@@ -1346,7 +1368,7 @@
   },
   {
    "service": "Z.AI免费Flash",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "免费Flash文本glm-4.7-flash 200k、glm-4.5-flash 128k；glm-4.6v-flash视觉【非chat】；官方定价$0；限流未公开",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1357,7 +1379,7 @@
   },
   {
    "service": "AssemblyAI",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free $50 credits；no card 【语音非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1467,7 +1489,7 @@
   },
   {
    "service": "Steel Launch 云浏览器",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$30一次性额度90天【云浏览器非chat】约300浏览器小时",
    "date": "2026-12-18",
    "status": "待验证",
@@ -1478,7 +1500,7 @@
   },
   {
    "service": "MixRoute",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$5免费额度永不过期；先只跑免费模型",
    "date": "2026-12-18",
    "status": "待验证",
@@ -1489,7 +1511,7 @@
   },
   {
    "service": "Exa for Startups",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "审核通过$2500/6个月+充值1:1匹配最高$5000【搜索非chat】",
    "date": "2026-12-18",
    "status": "待验证",
@@ -1709,7 +1731,7 @@
   },
   {
    "service": "Rime Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$50/月用量月续不结转免绑卡",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1797,7 +1819,7 @@
   },
   {
    "service": "Diffbot Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "10,000 credits/月；1 thread；免绑卡",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1808,7 +1830,7 @@
   },
   {
    "service": "Jina AI",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Search 100RPM【搜索/抽取非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1962,7 +1984,7 @@
   },
   {
    "service": "B站 Index-Translate 免费翻译API【翻译非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "额度/限速未公布",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -1995,7 +2017,7 @@
   },
   {
    "service": "NBAPI 公益站新用户送$10",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "新用户$10",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2028,7 +2050,7 @@
   },
   {
    "service": "蚂蚁数科 DTMaaS 免费Credits",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "新客1000-2000 Credits起",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2050,7 +2072,7 @@
   },
   {
    "service": "Parallel 免费MCP读网页【非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "额度未明示",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2061,7 +2083,7 @@
   },
   {
    "service": "Exa 初创额度$2500",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "初创$2500额度(审核)",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2127,7 +2149,7 @@
   },
   {
    "service": "MegaNova AI 免费API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Tier1 8个chat模型各50请求/天合计400/天；另embedding/reranker各50/天【非chat】；00:00 UTC重置免绑卡",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2435,7 +2457,7 @@
   },
   {
    "service": "ZCode 周末送1亿 GLM-5.4 tokens（12-18 19:54）",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "两批先到先得；使用期至12-21 09:00；Start Plan使用",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2468,7 +2490,7 @@
   },
   {
    "service": "Arena API 赠$25额度（12-18 18:45）",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$25额度；40+模型含Opus/GPT/Gemini/DeepSeek",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2479,7 +2501,7 @@
   },
   {
    "service": "SureThing 免卡注册约2000分（12-18 19:46）",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "官方up to 500 credits免绑卡（非2000）；每日刷新150、每月5天；无API仅网页端",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2501,7 +2523,7 @@
   },
   {
    "service": "Roboflow 免费档每月10 credits【视觉非chat】（12-18 18:07）",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "每月10 credits约训30个视觉模型/8万次推理；20项目；Serverless API",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2523,7 +2545,7 @@
   },
   {
    "service": "Extend $100文档API/Krisp $30等汇总待核（12-18 17:52）",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Extend $100约1万页解析【文档非chat】；Krisp $30人声隔离约166小时/12个月【语音非chat】；defectly.ai $10浏览器测试；Retell $10语音约80-90分钟；Wispbyte 512MB免费托管每14天登录；Qdrant Cloud免费向量库闲置4周删",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2567,7 +2589,7 @@
   },
   {
    "service": "Speechmatics Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$100 signup credit；12个月；2并发实时【语音非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2578,7 +2600,7 @@
   },
   {
    "service": "RenderScreenshot Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "150 credits/月；10 RPM；每月1日重置【截图非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2589,7 +2611,7 @@
   },
   {
    "service": "WeatherAPI.com Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free 100,000 calls/月；Business试用至2026-12-25后转Free【天气非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2600,7 +2622,7 @@
   },
   {
    "service": "Geoapify Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "3,000 credits/天共享API；5 req/s；商用需署名【地图/地理编码非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2611,7 +2633,7 @@
   },
   {
    "service": "LocationIQ Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "5,000 requests/天；2 req/s；有限商用需回链【地图/地理编码非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2622,7 +2644,7 @@
   },
   {
    "service": "IPinfo Lite Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Lite unlimited requests（仅country/continent/ASN）【IP地理非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2633,7 +2655,7 @@
   },
   {
    "service": "OpenWeather Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "60 calls/min；1,000,000 calls/月【天气非chat】；One Call勿订（需付款信息）",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2644,7 +2666,7 @@
   },
   {
    "service": "Alpha Vantage Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "25 requests/天；个人非商用【金融数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2655,7 +2677,7 @@
   },
   {
    "service": "Finnhub Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "60 calls/min；个人使用【金融数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2666,7 +2688,7 @@
   },
   {
    "service": "Twelve Data Basic Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Basic 8 credits/min；800 credits/天UTC重置；个人/内部使用【金融数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2677,7 +2699,7 @@
   },
   {
    "service": "FMP Basic Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Basic 250 calls/天；个人使用【金融数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2688,7 +2710,7 @@
   },
   {
    "service": "Massive Stocks Basic Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Basic 5 calls/min；EOD数据2年历史【金融数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2699,7 +2721,7 @@
   },
   {
    "service": "NewsData.io Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "200 credits/天；12小时延迟【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2710,7 +2732,7 @@
   },
   {
    "service": "GNews Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "100 requests/天；10篇/请求；12小时延迟【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2721,7 +2743,7 @@
   },
   {
    "service": "Currents API Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "250 requests/天；20 results/请求；30天历史【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2732,7 +2754,7 @@
   },
   {
    "service": "NewsAPI.org Developer Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Developer 100 requests/天；24h延迟；仅开发/测试【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2743,7 +2765,7 @@
   },
   {
    "service": "You.com API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$100 credits（$10 signup+$90 GitHub验证）；约60天【搜索非chat】",
    "date": "2026-12-18",
    "status": "已实测可用",
@@ -2754,7 +2776,7 @@
   },
   {
    "service": "Guardian Open Platform Developer Key",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "约5,000 calls/天；12 calls/sec；非商用【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2765,7 +2787,7 @@
   },
   {
    "service": "TheNewsAPI Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free约100 requests/天【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2776,7 +2798,7 @@
   },
   {
    "service": "Marketaux Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "100 requests/天；3 articles/请求【金融新闻非chat】",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2787,7 +2809,7 @@
   },
   {
    "service": "Browserbase Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "1 browser hour/月；3并发；1000 Search+1000 Fetch/月",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2798,7 +2820,7 @@
   },
   {
    "service": "Geekflare Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "500 credits/月；16 APIs共享；2027-01-18重置【搜索/爬虫/截图非chat】",
    "date": "2026-12-18",
    "status": "待验证",
@@ -2809,7 +2831,7 @@
   },
   {
    "service": "OCR.Space Free",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "25,000 requests/月（Engine1/2）+1,000 Engine3/月【OCR非chat】",
    "date": "2026-12-18",
    "status": "待验证",
@@ -3117,7 +3139,7 @@
   },
   {
    "service": "fal 免费额度/Startup $1000",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "dashboard Credits $0.00；$1000为Startup Program申请审核口径",
    "date": "2026-12-18",
    "status": "待验证",
@@ -3139,7 +3161,7 @@
   },
   {
    "service": "AnyRouter $100+签到$25",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "需LinuxDO LV2口径",
    "date": "2026-12-18",
    "status": "待验证",
@@ -3172,7 +3194,7 @@
   },
   {
    "service": "Maxlayer $100额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$100额度；领取后30天过期口径",
    "date": "2026-12-18",
    "status": "待验证",
@@ -3194,7 +3216,7 @@
   },
   {
    "service": "LongCat 1000万token",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "需实名口径",
    "date": "2026-12-18",
    "status": "待验证",
@@ -3205,7 +3227,7 @@
   },
   {
    "service": "Inception Mercury 3 免费额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-18",
    "status": "已结束",
@@ -3216,7 +3238,7 @@
   },
   {
    "service": "AgentRouter 免费额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-18",
    "status": "已结束",
@@ -3227,7 +3249,7 @@
   },
   {
    "service": "NYTimes Developer API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "约500 requests/天、5/min per API；非商用【新闻数据非chat】",
    "date": "2026-12-18",
    "status": "已结束",
@@ -3293,7 +3315,7 @@
   },
   {
    "service": "SambaNova",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free档名义20次/天/模型(gpt-oss-120b/gemma-4-31B-it 128k)；实测402要求绑支付方式不可用",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3304,7 +3326,7 @@
   },
   {
    "service": "SandBase【数据API+生图/视频，非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$1 trial Bronze；数据API 100次/天【非chat】",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3326,7 +3348,7 @@
   },
   {
    "service": "free-pi-cli (Freepi)",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "登录限时DeepSeek V4.1 Flash等无限不扣额度；其他模型每日额度UTC午夜回补数额不公开；免费档最多4并发",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3348,7 +3370,7 @@
   },
   {
    "service": "GLM Coding Plan 7天体验卡",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "7天体验卡；支持GLM-5.4；仅新用户（bigmodel.cn活动）",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3359,7 +3381,7 @@
   },
   {
    "service": "Qoder国际版极致档限免",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "极致档限免至12-21 23:59；仅个人付费档每日专属额度0x计费；免费/Lite只有0.8x折扣",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3370,7 +3392,7 @@
   },
   {
    "service": "Cohere Trial",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Trial 1000次/月 Chat20RPM免绑卡；embed/rerank/转写等非chat禁用",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3381,7 +3403,7 @@
   },
   {
    "service": "商汤 SenseNova Token Plan",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free公测¥0免绑卡；6.9 Flash/U1.6 Lite；通用池12万/5h+120万/周口径",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3392,7 +3414,7 @@
   },
   {
    "service": "阿里云百炼新用户Token",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "70+模型各约100万；90天有效",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3414,7 +3436,7 @@
   },
   {
    "service": "Dash",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free trial 40000/80000 credits",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3425,7 +3447,7 @@
   },
   {
    "service": "SubQ",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Savant免费横幅 requests wont use credits；savant-1.4 4M/250min据docs；期限未知",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3469,7 +3491,7 @@
   },
   {
    "service": "豆包桌面版 DS 0.01x",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "豆包工作电脑版 DeepSeek V4.1 Flash/豆包2.1 Lite 额度消耗0.01x限时",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3480,7 +3502,7 @@
   },
   {
    "service": "Landbase【数据API非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "新号1000 credits免绑卡；MCP/CLI查公司联系人数据【数据API非chat】",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3513,7 +3535,7 @@
   },
   {
    "service": "DeepL API Developer【翻译非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "不重置【翻译非chat】",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3535,7 +3557,7 @@
   },
   {
    "service": "Articul8 Bivia【决策非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3546,7 +3568,7 @@
   },
   {
    "service": "Gemini Live【语音非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Gemini Live/Duplex免费档可调（巡查口径）",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3557,7 +3579,7 @@
   },
   {
    "service": "Openference",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "免费至12-31口径",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3579,7 +3601,7 @@
   },
   {
    "service": "Vercel Raven-1【评分非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "轨迹评分模型免费至2026-12-31；5M上下文",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3590,7 +3612,7 @@
   },
   {
    "service": "腾讯小程序成长计划10亿Token",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "hy4/DeepSeek V4.1 Flash等；仅小程序/云函数/控制台来源可用；12-24起收紧调用来源",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3601,7 +3623,7 @@
   },
   {
    "service": "AgentRun合作额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "宣传$1010合作额度；12-10实查仅剩约$30（Particle/OpenAI/Cash各$10）；大额$500 OpenAI等已抢空；90天有效",
    "date": "2026-12-17",
    "status": "待验证",
@@ -3700,7 +3722,7 @@
   },
   {
    "service": "LiveKit Cloud【语音非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Build $0：5000 WebRTC分钟/100GB下行/1000 Agent分钟/月；免费项目约30天",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3733,7 +3755,7 @@
   },
   {
    "service": "Pinecone Starter【embedding非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Starter 2GB/5索引 embedding翻倍至2026-12-31【非chat】",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3744,7 +3766,7 @@
   },
   {
    "service": "TinyFish Hobby【搜索/抓取非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Wallet $9 TinySearch500/小时【搜索非chat】",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3755,7 +3777,7 @@
   },
   {
    "service": "Apify Free【爬虫非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free $5/月本周期至2027-01-16【爬虫非chat】",
    "date": "2026-12-17",
    "status": "已实测可用",
@@ -3810,7 +3832,7 @@
   },
   {
    "service": "Google Conversational Agents 赠金",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Flows $600 + Playbooks $1000；首次使用自动激活；12个月过期",
    "date": "2026-12-16",
    "status": "待验证",
@@ -3821,7 +3843,7 @@
   },
   {
    "service": "ElevenLabs 学生福利",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "学生验证3个月Creator；edu邮箱1年ElevenReader Ultra【TTS/阅读非chat】",
    "date": "2026-12-16",
    "status": "待验证",
@@ -3832,7 +3854,7 @@
   },
   {
    "service": "云知声 U Plan",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "每周2500积分+语音转写8h/合成4万字【语音非chat】",
    "date": "2026-12-16",
    "status": "待验证",
@@ -3909,7 +3931,7 @@
   },
   {
    "service": "Composio Hobby 免费档",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "【工具API、非chat】Hobby $0免绑卡 100,000 tool calls/月+50,000 triggers/月；$2 Starter Credit",
    "date": "2026-12-16",
    "status": "已实测可用",
@@ -3942,7 +3964,7 @@
   },
   {
    "service": "OVH AI Endpoints 匿名档",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "匿名2 RPM/IP/模型；33模型（含非chat）；实测全503",
    "date": "2026-12-16",
    "status": "已结束",
@@ -3964,7 +3986,7 @@
   },
   {
    "service": "Merkium 免费模型",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "proximus-preview 预览付费 €2/10 已禁用",
    "date": "2026-12-16",
    "status": "已实测可用",
@@ -3975,7 +3997,7 @@
   },
   {
    "service": "BlockRun 免费模型网关",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "9个免费模型；OpenAI兼容",
    "date": "2026-12-16",
    "status": "已实测可用",
@@ -3986,7 +4008,7 @@
   },
   {
    "service": "Voyage AI【embedding/rerank非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-16",
    "status": "待验证",
@@ -4019,7 +4041,7 @@
   },
   {
    "service": "Qoder 科研额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "科研20000 credits；需机构邮箱",
    "date": "2026-12-16",
    "status": "待验证",
@@ -4030,7 +4052,7 @@
   },
   {
    "service": "腾讯云TokenHub 新人额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "需实名",
    "date": "2026-12-16",
    "status": "待验证",
@@ -4041,7 +4063,7 @@
   },
   {
    "service": "Ristria 搜索API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "1500次/月；绑卡校验",
    "date": "2026-12-16",
    "status": "待验证",
@@ -4074,7 +4096,7 @@
   },
   {
    "service": "Void AI",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "100 RPM + 125,000 credits/天；43 coding模型",
    "date": "2026-12-16",
    "status": "待验证",
@@ -4085,7 +4107,7 @@
   },
   {
    "service": "xKiro AI",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-16",
    "status": "已实测可用",
@@ -4096,7 +4118,7 @@
   },
   {
    "service": "Vaaya AI",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "30 RPM；5个chat模型免绑卡；另语音/转写【非chat】",
    "date": "2026-12-16",
    "status": "已结束",
@@ -4107,7 +4129,7 @@
   },
   {
    "service": "Inferway免费API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "00:00 UTC重置",
    "date": "2026-12-16",
    "status": "已实测可用",
@@ -4118,7 +4140,7 @@
   },
   {
    "service": "Kitani免费API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "免费200请求/天 20/分钟；4 Qwen免费模型；单请求32k入/4k出",
    "date": "2026-12-16",
    "status": "已实测可用",
@@ -4129,7 +4151,7 @@
   },
   {
    "service": "GrexLabs keyless免费API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "独占模型实测全503",
    "date": "2026-12-16",
    "status": "已结束",
@@ -4151,7 +4173,7 @@
   },
   {
    "service": "Vercel Arrow 2.5免费【SVG生图，非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Arrow 2.5 Free（限免至2026-12-18）；Free用户$5/30天credits；Telos付费勿调",
    "date": "2026-12-16",
    "status": "已结束",
@@ -4272,7 +4294,7 @@
   },
   {
    "service": "LandingAI 文档解析 API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Explore档1000免费credits已确认",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4294,7 +4316,7 @@
   },
   {
    "service": "AIHubMix 注册额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "注册$2",
    "date": "2026-12-15",
    "status": "已结束",
@@ -4305,7 +4327,7 @@
   },
   {
    "service": "魔搭 ModelScope 免费API调用",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "帖称每天2000次免费API调用（DeepSeek/GLM等）；免绑卡；限额动态调整",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4349,7 +4371,7 @@
   },
   {
    "service": "Today AI 新户3亿Tokens",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "国际版Free",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4393,7 +4415,7 @@
   },
   {
    "service": "duduplus GPT 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "21个chat模型",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4404,7 +4426,7 @@
   },
   {
    "service": "liapi 新注册额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "新注册送5元额度（帖称）",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4426,7 +4448,7 @@
   },
   {
    "service": "WorkBuddy 国际版",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "deepseek-v4.1-flash与hy4flash-free限免实测credit=0",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4437,7 +4459,7 @@
   },
   {
    "service": "七牛云 Conatus 免费模型",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "1M上下文/128K输出；模型qiniu/conatus-free；单笔充值>100元升每日10亿（不建议）",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4481,7 +4503,7 @@
   },
   {
    "service": "Deepgram 新户$200【语音非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$200.00 Credits；Pay As You Go未绑卡【STT/TTS语音非chat】",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4503,7 +4525,7 @@
   },
   {
    "service": "Infercom €5 API额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free €5已suspended",
    "date": "2026-12-15",
    "status": "已结束",
@@ -4514,7 +4536,7 @@
   },
   {
    "service": "Oriane 视频搜索API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free每月10000 credits；1月15重置",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4525,7 +4547,7 @@
   },
   {
    "service": "ScaleDown 12月免费任务模型API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "12月全模型免费【任务模型、非chat】",
    "date": "2026-12-15",
    "status": "已结束",
@@ -4547,7 +4569,7 @@
   },
   {
    "service": "Runware创业计划额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "帖称最高$1000额度不过期；审核定额；需已上线真实产品+公司邮箱；纯概念/waitlist不行",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4613,7 +4635,7 @@
   },
   {
    "service": "OpenMinds 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "gpt-6.1-sol/gpt-6-astra可用；gpt-6.3-astra上游暂停已停用",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4624,7 +4646,7 @@
   },
   {
    "service": "ScaleDown【任务模型，非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "12月全模型免费；extract/classify/summarize/compress/toolcall【非chat】",
    "date": "2026-12-15",
    "status": "已结束",
@@ -4679,7 +4701,7 @@
   },
   {
    "service": "Chunkify $10欢迎额度【视频/字幕，非chat】",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$10 credit；333分钟HD【视频非chat】；无支付方式",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4690,7 +4712,7 @@
   },
   {
    "service": "Sakana AI $10 launch credits",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "$10 Grant Available；fugu/fugu-max/fugu-ultra/namazu等11模型",
    "date": "2026-12-15",
    "status": "已实测可用",
@@ -4712,7 +4734,7 @@
   },
   {
    "service": "星驰公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-15",
    "status": "待验证",
@@ -4734,7 +4756,7 @@
   },
   {
    "service": "OpenAI Codex for OSS",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "入选给 6 个月 ChatGPT Pro（含 Codex）+ Codex Security 条件访问 + API credits",
    "date": "2026-12-14",
    "status": "待验证",
@@ -4745,7 +4767,7 @@
   },
   {
    "service": "Jarvis 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "称邮箱注册首签 $300、前 3 天每天 $100；仅支持 Codex 调用",
    "date": "2026-12-14",
    "status": "待验证",
@@ -4844,7 +4866,7 @@
   },
   {
    "service": "Dahl Inference 免费额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "OpenAI兼容",
    "date": "2026-12-14",
    "status": "已实测可用",
@@ -4888,7 +4910,7 @@
   },
   {
    "service": "OpenCSG 开放传神额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "黑客松报名再送20元券",
    "date": "2026-12-14",
    "status": "待验证",
@@ -4899,7 +4921,7 @@
   },
   {
    "service": "UCloud国际站 $1十亿Tokens",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-14",
    "status": "已结束",
@@ -4910,7 +4932,7 @@
   },
   {
    "service": "velunqi 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "帖称注册送$30、日签约$3；可用Astra",
    "date": "2026-12-14",
    "status": "待验证",
@@ -4921,7 +4943,7 @@
   },
   {
    "service": "PWR AI开发工作室",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "450 credits（450/450；≈$4.50）",
    "date": "2026-12-14",
    "status": "已实测可用",
@@ -4932,7 +4954,7 @@
   },
   {
    "service": "Synap Qwen3 Coder免费额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "自动重置不用领",
    "date": "2026-12-14",
    "status": "已实测可用",
@@ -4943,7 +4965,7 @@
   },
   {
    "service": "OpenTyphoon 免费 API",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free Tier零成本；typhoon-v2.5-30b-a3b-instruct与typhoon-v2.1-12b-instruct",
    "date": "2026-12-14",
    "status": "已实测可用",
@@ -4954,7 +4976,7 @@
   },
   {
    "service": "天翼AI TeleAI 10亿Tokens",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "领券后10天内核销、核销后30天有效",
    "date": "2026-12-14",
    "status": "待验证",
@@ -4976,7 +4998,7 @@
   },
   {
    "service": "BytePlus ModelArk 免费Token",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-14",
    "status": "已结束",
@@ -4987,7 +5009,7 @@
   },
   {
    "service": "Waypoint 早期访问积分",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "每日50免费额度；500积分需连首个AI+首调",
    "date": "2026-12-14",
    "status": "已实测可用",
@@ -4998,7 +5020,7 @@
   },
   {
    "service": "MOSS-Live 1.1 限免",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "30积分；nex-n2.6已没",
    "date": "2026-12-14",
    "status": "已结束",
@@ -5009,7 +5031,7 @@
   },
   {
    "service": "Fireworks Ultra-fast Buildathon",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
@@ -5020,7 +5042,7 @@
   },
   {
    "service": "Sarvam AI 新号额度",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "₹100免费额度",
    "date": "2026-12-14",
    "status": "已结束",
@@ -5031,7 +5053,7 @@
   },
   {
    "service": "omniai 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "gpt-6.3-astra已下线；只剩gpt-6.1-sol",
    "date": "2026-12-14",
    "status": "已实测可用",
@@ -5042,7 +5064,7 @@
   },
   {
    "service": "apifuli 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "公益站额度待核实",
    "date": "2026-12-14",
    "status": "待验证",
@@ -5053,7 +5075,7 @@
   },
   {
    "service": "keyrou 公益站",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "16个Claude系chat模型",
    "date": "2026-12-14",
    "status": "待验证",
@@ -5097,7 +5119,7 @@
   },
   {
    "service": "PiRouter",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "靠免费模型gpt-6.2-astra-free 640K",
    "date": "2026-12-13",
    "status": "已结束",
@@ -5108,7 +5130,7 @@
   },
   {
    "service": "Fish Audio",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "Free 8000 credits（2027-01-13重置）；并发5；s3-pro-free免费",
    "date": "2026-12-13",
    "status": "已实测可用",
@@ -5119,7 +5141,7 @@
   },
   {
    "service": "Hoonify",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "官网核实新户$10 credits free",
    "date": "2026-12-13",
    "status": "待验证",
@@ -5218,7 +5240,7 @@
   },
   {
    "service": "AMD Token Factory",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "基础档 $5/天、60次/分钟；三模型",
    "date": "2026-12-12",
    "status": "待验证",
@@ -5229,7 +5251,7 @@
   },
   {
    "service": "Runcomputer",
-   "category": "API",
+   "category": "API和公益站",
    "quota": "deepseek-v4.1-flash-1017曾$0输入/$0输出；无卡",
    "date": "2026-12-12",
    "status": "已结束",
