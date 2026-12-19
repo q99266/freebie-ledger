@@ -5590,8 +5590,13 @@ claimsEl.append(b)});
 const xbN=DATA.items.filter(i=>i.category==='线报活动').length;
 const xb=document.createElement('button');xb.className='chip';xb.id='xianbaoChip';
 xb.textContent='🧧 线报活动 '+xbN;
-xb.onclick=()=>{catSel.value=catSel.value==='线报活动'?'':'线报活动';xb.classList.toggle('on',catSel.value==='线报活动');render()};
+xb.onclick=()=>{catSel.value=catSel.value==='线报活动'?'':'线报活动';xb.classList.toggle('on',catSel.value==='线报活动');document.getElementById('cashChip').classList.remove('on');render()};
 claimsEl.append(xb);
+const cashN=DATA.items.filter(i=>i.category==='现金活动').length;
+const cash=document.createElement('button');cash.className='chip';cash.id='cashChip';
+cash.textContent='💵 现金活动 '+cashN;
+cash.onclick=()=>{catSel.value=catSel.value==='现金活动'?'':'现金活动';cash.classList.toggle('on',catSel.value==='现金活动');xb.classList.remove('on');render()};
+claimsEl.append(cash);
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function card(i){
 const cls=i.status==='已实测可用'?'ok':i.status==='已结束'?'end':'wait';
@@ -5642,5 +5647,5 @@ return '<details class="date-group"'+open+'><summary>'
 document.getElementById('expandAll').onclick=()=>document.querySelectorAll('.date-group').forEach(g=>g.open=true);
 document.getElementById('collapseAll').onclick=()=>document.querySelectorAll('.date-group').forEach(g=>g.open=false);
 document.getElementById('q').oninput=render;
-catSel.onchange=()=>{document.getElementById('xianbaoChip').classList.toggle('on',catSel.value==='线报活动');render()};render();
+catSel.onchange=()=>{document.getElementById('xianbaoChip').classList.toggle('on',catSel.value==='线报活动');document.getElementById('cashChip').classList.toggle('on',catSel.value==='现金活动');render()};render();
 </script></body></html>
