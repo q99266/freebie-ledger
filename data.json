@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 540,
+ "count": 546,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1352,6 +1352,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/huluxia/7814271.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】重庆农行8元立减金手慢无（12-19 18:00）",
+   "category": "线报活动",
+   "quota": "8元立减金",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7814510.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】平安银行邀好友达标领300元红包（12-19 18:05）",
+   "category": "线报活动",
+   "quota": "邀好友达标领300元红包",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7814552.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】平安信用卡抖音乘车码最高30次乘车立减（12-19 18:05）",
+   "category": "线报活动",
+   "quota": "最高30次乘车立减；金额未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7814551.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】邮储特邀客户领20元微信立减金（12-19 18:06）",
+   "category": "线报活动",
+   "quota": "20元微信立减金；限1次",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7814559.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】建行特邀抽16元中石化微信立减金（12-19 18:06）",
+   "category": "线报活动",
+   "quota": "抽16元中石化微信立减金；限1次",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7814560.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】华夏华彩见面礼月抽0.58-88元立减金（12-19 18:09）",
+   "category": "线报活动",
+   "quota": "每月1抽100%中288积分或0.58-88元银联立减金",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/haodan/7814576.html",
    "api": "",
    "deadline": ""
   },
