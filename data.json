@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 564,
+ "count": 566,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -104,7 +104,7 @@
   {
    "service": "DSHAPI免费领10.88亿Token",
    "category": "API和公益站",
-   "quota": "注册满1小时可领；领取后36小时有效；最多15并发；主要DeepSeek V4.1 Flash；兼容OpenAI/Anthropic",
+   "quota": "主要DeepSeek V4.1 Flash",
    "date": "2026-12-19",
    "status": "待验证",
    "claim": "注册即得",
@@ -480,7 +480,7 @@
    "category": "API和公益站",
    "quota": "Hobby $100 credit免绑卡【sandbox非chat】",
    "date": "2026-12-19",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "",
    "api": "",
@@ -1616,6 +1616,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488271.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】麦当劳年终积分三大玩法瓜分1亿积分+18万份免单（12-19 22:22）",
+   "category": "线报活动",
+   "quota": "12-21至31日11天；瓜分1亿积分+18万份免单（网猴标题）；玩法细节待核实",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7816552.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】小红书底部市集试弹5-20元无门槛券（12-19 21:53）",
+   "category": "线报活动",
+   "quota": "打开直播间/商品试弹5-20元无门槛券（网猴称6-20元）；券仅1小时有效",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7816306.html",
    "api": "",
    "deadline": ""
   },
@@ -3307,7 +3329,7 @@
    "category": "API和公益站",
    "quota": "两批先到先得；使用期至12-21 09:00；Start Plan使用",
    "date": "2026-12-18",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://zcode.z.ai/",
    "api": "",
@@ -3316,7 +3338,7 @@
   {
    "service": "【现金】iuiu 网页小游戏挑战赛 $500 现金池（12-18 19:22）",
    "category": "现金活动",
-   "quota": "第一名$200+1年Studio；其余合格作品平分$300；Top10送1年Studio；须3个以上独立GitHub点赞",
+   "quota": "第一名$200+1年Studio；其余合格作品平分$300；Top10送1年Studio；须3个以上独立GitHub点赞（已达3）",
    "date": "2026-12-18",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -4272,10 +4294,10 @@
   },
   {
    "service": "Epic限免游戏",
-   "category": "其他",
-   "quota": "《碧海黑帆》豪华版免费+神秘游戏24h",
+   "category": "线报活动",
+   "quota": "《碧海黑帆》豪华版免费+神秘游戏24h（已结束未领）",
    "date": "2026-12-17",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "",
    "api": "",
@@ -5274,7 +5296,7 @@
   {
    "service": "duduplus GPT 公益站",
    "category": "API和公益站",
-   "quota": "21个chat模型",
+   "quota": "10个GPT模型实测可用",
    "date": "2026-12-15",
    "status": "已实测可用",
    "claim": "签到任务",
@@ -5934,7 +5956,7 @@
   {
    "service": "keyrou 公益站",
    "category": "API和公益站",
-   "quota": "16个Claude系chat模型",
+   "quota": "16个Claude系chat模型渠道停用中",
    "date": "2026-12-14",
    "status": "待验证",
    "claim": "签到任务",
@@ -6099,7 +6121,7 @@
   {
    "service": "Solare",
    "category": "服务器",
-   "quota": "Dawn计划；下次约2026-12-19 CST可领+8；LA KVM 100%CPU/5GB/25GB需100 Sun",
+   "quota": "Dawn计划；下次约2026-12-20 CST可领+8；LA KVM 100%CPU/5GB/25GB需100 Sun",
    "date": "2026-12-12",
    "status": "待验证",
    "claim": "签到任务",
