@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 530,
+ "count": 538,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1242,6 +1242,94 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/zuankeba/7813749.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "route64免费IPv6隧道+DNS托管",
+   "category": "其他",
+   "quota": "免费IPv6隧道/64+/56（WireGuard等协议",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://manager.route64.org/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "联通云新客4C8G云桌面0元1个月（需实名）",
+   "category": "服务器",
+   "quota": "新客4C8G云桌面0元1个月；80GB盘",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.cucloud.cn/bwnnov.html",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "Context.dev免费搜索抓取API【非chat】",
+   "category": "API和公益站",
+   "quota": "1 credit=1次标准抓取",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.context.dev/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Meshy免费3D生成100 credits/月【非chat】",
+   "category": "其他",
+   "quota": "100 credits/月免绑卡",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NodeLoc签到换UlziX算力跑DeepSeek",
+   "category": "API和公益站",
+   "quota": "",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Grok Bot邀请免费试用2周",
+   "category": "其他",
+   "quota": "Grok Bot邀请免费试用2周",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://grok.com/refer/bot",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】miles今晚22:00抽10个muse邀请（12-19 16:16）",
+   "category": "抽奖",
+   "quota": "抽10个muse邀请",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/milesfroqx/status/2134201280272925177",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】Sendwave/Taptap汇款返现（需入金KYC）",
+   "category": "线报活动",
+   "quota": "Sendwave/Taptap Send新用户汇款返现（英镑区）",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
    "api": "",
    "deadline": ""
   },
