@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 559,
+ "count": 564,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1561,6 +1561,61 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "https://startups.aws.com/offers/pixverse-ai",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】淘宝秒杀天天砸金蛋3蛋壳换0.01元商品（12-19 21:07）",
+   "category": "线报活动",
+   "quota": "3蛋壳换聪妈/芦荟皂/洗脸巾等0.01元商品；累计次数0.01包邮实物；部分人砸9天领0.01实物",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488268.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】广东移动转盘有礼抽话费/流量（12-19 21:18）",
+   "category": "线报活动",
+   "quota": "最高3次奖励：3.5万张2元/43万张0.5元话费、153万随机1/5GB流量；周五六日2万份1天2GB",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488269.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】云闪付邮储借记卡2元云网通用券（12-19 20:42）",
+   "category": "线报活动",
+   "quota": "2元云网通用券；超话帖称一个月4张可充话费/电费",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488270.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】茶百道抽2000张咖啡券（12-19 21:32）",
+   "category": "线报活动",
+   "quota": "抽2000张咖啡券",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488271.htm",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "【立减金】广东中行信用卡11月消费满688抽最高88元（12-19 21:32）",
+   "category": "线报活动",
+   "quota": "11月消费≥688元可抽最高88元",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488271.htm",
    "api": "",
    "deadline": ""
   },
