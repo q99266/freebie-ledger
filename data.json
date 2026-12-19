@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 526,
+ "count": 528,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -973,13 +973,13 @@
   {
    "service": "IPdunar住宅代理圣诞盲盒+7天1GB试用",
    "category": "家宽",
-   "quota": "圣诞活动12-18至12-27每日开1盲盒抽奖(住宅1GB/10GB/ISP等；12-24/25双倍)；官网称每计划7天试用1GB免绑卡",
+   "quota": "盲盒住宅1GB；圣诞活动至12-27每日1抽；12-24/25双倍；7天1GB试用工单HD-20261219-00219待客服",
    "date": "2026-12-19",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://ipdunar.com/",
+   "status": "已实测可用",
+   "claim": "联系客服发放",
+   "url": "https://dashboard.ipdunar.com/",
    "api": "",
-   "deadline": "2026-12-27"
+   "deadline": "2027-01-18"
   },
   {
    "service": "0元.com域名+企业邮箱托管渠道待核",
@@ -1200,6 +1200,28 @@
    "url": "https://new.xianbao.fun/weibo/7813172.html",
    "api": "",
    "deadline": "2026-12-23"
+  },
+  {
+   "service": "【抽奖】蒙牛答题后抽实物（12-19 15:53）",
+   "category": "线报活动",
+   "quota": "答题后右下抽奖；实物奖品未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7813380.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】移动领2.7元话费+7天打卡3.5/5.5元（12-19 16:12）",
+   "category": "线报活动",
+   "quota": "2.7元话费每天解锁0.39元；另7天打卡3.5/5.5元话费",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488239.htm",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "国家超算互联网",
