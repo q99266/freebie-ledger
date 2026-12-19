@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 472,
+ "count": 482,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -621,11 +621,121 @@
   {
    "service": "【福利】腾讯理财通体验金（12-19 09:03）",
    "category": "线报活动",
-   "quota": "体验金金额未明示",
+   "quota": "2000元体验金+自选微信红包封面；体验结束有现金奖励",
    "date": "2026-12-19",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://new.xianbao.fun/xiaodigu/7809602.html",
+   "url": "https://iehou.com/xianbao-488170.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东黑眼圈发帖瓜分卡今日场（12-19 09:14）",
+   "category": "线报活动",
+   "quota": "发文瓜分；反馈12.16元；今日19:00截、20:00瓜分",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7809694.html",
+   "api": "",
+   "deadline": "2026-12-19"
+  },
+  {
+   "service": "【立减金】中行权益中心15+5元立减金（12-19 09:20）",
+   "category": "线报活动",
+   "quota": "15元支付宝立减金反馈+5元微信立减金亲测；部分用户",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488172.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】闲鱼红包（12-19 09:20）",
+   "category": "线报活动",
+   "quota": "红包金额/门槛未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7809735.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】电信翼支付暖冬答谢礼红包（12-19 09:22）",
+   "category": "线报活动",
+   "quota": "红包金额未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488174.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】南航每日签到/每日抽2次（12-19 09:26）",
+   "category": "线报活动",
+   "quota": "奖品未明示；同帖50-350里程需付1里程",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488171.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】建行龙卡抢200-16/600-56加油券（12-19 09:27）",
+   "category": "线报活动",
+   "quota": "200-16或600-56加油券；9:30场抢",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488173.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】工行e生活签到有水（12-19 09:38）",
+   "category": "线报活动",
+   "quota": "",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/zuankeba/7809922.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】建行广东支付宝收款100-2（12-19 09:39）",
+   "category": "线报活动",
+   "quota": "收款100减2元；限广东(帖称)",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7809932.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东好运拍拍猜对得京豆（12-19 09:39）",
+   "category": "线报活动",
+   "quota": "3个答题活动猜对得京豆；豆数未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488175.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【会员】哔哩哔哩大会员3天卡1元2000份（12-19 09:43）",
+   "category": "线报活动",
+   "quota": "大会员3天卡；1元符合；限量2000份",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488176.htm",
    "api": "",
    "deadline": ""
   },
