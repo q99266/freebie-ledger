@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 489,
+ "count": 490,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -814,6 +814,17 @@
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7810409.html",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "apitoken.fun（Genvís AI 多模型聚合中转）",
+   "category": "API和公益站",
+   "quota": "无免费额度：新用户额度0、无每日赠送、无免费模型；130模型含GPT/Claude/Gemini/DeepSeek/GLM/Kimi等；充值才可用",
+   "date": "2026-12-19",
+   "status": "已结束",
+   "claim": "注册即得",
+   "url": "https://apitoken.fun/",
+   "api": "https://apitoken.fun/v1",
    "deadline": ""
   },
   {
