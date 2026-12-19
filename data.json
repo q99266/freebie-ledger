@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 515,
+ "count": 518,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1079,6 +1079,39 @@
    "url": "https://iehou.com/xianbao-488216.htm",
    "api": "",
    "deadline": "2026-12-20"
+  },
+  {
+   "service": "【立减金】广东中行年末送好礼受邀抽6-20元立减金（12-19 14:16）",
+   "category": "线报活动",
+   "quota": "受邀用户抽6-20元立减金",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488220.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】沪上阿姨抽3000张1元饮品券（12-19 14:08）",
+   "category": "线报活动",
+   "quota": "抽3000张1元饮品券",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488219.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】煲珠公炼珠成金抽8.8万份免单券+888份镀金银珠（12-19 10:48）",
+   "category": "线报活动",
+   "quota": "每人1次机会；抽88888份奶茶尝鲜/免单券+888份镀金银珠",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488218.htm",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "国家超算互联网",
