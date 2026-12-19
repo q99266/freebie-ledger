@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 568,
+ "count": 570,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1660,6 +1660,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7816780.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】闲鱼神奇鱼塘投喂50-60天领0.01元迪士尼联名实物（12-19 23:14）",
+   "category": "线报活动",
+   "quota": "闲鱼-我的-神奇鱼塘投喂动物；每日简单任务；50-60天到3级可领0.01元迪士尼联名实物周边等；完成后每天10点抢",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7816908.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】茶理宜世小程序签到7天抽兔箪（12-19 23:39）",
+   "category": "线报活动",
+   "quota": "今日开始签刚好满7天",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.zhuanyes.com/xianbao/731116.html",
    "api": "",
    "deadline": ""
   },
