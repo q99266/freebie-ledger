@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-19",
- "count": 570,
+ "updated": "2026-12-20",
+ "count": 575,
  "items": [
+  {
+   "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
+   "category": "线报活动",
+   "quota": "奖品未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7817431.html",
+   "api": "",
+   "deadline": ""
+  },
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
    "category": "线报活动",
@@ -1682,6 +1693,50 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://www.zhuanyes.com/xianbao/731116.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】华莱士0点可能补10元券叠组队5-4（12-19 23:53）",
+   "category": "线报活动",
+   "quota": "华莱士10元券（可能补券）；可叠组队5-4",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488285.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】交行点试驾预约抽奖得两次机会（12-19 23:53）",
+   "category": "线报活动",
+   "quota": "试驾预约抽奖两次机会；奖品未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488285.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】招商云付款50-5券即将过期可被扫（12-19 23:55）",
+   "category": "线报活动",
+   "quota": "云付款50-5券",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488286.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】中国移动答题抽奖流量话费（12-19 23:59）",
+   "category": "线报活动",
+   "quota": "流量/话费；金额未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/douban-pinzu/7817217.html",
    "api": "",
    "deadline": ""
   },
