@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 555,
+ "count": 559,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1519,6 +1519,50 @@
    "url": "https://new.xianbao.fun/weibo/7815732.html",
    "api": "",
    "deadline": "2026-12-30"
+  },
+  {
+   "service": "讯飞星火Spark-X2.6新用户10亿Tokens",
+   "category": "API和公益站",
+   "quota": "",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.xfyun.cn/activities/promotion",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "Talkatone免费美国VoIP号码",
+   "category": "其他",
+   "quota": "免费选美国号码（默认随机5个可换区号刷新；看广告免费换号一次）；支持携号转出RedPocket/Tello；App内每30天发短信保号",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Santa Ana College非学分课教育邮箱",
+   "category": "其他",
+   "quota": "继续教育非学分课程100%免学费；报名后3-7天学生ID；有机会得student.sac.edu教育邮箱+Microsoft 365基础应用",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://sac.edu/sce/english",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "PixVerse×AWS Activate 3000视频Credits",
+   "category": "API和公益站",
+   "quota": "符合条件AWS Activate创业公司经AWS Marketplace申请3000免费视频生成API测试积分；另API 9折【视频非chat】",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://startups.aws.com/offers/pixverse-ai",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "国家超算互联网",
