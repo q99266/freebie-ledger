@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 485,
+ "count": 489,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -769,6 +769,50 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://x.com/koltregaskes/status/2017848147511591331",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】天猫超市抽3元猫卡今日场（12-19 10:00）",
+   "category": "线报活动",
+   "quota": "抽3元猫卡；非必中",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488178.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】支付宝财富黑卡会员中心兑唱片机（12-19 10:12）",
+   "category": "线报活动",
+   "quota": "实物唱片机；所需权益/兑换条件未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488182.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】书亦烧仙草集卡/对口令抽免单今日场（12-19 10:25）",
+   "category": "线报活动",
+   "quota": "对口令抽300份免单（线报酷口径）；集卡合成5张每天1k/5k张兑换口径不一",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7810405.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】美的中间会员日小程序抽奖（12-19 10:25）",
+   "category": "线报活动",
+   "quota": "奖品未明示；帖称抽有用的/试抽",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7810409.html",
    "api": "",
    "deadline": ""
   },
