@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 546,
+ "count": 549,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1418,6 +1418,39 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/haodan/7814576.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】农行支付0.01元抽积分可抽10次（12-19 18:41）",
+   "category": "线报活动",
+   "quota": "抽积分；500积分兑1元立减金",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488254.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】腾讯视频云包场新聊斋今晚多场（12-19 18:55）",
+   "category": "线报活动",
+   "quota": "云包场抢座；30天内领一次",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7814843.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】爱奇艺云包场心诉今晚19:00场（12-19 18:55）",
+   "category": "线报活动",
+   "quota": "云包场抢座1000份；30天内领一次",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7814847.html",
    "api": "",
    "deadline": ""
   },
