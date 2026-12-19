@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "count": 518,
+ "count": 523,
  "items": [
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
@@ -1110,6 +1110,61 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://iehou.com/xianbao-488218.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】同程风物严选小程序抽实物（12-19 14:28）",
+   "category": "线报活动",
+   "quota": "抽实物；奖品/份数未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.zhuanyes.com/xianbao/731055.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东抽电影票（12-19 14:32）",
+   "category": "线报活动",
+   "quota": "抽电影票；份数/面额未明示",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7812623.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】百度网盘集拼图抽实物/咖啡/2026元红包（12-19 14:31）",
+   "category": "线报活动",
+   "quota": "集齐拼图抽最高2026元红包/实物/咖啡券/黄金；组队PK赢现金实物",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/iqnew/7812691.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】古茗惊喜567抽500张免单券+书亦邀2人组队抽500张（12-19 14:32）",
+   "category": "线报活动",
+   "quota": "古茗抽500张免单券；书亦邀2人组队抽500张免单券",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7812625.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】天猫超市15点加码抽3元猫卡限量5万（12-19 14:56）",
+   "category": "线报活动",
+   "quota": "15点场加码3元猫卡；每场限量5万个；非必中",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/731061.html",
    "api": "",
    "deadline": ""
   },
