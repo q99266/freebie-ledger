@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 686,
+ "count": 688,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -1176,6 +1176,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/zuankeba/7824544.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】金鱼光亮洗碗凝珠35颗0元晒单赠99京豆（12-20 22:14）",
+   "category": "线报活动",
+   "quota": "洗碗凝珠35颗+晒单赠99京豆",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488414.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】北京环球小程序签到5天抽1050份门票/酒店五折券（12-20 22:14）",
+   "category": "线报活动",
+   "quota": "每期抽1050份门票/酒店五折券",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488414.htm",
    "api": "",
    "deadline": ""
   },
