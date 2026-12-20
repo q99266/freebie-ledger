@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 615,
+ "count": 621,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -395,6 +395,72 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7819501.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】浦发惠享支付日抽最高88元立减金（12-20 10:27）",
+   "category": "线报活动",
+   "quota": "快捷支付交易达标抽1.08-88元微信立减金；必中口径；反馈5.8/18元秒到",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.iqnew.com/activity/216418.html",
+   "api": "",
+   "deadline": "2026-12-20"
+  },
+  {
+   "service": "【福利】厦门国际100积分换厦航1000白鹭积分（12-20 10:27）",
+   "category": "线报活动",
+   "quota": "厦门国际银行积分商城100积分换厦门航空1000白鹭积分；每天50个名额；可换瑞幸券/实物",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7819518.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东符合可填500京豆（12-20 10:48）",
+   "category": "线报活动",
+   "quota": "符合条件可填500京豆；门槛/问卷细节未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://iehou.com/xianbao-488317.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】飞车登录抽奖（12-20 10:48）",
+   "category": "线报活动",
+   "quota": "登录抽奖；奖品未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/huluxia/7819736.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】Hollister小程序抽3500份抽绳包/双肩包（12-20 10:53）",
+   "category": "线报活动",
+   "quota": "抽3.5k份抽绳包/双肩包（实物）；非必中",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7819760.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】相宜本草京东直播间红包雨97号（12-20 10:54）",
+   "category": "线报活动",
+   "quota": "直播间红包雨金额未明示；97号另有1元商品口径",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7819762.html",
    "api": "",
    "deadline": ""
   },
@@ -1369,7 +1435,7 @@
   {
    "service": "IPdunar住宅代理圣诞盲盒+7天1GB试用",
    "category": "家宽",
-   "quota": "盲盒住宅1GB；圣诞活动至12-27每日1抽；12-24/25双倍；7天1GB试用工单HD-20261219-00219待客服",
+   "quota": "住宅1GB(到期2027-01-18)；12-20盲盒10GB待消费$15激活；活动至12-27每日1抽24/25双倍；7天1GB试用工单待客服",
    "date": "2026-12-19",
    "status": "已实测可用",
    "claim": "联系客服发放",
