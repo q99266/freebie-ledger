@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-20",
- "count": 701,
+ "updated": "2026-12-21",
+ "count": 709,
  "items": [
+  {
+   "service": "【现金】招行定投红包夜毛2个（12-21 00:00）",
+   "category": "线报活动",
+   "quota": "定投红包2个；后天领0.2或0.5元",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7825528.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】交行0.8-18元贴金券每周一次（12-21 00:00）",
+   "category": "线报活动",
+   "quota": "0.8-18元贴金券；每周一次",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7825524.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】中信抽体验金或立减金（12-21 00:03）",
+   "category": "线报活动",
+   "quota": "体验金或立减金；金额未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xinzuanba/7825573.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝扫码赚钱红包12.21-31（12-21 00:05）",
+   "category": "线报活动",
+   "quota": "扫码红包反馈约3元；线下支付抵扣",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7825708.html",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "【福利】交行储蓄卡1元买麦当劳辣翅每周2份（12-21 00:20）",
+   "category": "线报活动",
+   "quota": "1元买麦当劳辣翅；每周限购2份",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7825722.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【积分】工行福运随冬至集藏品得2000豆（12-21 00:24）",
+   "category": "线报活动",
+   "quota": "集齐四个节气藏品得2000工银豆",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7825744.html",
+   "api": "",
+   "deadline": ""
+  },
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
    "category": "线报活动",
@@ -1342,6 +1408,28 @@
    "claim": "签到任务",
    "url": "https://ai.chatflowsai.com/",
    "api": "https://ai.chatflowsai.com/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【游戏礼包】QQ飞车游戏圈回归云游零点卡秒领（12-20 23:42）",
+   "category": "线报活动",
+   "quota": "回归礼包奖品未明示；零点卡秒领",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/731257.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】小红书0点搜好奇奢金屁屁面膜试掉盒子（12-20 23:59）",
+   "category": "线报活动",
+   "quota": "惊喜盒子奖品未明示；概率掉落",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7825523.html",
+   "api": "",
    "deadline": ""
   },
   {
