@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "count": 709,
+ "count": 721,
  "items": [
   {
    "service": "【现金】招行定投红包夜毛2个（12-21 00:00）",
@@ -65,6 +65,138 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/zuankeba/7825744.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Codiv免费5M Token/天",
+   "category": "API和公益站",
+   "quota": "免绑卡5M/天、50M/月、60rpm",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://codiv.ai/signup",
+   "api": "https://api.codiv.ai/",
+   "deadline": ""
+  },
+  {
+   "service": "Globalpass免费eSIM 7天1GB",
+   "category": "其他",
+   "quota": "免费7天/1GB eSIM；新加坡IP；热点地区或仅100MB",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://globalpass.pl/en/free-esim",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "KYZRoaming免费1GB美国住宅IP 30天",
+   "category": "家宽",
+   "quota": "注册送1GB美国住宅流量30天；每IP限一号",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.v2ex.com/t/1266040",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "CLōD免费API每日50次/200K Token",
+   "category": "API和公益站",
+   "quota": "免绑卡；视频3/天；图5/天",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://clod.io/pricing",
+   "api": "https://api.clod.io/v1",
+   "deadline": ""
+  },
+  {
+   "service": "XFeedAPI注册送5000积分14天【非chat】",
+   "category": "API和公益站",
+   "quota": "注册送5000积分14天免绑卡；搜索$0.2/千条",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://xfeedapi.com/zh",
+   "api": "https://api.xfeedapi.com/",
+   "deadline": ""
+  },
+  {
+   "service": "七牛云Free模型Kimi-K3/Nemotron/GLM标价0",
+   "category": "API和公益站",
+   "quota": "Kimi-K3 Free、Nemotron 3 Ultra Free、GLM-4.5-air-Free页面标价0",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.qiniu.com/ai/models",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "nakayama免费资源站38条目录",
+   "category": "其他",
+   "quota": "38条在架：免费模型/视频API/域名/免费小鸡",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://nakayama.us.ci/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Glosa/Sudoku美区终身版限免（12-21 00:20）",
+   "category": "福利",
+   "quota": "Glosa Pro终身¥198→0、Sudoku终身¥148→0；美区App Store",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://apps.apple.com/us/app/id6818431226",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "ChatGPT Plus首月0元定向活动",
+   "category": "其他",
+   "quota": "Team同类定向；需绑付款方式",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://chatgpt.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "地鸣站GPT生图公益站注册300积分【非chat】",
+   "category": "API和公益站",
+   "quota": "100枚邀请码；1K图扣1积分",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://t.me/xanllu/221320",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Grok校园大使送一年X Ultra",
+   "category": "其他",
+   "quota": "在读大学生选上送一年X Ultra+赴旧金山活动费用全包",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://grok.com/campus-leads",
+   "api": "",
+   "deadline": "2027-01-05"
+  },
+  {
+   "service": "【福利】支付宝AI福利社智谱7天/七牛体验包（12-20 22:04）",
+   "category": "福利",
+   "quota": "额度未公布",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://t.me/xanllu/221316",
    "api": "",
    "deadline": ""
   },
