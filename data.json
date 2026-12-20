@@ -1,18 +1,7 @@
 {
  "updated": "2026-12-20",
- "count": 666,
+ "count": 673,
  "items": [
-  {
-   "service": "【抽奖】豆包App买前问豆包做任务抽约6元无门槛券（12-20 16:30）",
-   "category": "线报活动",
-   "quota": "约6元无门槛券（部分人有入口；豆包内支付抵扣）",
-   "date": "2026-12-20",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://new.xianbao.fun/weibo/7822311.html",
-   "api": "",
-   "deadline": ""
-  },
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
    "category": "线报活动",
@@ -956,6 +945,94 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488375.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】豆包App买前问豆包做任务抽约6元无门槛券（12-20 16:30）",
+   "category": "线报活动",
+   "quota": "约6元无门槛券（部分人有入口；豆包内支付抵扣）",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7822311.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招行万事达借记卡开卡送30元立减金（12-20 16:52）",
+   "category": "线报活动",
+   "quota": "新开卡10元微信立减金；特邀客户再加20元",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/milesfroqx/status/2134572568883376426",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "Claude for Open Source免费6个月Ultra",
+   "category": "其他",
+   "quota": "Ultra 6个月（原价200美元/月；含每月200美元API额度）",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://claude.com/contact-sales/claude-for-oss",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "OnlineCompiler免费档每月10万次代码运行",
+   "category": "其他",
+   "quota": "Free档10万次运行/月、4并发、60次/分钟、单次30秒；免绑卡可商用",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://onlinecompiler.io/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "cheapllm免费小时额度DeepSeek/Qwen",
+   "category": "API和公益站",
+   "quota": "qwen4-35b-a3b免费无小时上限",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://cheapllm.shop/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】Alphio圣诞盲盒免费社交任务（12-20 15:28）",
+   "category": "线报活动",
+   "quota": "奖池最高20000美元；Common盲盒1万/Uncommon800/Rare100",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://app.alphio.ai/christmas",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "PhanthyWork免费套餐+每日签到约12000积分/月",
+   "category": "积分",
+   "quota": "全勤约12000/月",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://code.phanthy.com/work/activities",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Antigravity个人版0美元免费档",
+   "category": "API和公益站",
+   "quota": "个人版0美元/月；Gemini Helium+Hydrogen；配额每周刷新次数未公布",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://antigravity.google/pricing",
    "api": "",
    "deadline": ""
   },
