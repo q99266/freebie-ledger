@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 634,
+ "count": 635,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -604,6 +604,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7820550.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】阿迪达斯小程序生成报告邀好友抽1000份实物或盲盒（12-20 12:37）",
+   "category": "线报活动",
+   "quota": "1000份实物或盲盒；生成报告邀好友参与抽奖",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7820664.html",
    "api": "",
    "deadline": ""
   },
