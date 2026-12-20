@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 601,
+ "count": 608,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -242,6 +242,83 @@
    "claim": "注册即得",
    "url": "https://100milionseek.top/signup",
    "api": "https://100milionseek.top/v1",
+   "deadline": ""
+  },
+  {
+   "service": "熊猫API",
+   "category": "API和公益站",
+   "quota": "注册送100额度（实测后约剩75）；邀请+100未做",
+   "date": "2026-12-20",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://api520.pro/console",
+   "api": "https://api520.pro/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】支付宝新注册送21元通用券满5减3共7天（12-20 09:06）",
+   "category": "线报活动",
+   "quota": "新注册自动送21元通用券；满5减3；共7天一天一次",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488293.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝玩赚支付宝满5元提现（12-20 09:10）",
+   "category": "线报活动",
+   "quota": "约坚持三天",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://iehou.com/xianbao-488295.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】淘宝闪购搜名创优品进店横幅抽4000份实物（12-20 09:21）",
+   "category": "线报活动",
+   "quota": "抽4000份实物；奖品明细未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7818917.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】滴滴/花小猪打车包微信扫码每天领（12-20 09:23）",
+   "category": "线报活动",
+   "quota": "打车包/滴滴5折起；券面未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7818977.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】京东右滑限时5.01-5立减券（12-20 09:33）",
+   "category": "线报活动",
+   "quota": "满5.01减5立减券；限时",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488298.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】浦发10点抽奖人人有（12-20 09:44）",
+   "category": "线报活动",
+   "quota": "奖品未明示；人人有",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/zuankeba/7819096.html",
+   "api": "",
    "deadline": ""
   },
   {
