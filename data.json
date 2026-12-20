@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 621,
+ "count": 627,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -461,6 +461,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7819762.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招行种下一颗招财树亲测5元现金秒到（12-20 11:07）",
+   "category": "线报活动",
+   "quota": "亲测5元现金秒到；金额/门槛以招行App活动页为准",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://new.xianbao.fun/iqnew/7819910.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】招行2个基金体验金活动（12-20 11:24）",
+   "category": "线报活动",
+   "quota": "2个基金体验金；金额未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://new.xianbao.fun/zuankeba/7820048.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】山东电信暖冬答谢礼实物或翼支付权益金红包（12-20 11:30）",
+   "category": "线报活动",
+   "quota": "实物或翼支付权益金红包；金额/品类未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7820124.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】手淘搜丸美惊喜弹惊喜盒子抽奖（12-20 11:20）",
+   "category": "线报活动",
+   "quota": "惊喜盒子抽奖；奖品未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7820020.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】一只酸奶牛小程序答题免单券今日场（12-20 11:08）",
+   "category": "线报活动",
+   "quota": "小程序横幅答2题概率中饮品免单券；帖称500张/必中反馈不一",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7819897.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】光大阳光值兑1/2元立减有库存（12-20 11:38）",
+   "category": "线报活动",
+   "quota": "阳光值兑换1元/2元立减；帖称现在有库存",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/weibo/7820188.html",
    "api": "",
    "deadline": ""
   },
