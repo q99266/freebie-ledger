@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 700,
+ "count": 701,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -1332,6 +1332,17 @@
    "url": "https://iehou.com/xianbao-488423.htm",
    "api": "",
    "deadline": "2026-12-23"
+  },
+  {
+   "service": "ChatflowsAI 公益站",
+   "category": "API和公益站",
+   "quota": "TG机器人+3额度/小时；新人+30；21模型（16 chat+5 image【非chat】）",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://ai.chatflowsai.com/",
+   "api": "https://ai.chatflowsai.com/v1",
+   "deadline": ""
   },
   {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
