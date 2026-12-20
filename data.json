@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 646,
+ "count": 650,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -736,6 +736,50 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://ateve.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝口令圣诞钟响主公领奖随机红包（12-20 13:43）",
+   "category": "线报活动",
+   "quota": "支付宝口令随机小红包；金额未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7821075.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】沪上阿姨邀3人得10元免单券邀4人15元（12-20 13:44）",
+   "category": "线报活动",
+   "quota": "邀3人必得10元奶茶免单券；邀4人必得15元券",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488349.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】支付宝扫码答题抽水电燃缴费红包（12-20 13:36）",
+   "category": "线报活动",
+   "quota": "水电燃缴费红包；金额未明示",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7821050.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】移动灵犀口令数九待春来领提前入场资格（12-20 13:28）",
+   "category": "线报活动",
+   "quota": "提前10分钟入场资格（9:50）；后续抽话费类权益待核实",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7821000.html",
    "api": "",
    "deadline": ""
   },
