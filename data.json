@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "count": 680,
+ "count": 684,
  "items": [
   {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
@@ -1114,6 +1114,50 @@
    "deadline": ""
   },
   {
+   "service": "MOSS-VL 两款视觉模型限时0积分【非chat】",
+   "category": "API和公益站",
+   "quota": "MOSS-VL-1.0/Realtime-1.0限时0积分；共享限额约70次/分钟、3万次/天（第三方口径）",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://platform.moss.cn/docs/models",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "freesandboxes.com 41家免费云平台目录",
+   "category": "其他",
+   "quota": "收录41家/56种环境；27个免绑卡、20个月重置、8个GPU（帖子口径）",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://freesandboxes.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Netlify Free 每月300 credits含AI Gateway免Key调Claude",
+   "category": "API和公益站",
+   "quota": "Free档300 credits/月（部署/计算/带宽/AI共用池）",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://netlify.com/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Hive 编程 Agent 登录送 $20 credits",
+   "category": "API和公益站",
+   "quota": "$20 Hive credits；永不过期；每天最多花$5、每周5个免费会话",
+   "date": "2026-12-20",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://hive.codes/",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "【抽奖】平安好生活小程序抽奖奖品未明示（12-19 00:07）",
    "category": "线报活动",
    "quota": "奖品未明示；待核实",
@@ -1853,13 +1897,13 @@
   {
    "service": "【现金】make.fun AI agent 编程赏金赚 USDC（12-19）",
    "category": "现金活动",
-   "quota": "免费 bounty 奖金 USDC（Solana escrow）；飞行游戏题奖池$100前50有奖；多数免费小题约$2",
+   "quota": "免费 bounty 奖金 USDC（Solana escrow）；飞行游戏题奖池$100前50有奖",
    "date": "2026-12-19",
    "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://make.fun/",
    "api": "",
-   "deadline": "2026-12-20"
+   "deadline": ""
   },
   {
    "service": "【现金】BrainChain 数学问题赏金赚 USDC（12-19）",
@@ -4592,13 +4636,13 @@
   {
    "service": "【现金】iuiu 网页小游戏挑战赛 $500 现金池（12-18 19:22）",
    "category": "现金活动",
-   "quota": "第一名$200+1年Studio；其余合格作品平分$300；Top10送1年Studio；须3个以上独立GitHub点赞（已达3）",
+   "quota": "第一名$200+1年Studio；其余合格作品平分$300；Top10送1年Studio；须3个以上独立GitHub点赞",
    "date": "2026-12-18",
    "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://11i.xyz/jam",
    "api": "",
-   "deadline": "2026-12-20"
+   "deadline": ""
   },
   {
    "service": "【福利】AnyStitch iOS长截图永久Pro送码（12-18 19:21）",
