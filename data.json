@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 886,
+ "count": 892,
  "items": [
   {
    "service": "【抽奖】书亦烧仙草10:30集碎片抽实物或奶茶923份（12-22 02:42）",
@@ -199,6 +199,72 @@
    "url": "https://new.xianbao.fun/haodan/7836780.html",
    "api": "",
    "deadline": "2026-12-31"
+  },
+  {
+   "service": "【福利】Epic限免《我在地府打麻将》（12-22 01:28）",
+   "category": "福利",
+   "quota": "原价$16.99限免永久入库",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
+   "api": "",
+   "deadline": "2026-12-23"
+  },
+  {
+   "service": "【抽奖】DATCORE空投前200钱包（12-22 02:16）",
+   "category": "抽奖",
+   "quota": "未核官网）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-23"
+  },
+  {
+   "service": "Kiro圣诞10000点（仅付费Pro以上）",
+   "category": "API和公益站",
+   "quota": "10000点帖称$400；2027-01-31过期；仅12月付费Pro~Power",
+   "date": "2026-12-22",
+   "status": "已结束",
+   "claim": "注册即得",
+   "url": "https://kiro.dev/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】GAMA测试网空投（12-22 02:16）",
+   "category": "抽奖",
+   "quota": "测试网空投；金额未明示（未核官网）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-24"
+  },
+  {
+   "service": "【福利】Kaisar老用户+10% vKAI（12-22 02:16）",
+   "category": "福利",
+   "quota": "老用户+10% vKAI（帖称；未核官网）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-24"
+  },
+  {
+   "service": "【福利】PlayLoader免费开源IPA签名工具（12-22 03:55）",
+   "category": "福利",
+   "quota": "iPad给iPhone签名装IPA；免费开源",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "KataBump免费Python服务器+域名",
