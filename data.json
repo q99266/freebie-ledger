@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "count": 867,
+ "count": 868,
  "items": [
   {
    "service": "KataBump免费Python服务器+域名",
@@ -1803,6 +1803,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://flow.hn.189.cn/hnfx/hkly/newhlwkzpIndex",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】南航签到3天领里程/5-20元京东E卡/30元支付宝立减（12-21 22:26）",
+   "category": "线报活动",
+   "quota": "1里程解锁；5/10/20元京东E卡、30元支付宝立减（南方航空小程序入口；兑换门槛以页面为准）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://iehou.com/xianbao-488618.htm",
    "api": "",
    "deadline": ""
   },
