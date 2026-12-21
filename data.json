@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "count": 807,
+ "count": 813,
  "items": [
   {
    "service": "【现金】招行定投红包夜毛2个（12-21 00:00）",
@@ -1143,6 +1143,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/iqnew/7831022.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招行红包2000份15:20场（12-21 15:14）",
+   "category": "线报活动",
+   "quota": "2000份红包金额未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7831083.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】农行APP扫码0.08元9次抽红包（12-21 15:18）",
+   "category": "线报活动",
+   "quota": "9次抽红包；中奖手动提现微信；金额未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7831120.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费券】移动电信广电开好运福袋亲测5元话费（12-21 15:17）",
+   "category": "线报活动",
+   "quota": "亲测5元话费红包秒到",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/iqnew/7456886.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】肯德基挚友卡年底感恩免费送玩具（12-21 15:40）",
+   "category": "线报活动",
+   "quota": "免费玩具；须挚友卡用户在挚友卡界面领取",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kuan/7831404.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】邮储湖南户领4个2元支付红包（12-21 15:39）",
+   "category": "线报活动",
+   "quota": "4*2元支付红包；可还款充值",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7831395.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】茉莉奶白双旦签到12天抽免单或买一送一（12-21 15:26）",
+   "category": "线报活动",
+   "quota": "",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7831220.html",
    "api": "",
    "deadline": ""
   },
