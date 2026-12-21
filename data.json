@@ -1,7 +1,183 @@
 {
- "updated": "2026-12-21",
- "count": 868,
+ "updated": "2026-12-22",
+ "count": 884,
  "items": [
+  {
+   "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
+   "category": "福利",
+   "quota": "语言交换App终身高级会员(原价$99.99)：不限课程/AI语音陪练",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.appinn.com/idyoma",
+   "api": "",
+   "deadline": "2026-12-22"
+  },
+  {
+   "service": "Ably免费档实时通信API【非chat】",
+   "category": "API和公益站",
+   "quota": "600万消息/月、500活跃用户、500并发连接/频道；Pub/Sub/Chat/Spaces【非chat】",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://ably.com/docs/platform/pricing/free",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】AI Campus微学位免费证书（12-21 22:55）",
+   "category": "福利",
+   "quota": "德国AI Campus×慕尼黑大学LMU机器学习微学位120小时；证书免费带验证链接",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://ki-campus.org/en/ai-certificates",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Noad eSIM免费3天1G流量（日本IP）",
+   "category": "家宽",
+   "quota": "免费3天/1G eSIM流量卡",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Codex for Open Source开源维护者计划",
+   "category": "API和公益站",
+   "quota": "入选：6个月ChatGPT Pro(含Codex)+API额度；Codex Security单独审核",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://openai.com/form/codex-for-oss",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Unklip抠图AI登录送25次卡【非chat】",
+   "category": "API和公益站",
+   "quota": "AI去背景登录送25次卡；网页版免费【非chat】",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://unklip.app/zh",
+   "api": "https://unklip.app/api",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Toggo Pro终身版限免（12-21 22:14）",
+   "category": "福利",
+   "quota": "Mac菜单栏启动器内购终身版美区$0",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Azure for Students $100额度（需学校邮箱）",
+   "category": "API和公益站",
+   "quota": "$100 Azure额度；不绑卡",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "CUE Agent内测开放注册（需美国实体手机号）",
+   "category": "其他",
+   "quota": "新Agent产品内测注册",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://cue.im/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "腾讯混元Hy4.1 Flash公测申请",
+   "category": "API和公益站",
+   "quota": "Hy4.1 Flash公测申请审核",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Cloudflare Snippets免费档重新开放",
+   "category": "API和公益站",
+   "quota": "CF免费档Snippets重新开放；细节未公布",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Croli新加坡版WorkBuddy开放注册（候补审核）",
+   "category": "API和公益站",
+   "quota": "候补审核后可用Claude Opus 5.5(帖称)",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "微信小游戏AI成长计划6月服务器+10亿Token",
+   "category": "服务器",
+   "quota": "",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Nace Drex新号$5+每月$5",
+   "category": "API和公益站",
+   "quota": "新号$5+每月$5(帖称)",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Dash $250 holiday bonus credits",
+   "category": "API和公益站",
+   "quota": "$250 Dash credits；1月5日审核后发放",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dashpup.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】工行借记卡微信立减金1元（12-22 01:01）",
+   "category": "线报活动",
+   "quota": "1元微信立减金限领1次",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7836780.html",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
   {
    "service": "KataBump免费Python服务器+域名",
    "category": "服务器",
@@ -1672,7 +1848,7 @@
    "claim": "注册即得",
    "url": "https://offers.hubspot.com/ai-growth-bundle",
    "api": "",
-   "deadline": "2026-12-31"
+   "deadline": ""
   },
   {
    "service": "YouTube Premium圣诞免费2个月（绑卡）",
@@ -8717,11 +8893,11 @@
   {
    "service": "Weeny Cloud 免费服务器",
    "category": "服务器",
-   "quota": "宣传永久免费1vCPU/1GB/10GiB；前7天4GB；闲置30分钟休眠；实际免绑卡直开不可用",
+   "quota": "永久免费1GB RAM/10GB disk root；闲置休眠；免绑卡；Boxing Day抽奖+先到先得放行",
    "date": "2026-12-15",
    "status": "待验证",
-   "claim": "需审核验证",
-   "url": "https://weeny.cloud/dashboard/start",
+   "claim": "抽奖领取",
+   "url": "https://weeny.cloud/countdown",
    "api": "",
    "deadline": ""
   },
