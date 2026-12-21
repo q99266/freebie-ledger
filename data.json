@@ -1,7 +1,73 @@
 {
  "updated": "2026-12-21",
- "count": 819,
+ "count": 825,
  "items": [
+  {
+   "service": "【抽奖】瑞幸咖啡认免活动（12-21 16:34）",
+   "category": "线报活动",
+   "quota": "瑞幸认免，概率小，奖品细节未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7832106.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】平安证券搜年度账单做任务抽积分小毛（12-21 16:38）",
+   "category": "线报活动",
+   "quota": "积分+小额红包，金额未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7832156.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】安踏官方商城抽奖活动（12-21 16:38）",
+   "category": "线报活动",
+   "quota": "奖品未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://new.xianbao.fun/weibo/7832152.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】淘宝闪购品牌日领2元无门槛叠加红包（12-21 16:40）",
+   "category": "线报活动",
+   "quota": "2元无门槛叠加红包",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/iqnew/6955558.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【白嫖】腾讯微保每月领5元充电券+5元加油券（12-21 16:41）",
+   "category": "线报活动",
+   "quota": "每月5元充电券+5元加油券",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://new.xianbao.fun/weibo/7832198.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】抖音理财送钱活动明天搞（12-21 16:46）",
+   "category": "线报活动",
+   "quota": "金额未明示，门槛待核实",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7832273.html",
+   "api": "",
+   "deadline": ""
+  },
   {
    "service": "【现金】招行定投红包夜毛2个（12-21 00:00）",
    "category": "线报活动",
