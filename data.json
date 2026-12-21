@@ -1,84 +1,7 @@
 {
  "updated": "2026-12-21",
- "count": 862,
+ "count": 867,
  "items": [
-  {
-   "service": "【实物】小米钱包玩家视界15天时长抽27.5万份实物（12-21 22:20）",
-   "category": "线报活动",
-   "quota": "消耗15天时长得1次抽奖，抽27.5万份实物（收纳包/背包等）；手作铺时长兑换眼镜袋等（需运费可时长抵扣）；攒天数0.01元兑视频会员/PLUS年卡",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://iehou.com/xianbao-488614.htm",
-   "api": "",
-   "deadline": "2026-12-28"
-  },
-  {
-   "service": "【实物】大众点评免费试签到7天送200元pass卡（12-21 11:38）",
-   "category": "线报活动",
-   "quota": "App搜「免费试」签到7天送一张200元pass卡，可换一顿200元漂亮饭；帖称小号/没进过入口的大号可试",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "签到任务",
-   "url": "https://new.xianbao.fun/weibo/7835410.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【现金】邮政App首绑抖音得5元（12-21 21:27）",
-   "category": "线报活动",
-   "quota": "邮政App我的账户一键绑卡首绑抖音得5元（帖称自测可提现）；截止未明示",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-488606.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "HubSpot×ChatGPT Business一年（付费绑卡）",
-   "category": "其他",
-   "quota": "ChatGPT Business标准席位12个月（付费换）",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://offers.hubspot.com/ai-growth-bundle",
-   "api": "",
-   "deadline": "2026-12-31"
-  },
-  {
-   "service": "YouTube Premium圣诞免费2个月（绑卡）",
-   "category": "其他",
-   "quota": "YouTube Premium免费2个月",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "需审核验证",
-   "url": "https://www.youtube.com/premium",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Command Code Go $1/月编程订阅",
-   "category": "API和公益站",
-   "quota": "$1/月最高$10用量（付费）",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://commandcode.ai/pricing",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Twin Town免费铸造NFT（钱包Gas）",
-   "category": "其他",
-   "quota": "免费铸造1800套（付Gas）",
-   "date": "2026-12-21",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://opensea.io/collection/twintown-homes",
-   "api": "",
-   "deadline": ""
-  },
   {
    "service": "KataBump免费Python服务器+域名",
    "category": "服务器",
@@ -159,7 +82,7 @@
   {
    "service": "Codiv免费5M Token/天",
    "category": "API和公益站",
-   "quota": "免绑卡5M/天、50M/月、60rpm",
+   "quota": "5M/天50M/月60rpm",
    "date": "2026-12-21",
    "status": "待验证",
    "claim": "注册即得",
@@ -183,7 +106,7 @@
    "category": "家宽",
    "quota": "注册送1GB美国住宅流量30天；每IP限一号",
    "date": "2026-12-21",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "注册即得",
    "url": "https://www.v2ex.com/t/1266040",
    "api": "",
@@ -841,12 +764,12 @@
   {
    "service": "Coarena免费模型API",
    "category": "API和公益站",
-   "quota": "免费模型30RPM/2并发 OpenAI+Anthropic双协议",
+   "quota": "$5/UTC日 30RPM/2并发",
    "date": "2026-12-21",
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://coarena.ai/docs",
-   "api": "",
+   "api": "https://coarena.ai/api/v1",
    "deadline": ""
   },
   {
@@ -865,10 +788,10 @@
    "category": "API和公益站",
    "quota": "",
    "date": "2026-12-21",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://megaseek.dev/",
-   "api": "",
+   "api": "https://api.megaseek.dev/v1",
    "deadline": ""
   },
   {
@@ -1043,28 +966,28 @@
    "date": "2026-12-21",
    "status": "已实测可用",
    "claim": "注册即得",
-   "url": "",
+   "url": "https://my.dnshe.com/index.php",
    "api": "",
-   "deadline": ""
+   "deadline": "2027-12-21"
   },
   {
    "service": "Perch AI限时不限量DeepSeek V4.1 Flash",
    "category": "API和公益站",
-   "quota": "免费Starter档DeepSeek V4.1 Flash (Promo) 1M上下文不限量不扣额度；免绑卡",
+   "quota": "Starter免费 US$0/US$2；Promo DeepSeek V4.1 Flash 1214不限量",
    "date": "2026-12-21",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://chat.perchai.app/",
    "api": "",
-   "deadline": "2026-12-22"
+   "deadline": ""
   },
   {
    "service": "PixAI免费积分【生图/视频，非chat】",
-   "category": "积分",
-   "quota": "注册送10000积分+Daily Reward；兑换码叠加口径约18.5万-30万分（三个5万码至2027-03-31；10万码限前1000名）",
+   "category": "其他",
+   "quota": "注册10000 credits",
    "date": "2026-12-21",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "需审核验证",
    "url": "https://pixai.art/",
    "api": "",
    "deadline": ""
@@ -1083,11 +1006,11 @@
   {
    "service": "Backblaze B2前10GB免费",
    "category": "网盘",
-   "quota": "前10GB永久免费免绑卡；月下行免费额度为3倍月均存储",
+   "quota": "B2前10GB免费",
    "date": "2026-12-21",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://www.backblaze.com/",
+   "url": "",
    "api": "",
    "deadline": ""
   },
@@ -1314,7 +1237,7 @@
   {
    "service": "ChatAnywhere免费API",
    "category": "API和公益站",
-   "quota": "5万点/周+100请求/日；个人非商用",
+   "quota": "5万点/周+100请求/日个人非商用",
    "date": "2026-12-21",
    "status": "待验证",
    "claim": "注册即得",
@@ -1393,7 +1316,7 @@
    "category": "API和公益站",
    "quota": "",
    "date": "2026-12-21",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://tokeness.ai/",
    "api": "https://n.tokeness.dev/v1",
@@ -1468,7 +1391,7 @@
   {
    "service": "Ardor Cloud邮箱注册送$25额度",
    "category": "API和公益站",
-   "quota": "$25额度；帖称可用GPT-6.3 Astra（未核实）",
+   "quota": "$25帖称未核实",
    "date": "2026-12-21",
    "status": "待验证",
    "claim": "注册即得",
@@ -1741,6 +1664,149 @@
    "deadline": ""
   },
   {
+   "service": "HubSpot×ChatGPT Business一年（付费绑卡）",
+   "category": "其他",
+   "quota": "ChatGPT Business标准席位12个月（付费换）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://offers.hubspot.com/ai-growth-bundle",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "YouTube Premium圣诞免费2个月（绑卡）",
+   "category": "其他",
+   "quota": "YouTube Premium免费2个月",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.youtube.com/premium",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Command Code Go $1/月编程订阅",
+   "category": "API和公益站",
+   "quota": "$1/月最高$10用量（付费）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://commandcode.ai/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Twin Town免费铸造NFT（钱包Gas）",
+   "category": "其他",
+   "quota": "免费铸造1800套（付Gas）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://opensea.io/collection/twintown-homes",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Dahl Inference",
+   "category": "API和公益站",
+   "quota": "trial至2026-12-28",
+   "date": "2026-12-21",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "",
+   "api": "https://inference.dahl.global/v1",
+   "deadline": ""
+  },
+  {
+   "service": "EU.org免费域名",
+   "category": "域名",
+   "quota": "免费eu.org子域名人工审核",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://nic.eu.org/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】邮政App首绑抖音得5元（12-21 21:27）",
+   "category": "线报活动",
+   "quota": "首绑抖音5元；可直接提现（帖称自测）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488606.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "KmerHosting Free VPS",
+   "category": "服务器",
+   "quota": "1vCPU/256MB/3GB/3GB月流量 LXC root；免绑卡",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "平安i动签到健康币",
+   "category": "积分",
+   "quota": "",
+   "date": "2026-12-21",
+   "status": "已实测可用",
+   "claim": "签到任务",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】小米钱包玩家视界15天时长抽27.5万份实物（12-21 22:20）",
+   "category": "线报活动",
+   "quota": "消耗15天时长得1次抽奖；抽27.5万份实物（收纳包/背包等）；手作铺时长兑换27.5万份眼镜袋等（需运费可时长抵扣）；攒天数0.01元兑视频会员/PLUS年卡",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488614.htm",
+   "api": "",
+   "deadline": "2026-12-28"
+  },
+  {
+   "service": "【实物】大众点评免费试签到7天送200元pass卡（12-21 11:38）",
+   "category": "线报活动",
+   "quota": "可换一顿200元漂亮饭（22:13帖补充）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/weibo/7835410.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】厝内小眷村抽666位体验官（12-21 22:39）",
+   "category": "线报活动",
+   "quota": "抽666位体验官（体验奖品细节未明示）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7835619.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费/流量】湖南电信试抽最高100G流量（12-21 22:39）",
+   "category": "线报活动",
+   "quota": "试抽最高100G流量（帖称显示活动结束也能抽）",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://flow.hn.189.cn/hnfx/hkly/newhlwkzpIndex",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
    "category": "线报活动",
    "quota": "奖品未明示",
@@ -1976,7 +2042,7 @@
    "category": "API和公益站",
    "quota": "198K上下文；5并发；免绑卡仅邮箱+真人校验",
    "date": "2026-12-20",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "注册即得",
    "url": "https://100milionseek.top/signup",
    "api": "https://100milionseek.top/v1",
@@ -2876,7 +2942,7 @@
   {
    "service": "Netlify Free 每月300 credits含AI Gateway免Key调Claude",
    "category": "API和公益站",
-   "quota": "Free档300 credits/月（部署/计算/带宽/AI共用池）",
+   "quota": "Free档300 credits/月（部署/计算/带宽/AI共用池）；300/300",
    "date": "2026-12-20",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -7276,9 +7342,9 @@
   {
    "service": "AnyRouter $100+签到$25",
    "category": "API和公益站",
-   "quota": "需LinuxDO LV2口径",
+   "quota": "需LinuxDO LV2口径；实际可用模型以实测为准",
    "date": "2026-12-18",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "签到任务",
    "url": "",
    "api": "",
@@ -8987,17 +9053,6 @@
    "claim": "注册即得",
    "url": "https://hypervm.sh/",
    "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Dahl Inference 免费额度",
-   "category": "API和公益站",
-   "quota": "OpenAI兼容",
-   "date": "2026-12-14",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://inference.dahl.global/",
-   "api": "https://inference.dahl.global/v1",
    "deadline": ""
   },
   {
