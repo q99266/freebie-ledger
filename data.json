@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "count": 813,
+ "count": 819,
  "items": [
   {
    "service": "【现金】招行定投红包夜毛2个（12-21 00:00）",
@@ -1209,6 +1209,72 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7831220.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】农行江门5元现金红包（12-21 15:44）",
+   "category": "线报活动",
+   "quota": "5元现金红包；帖称付7次1.05元当天退回，地区门槛待核实",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7831454.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】中邮消费添加企微限时抢1元立减金（12-21 15:46）",
+   "category": "线报活动",
+   "quota": "添加企业微信限时抢1元立减金",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "公众号/小程序",
+   "url": "https://new.xianbao.fun/xiaodigu/7831496.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】邮储银行信用卡限时领20元红包（12-21 15:56）",
+   "category": "线报活动",
+   "quota": "邮储信用卡限时领20元红包，门槛待核实",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7831602.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】和平精英完成任务抽红包（12-21 16:04）",
+   "category": "线报活动",
+   "quota": "完成任务抽红包，金额未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/huluxia/7831784.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】QQ飞车手游完成任务抽红包（12-21 16:04）",
+   "category": "线报活动",
+   "quota": "完成任务抽红包，金额未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/huluxia/7831797.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】支付宝学生抽奖活动（12-21 16:05）",
+   "category": "线报活动",
+   "quota": "限学生身份抽奖，奖品未明示",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7831746.html",
    "api": "",
    "deadline": ""
   },
