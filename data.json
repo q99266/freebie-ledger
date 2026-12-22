@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 1048,
+ "count": 1057,
  "items": [
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -16,12 +16,12 @@
   {
    "service": "Ably免费档实时通信API【非chat】",
    "category": "API和公益站",
-   "quota": "600万消息/月、500活跃用户、500并发连接/频道；Pub/Sub/Chat/Spaces【非chat】",
+   "quota": "500 MAU/月、600万消息/月、500并发连接/频道【非chat】",
    "date": "2026-12-22",
    "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://ably.com/docs/platform/pricing/free",
-   "api": "",
+   "api": "https://rest.ably.io/",
    "deadline": ""
   },
   {
@@ -1950,6 +1950,105 @@
    "deadline": ""
   },
   {
+   "service": "GNAME免费域名",
+   "category": "域名",
+   "quota": ".eu.cc免费域名1个已注册；剩2张全额券约30天有效",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://m.auth.gname.com/zhcn/tld-eu-cc.html",
+   "api": "",
+   "deadline": "2027-12-22"
+  },
+  {
+   "service": "HelioHost Johnny免费托管",
+   "category": "服务器",
+   "quota": "Johnny免费档1GB；名额限量每日08:00/20:00 CST放号",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://heliohost.org/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "PostHog免费档",
+   "category": "其他",
+   "quota": "免费档（额度未核实）【非chat】",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://us.posthog.com/signup",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "美的/小天鹅签到积分",
+   "category": "积分",
+   "quota": "小天鹅任务攒分；头像积分15（2026-12-22）",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "签到任务",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】小红书和Baby一起洁净焕新家2积分许愿抽575份实物（12-22 23:07）",
+   "category": "线报活动",
+   "quota": "575份实物；2积分许愿；同话题积分足够可参与多个许愿",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488830.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】小红书新年顺事发生2积分许愿抽121份实物（12-22 23:07）",
+   "category": "线报活动",
+   "quota": "121份实物；2积分许愿；同话题积分足够可参与多个许愿",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488830.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】淘宝答问卷得随机无门槛红包（12-22 23:18）",
+   "category": "线报活动",
+   "quota": "随机无门槛购物红包；答完提交直接得",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488831.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】小米汽车预约到店试驾前3.5万名领双表盘/车模/玩偶（12-22 23:36）",
+   "category": "线报活动",
+   "quota": "前3.5万名必得礼品：双表盘/车模/玩偶等；限前3个月未参与过的用户",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488834.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】移动网龄打卡礼连续签到7天得3.5元话费（12-22 23:38）",
+   "category": "线报活动",
+   "quota": "",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/weibo/7846500.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "KataBump免费Python服务器+域名",
    "category": "服务器",
    "quota": "",
@@ -2711,7 +2810,7 @@
   {
    "service": "Coarena免费模型API",
    "category": "API和公益站",
-   "quota": "$5/UTC日 30RPM/2并发",
+   "quota": "$5/UTC日；30RPM/2并发",
    "date": "2026-12-21",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -2920,7 +3019,7 @@
   {
    "service": "Perch AI限时不限量DeepSeek V4.1 Flash",
    "category": "API和公益站",
-   "quota": "Starter 20,000 PT/月；Promo DeepSeek V4.1 Flash 1214不限量至2026-12-22 CST",
+   "quota": "Starter 20,000 PT/月；Promo不限量已于2026-12-22 CST到期",
    "date": "2026-12-21",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -11357,11 +11456,11 @@
   {
    "service": "Simafri 免费 VPS",
    "category": "服务器",
-   "quota": "0.5 核 / 512MB+1GB swap / 5GB NVMe / 公网 IPv6 / root+Docker；无到期日",
+   "quota": "0.5 vCPU/512MB+1GB swap/5GB NVMe/root SSH/Docker/公网IPv6；无到期日",
    "date": "2026-12-13",
    "status": "待验证",
    "claim": "需审核验证",
-   "url": "",
+   "url": "https://my.simafri.com/en/free-vps",
    "api": "",
    "deadline": ""
   },
