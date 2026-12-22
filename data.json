@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 984,
+ "count": 994,
  "items": [
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -1182,9 +1182,9 @@
   {
    "service": "Turso",
    "category": "其他",
-   "quota": "Free 100库5GB 500M读/月",
+   "quota": "100库5GB 500M读10M写",
    "date": "2026-12-22",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://app.turso.tech/",
    "api": "",
@@ -1264,6 +1264,116 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488737.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "TiDB Cloud",
+   "category": "其他",
+   "quota": "Starter 5免费实例 每5GiB+50M RU",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://tidbcloud.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Javer Webhost",
+   "category": "服务器",
+   "quota": "512MB/0.25vCPU/2GB 1项目",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://panel.javer.pro/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【白嫖】蜂鸟众包App淘闪闪7-7优惠券（12-22 15:11）",
+   "category": "线报活动",
+   "quota": "7-7优惠券；可能需实名/扫码才弹出；自测",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://iehou.com/xianbao-488738.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】乔丹小程序抽50元电影票通兑券（12-22 15:13）",
+   "category": "线报活动",
+   "quota": "亲测50元电影票通兑券；非必中；邀请助力可多抽",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488739.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】华夏银行上传步数截图抽红包（12-22 15:14）",
+   "category": "线报活动",
+   "quota": "上传步数截图试抽红包；非必中；金额未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488740.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】柠季口令老己表现一级好抽免单（12-22 15:25）",
+   "category": "线报活动",
+   "quota": "口令抽免单券；份数/概率未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488742.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】广东建行支付0.01抽10元立减金限特邀（12-22 15:28）",
+   "category": "线报活动",
+   "quota": "支付0.01元抽10元立减金；限特邀自测资格",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488744.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】山西中行晋享中行抽最高88元立减金（12-22 15:36）",
+   "category": "线报活动",
+   "quota": "限山西中行抽最高88元立减金；概率未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488746.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】森马会员抽1000份霸王茶姬券（12-22 15:36）",
+   "category": "线报活动",
+   "quota": "抽1000份霸王茶姬券；概率低",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488746.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】淘宝OPPO拆盲盒抽400+份实物（12-22 15:45）",
+   "category": "线报活动",
+   "quota": "拆盲盒试抽400+份实物；奖品明细未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488747.htm",
    "api": "",
    "deadline": ""
   },
