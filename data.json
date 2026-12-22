@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 1038,
+ "count": 1046,
  "items": [
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -1829,6 +1829,28 @@
    "deadline": ""
   },
   {
+   "service": "PyxOne Starter免费3月",
+   "category": "其他",
+   "quota": "Starter ¥3500/月：AI 4000 credits/月、15GB、MCP；免费至2027-03-31",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://app.pyxone.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Plugsky免费API",
+   "category": "API和公益站",
+   "quota": "Free $0无卡：plugsky-micro/lite；之后500/250K；30RPM；32K入/2K出",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://plugsky.com/",
+   "api": "https://api.plugsky.com/v1",
+   "deadline": ""
+  },
+  {
    "service": "【实物】伊利抽1.4k份实物今日截（12-22 20:42）",
    "category": "线报活动",
    "quota": "抽1.4k份实物；奖品未明示",
@@ -1836,6 +1858,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488815.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Exabytes Indonesia 免费域名 .my.id/.web.id/.biz.id 一年",
+   "category": "域名",
+   "quota": "券码EXAGRATISDOMAIN后0元一年；可挂Cloudflare；续费约22元/年（博主口径未实测）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.exabytes.co.id/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】TRAE圣诞晒作品前200名送500积分（12-22 20:07）",
+   "category": "福利",
+   "quota": "前200名有效参与每人500积分；8名最佳卫衣+保温杯",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://forum.trae.cn/t/topic/615886",
+   "api": "",
+   "deadline": "2026-12-25"
+  },
+  {
+   "service": "OpenAI Voyager GPT-Ada提前使用申请",
+   "category": "API和公益站",
+   "quota": "邀请制审核；未公开模型提前用；无额度明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://openai.com/zh-Hans-CN/index/voyager",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Grok Bot武汉区Grok Premium首月免费（12-22 18:49）",
+   "category": "福利",
+   "quota": "首月免费Premium；名额/截止未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/ShuaiMilo/status/2135326789824381138",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】极简天气永久会员限免原58现0（12-22 19:53）",
+   "category": "福利",
+   "quota": "iOS永久会员内购0元（限免随时结束）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://apps.apple.com/app/id1508729793",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "West Valley College免费非学分课.edu教育邮箱",
+   "category": "其他",
+   "quota": "0美元非学分入学给mywvm.wvm.edu教育邮箱（博主口径）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/milesfroqx/status/2135305270784098378",
    "api": "",
    "deadline": ""
   },
