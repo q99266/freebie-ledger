@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 897,
+ "count": 905,
  "items": [
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -307,6 +307,94 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7837772.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Nutrient Data Extraction API $500免费额度【文档非chat】（12-22 05:35）",
+   "category": "API和公益站",
+   "quota": "$500免费使用额度；领取后3个月有效；免费档另$5/月",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.nutrient.io/api/data-extraction-api/credits-promo",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "PC Place免费云电脑100小时/月（12-22 05:35）",
+   "category": "服务器",
+   "quota": "1GB内存/10GB盘；每月100运行小时；闲置15分钟休眠",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://pc.place/free",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Reverhost免费应用托管（12-22 05:35）",
+   "category": "服务器",
+   "quota": "5应用+5 Postgres+5存储桶；150构建分钟/月",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://reverhost.com/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "ReadyServer亚洲VPS免费试用（12-22 05:35）",
+   "category": "服务器",
+   "quota": "帖称新加坡/香港/东京最长约14天（未核官网）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.readyserver.sg/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】UA Topline Vocal Tune人声插件免费领（12-22 05:35）",
+   "category": "福利",
+   "quota": "人声修音插件免费领取（帖称）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.uaudio.com/products/topline-vocal-tune",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "Anthropic Claude for Open Source送半年Ultra（12-22 08:58）",
+   "category": "API和公益站",
+   "quota": "入选送6个月Claude Ultra（帖称）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://claude.com/contact-sales/claude-for-oss",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】豆包工作教师送6个月会员（12-22 08:07）",
+   "category": "福利",
+   "quota": "每月68元套餐等价额度+创作包；连送6个月",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://campus.zhaolu.vip/guides/doubao-teacher",
+   "api": "",
+   "deadline": "2027-01-31"
+  },
+  {
+   "service": "Bolt.new/Algolia/CodeRabbit免费档（12-22 06:15）",
+   "category": "API和公益站",
+   "quota": "Algolia 10K搜索/月【非chat】；CodeRabbit PR摘要不限",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://bolt.new/",
    "api": "",
    "deadline": ""
   },
