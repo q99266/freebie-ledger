@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 905,
+ "count": 914,
  "items": [
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -311,13 +311,13 @@
    "deadline": ""
   },
   {
-   "service": "Nutrient Data Extraction API $500免费额度【文档非chat】（12-22 05:35）",
-   "category": "API和公益站",
-   "quota": "$500免费使用额度；领取后3个月有效；免费档另$5/月",
+   "service": "ReadyServer亚洲VPS免费试用（12-22 05:35）",
+   "category": "服务器",
+   "quota": "帖称新加坡/香港/东京最长约14天；名额有限（未核官网）",
    "date": "2026-12-22",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://www.nutrient.io/api/data-extraction-api/credits-promo",
+   "url": "https://www.readyserver.sg/",
    "api": "",
    "deadline": ""
   },
@@ -333,24 +333,24 @@
    "deadline": ""
   },
   {
-   "service": "Reverhost免费应用托管（12-22 05:35）",
-   "category": "服务器",
-   "quota": "5应用+5 Postgres+5存储桶；150构建分钟/月",
+   "service": "Nutrient Data Extraction API $500免费额度【文档非chat】（12-22 05:35）",
+   "category": "API和公益站",
+   "quota": "$500免费使用额度；领取后3个月有效；免费档另$5/月",
    "date": "2026-12-22",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://reverhost.com/pricing",
+   "url": "https://www.nutrient.io/api/data-extraction-api/credits-promo",
    "api": "",
    "deadline": ""
   },
   {
-   "service": "ReadyServer亚洲VPS免费试用（12-22 05:35）",
+   "service": "Reverhost免费应用托管（12-22 05:35）",
    "category": "服务器",
-   "quota": "帖称新加坡/香港/东京最长约14天（未核官网）",
+   "quota": "5应用+5 Postgres(128MB)+5存储桶(256MB)；150构建分钟/月；闲置1小时休眠",
    "date": "2026-12-22",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://www.readyserver.sg/",
+   "url": "https://reverhost.com/pricing",
    "api": "",
    "deadline": ""
   },
@@ -377,9 +377,20 @@
    "deadline": ""
   },
   {
+   "service": "Bolt.new/Algolia/CodeRabbit免费档（12-22 06:15）",
+   "category": "API和公益站",
+   "quota": "Algolia 10K搜索/月【搜索非chat】；CodeRabbit PR摘要不限",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://bolt.new/",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "【福利】豆包工作教师送6个月会员（12-22 08:07）",
    "category": "福利",
-   "quota": "每月68元套餐等价额度+创作包；连送6个月",
+   "quota": "每月68元套餐等价额度+创作包；连送6个月（帖称约1053元）",
    "date": "2026-12-22",
    "status": "待验证",
    "claim": "注册即得",
@@ -388,13 +399,101 @@
    "deadline": "2027-01-31"
   },
   {
-   "service": "Bolt.new/Algolia/CodeRabbit免费档（12-22 06:15）",
+   "service": "Elysiver",
    "category": "API和公益站",
-   "quota": "Algolia 10K搜索/月【非chat】；CodeRabbit PR摘要不限",
+   "quota": "",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "签到任务",
+   "url": "https://elysiver.h-e.top/profile",
+   "api": "https://elysiver.h-e.top/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】农行冬至抽立减金看脸（12-22 09:05）",
+   "category": "线报活动",
+   "quota": "农行冬至抽立减金；金额看脸（帖内未明示）",
    "date": "2026-12-22",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://bolt.new/",
+   "url": "https://new.xianbao.fun/weibo/7837862.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】工行内蒙古1元立减试领（12-22 09:07）",
+   "category": "线报活动",
+   "quota": "工行内蒙古1元立减；若无忽略",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7837840.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】工行享活动山东专属3次都有（12-22 09:07）",
+   "category": "线报活动",
+   "quota": "工行享活动山东专属；3次都有（金额帖内未明示）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kuan/7837845.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】工行新支付宝小包试试（12-22 09:09）",
+   "category": "线报活动",
+   "quota": "工行新的支付宝小包活动；可试试（金额帖内未明示）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7837901.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】工行老用户1元未毕业可过（12-22 09:12）",
+   "category": "线报活动",
+   "quota": "工行老用户1元活动；没毕业的可过",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488641.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】兴业冬至抽奖（12-22 09:21）",
+   "category": "线报活动",
+   "quota": "兴业冬至抽奖（奖品帖内未明示）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/zuankeba/7838008.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】淘宝88VIP积分兑实物1元购线条小狗雨伞（12-22 09:35）",
+   "category": "线报活动",
+   "quota": "88VIP积分兑换实物；3000-5000积分+1元购线条小狗雨伞等；邀好友开通可抵积分",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/iqnew/7838195.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招行红包2000份今日场手慢无（12-22 09:43）",
+   "category": "线报活动",
+   "quota": "招行红包2000份；手慢无（金额帖内未明示）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7838226.html",
    "api": "",
    "deadline": ""
   },
