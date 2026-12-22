@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "count": 974,
+ "count": 984,
  "items": [
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -1154,6 +1154,116 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488725.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Render",
+   "category": "服务器",
+   "quota": "750h/月+5GB带宽",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dashboard.render.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Upstash",
+   "category": "其他",
+   "quota": "Redis Free 250MB+10GB带宽500K命令/月",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://console.upstash.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Turso",
+   "category": "其他",
+   "quota": "Free 100库5GB 500M读/月",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://app.turso.tech/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Logto",
+   "category": "其他",
+   "quota": "50k MAU",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://auth.logto.io/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Auth0",
+   "category": "其他",
+   "quota": "25k MAU",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://auth0.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Clerk",
+   "category": "其他",
+   "quota": "Hobby 50k MRU/应用",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dashboard.clerk.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】美团怪新鲜市集每天抽2次10-18元免单券（12-22 14:23）",
+   "category": "线报活动",
+   "quota": "每天抽2次概率中10/18元免单券；指定零食饮品可用；亲测10元",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488733.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】抖音积分商城连续到访20天兑10元红包（12-22 14:24）",
+   "category": "线报活动",
+   "quota": "连续到访20天兑10元红包；需有支付积分自测有无",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488730.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】京东待评价评价中心上新2款0元试用（12-22 14:28）",
+   "category": "线报活动",
+   "quota": "上新2款0元试用；看等级可领更多；领完记得写评价",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7841302.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】浦发本月日均提升至1000或1万次月领10或15元（12-22 14:52）",
+   "category": "线报活动",
+   "quota": "日均1000及以上次月领10元立减金；日均1万及以上领15元；自测资格",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488737.htm",
    "api": "",
    "deadline": ""
   },
