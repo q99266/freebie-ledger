@@ -1,95 +1,7 @@
 {
  "updated": "2026-12-22",
- "count": 1002,
+ "count": 1011,
  "items": [
-  {
-   "service": "【话费】电信星级客户集卡抽话费+1积分兑好物（12-22 16:40）",
-   "category": "线报活动",
-   "quota": "集卡抽话费（金额未明示；往期最高20元）；有反馈抽到1积分兑好物N选1",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-488765.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【现金】京东电脑版下载客户端+插件领588+588京豆（12-22 13:34）",
-   "category": "线报活动",
-   "quota": "下载并打开新版客户端588京豆+下载并打开新版插件588京豆；帖称合计1226京豆约12元",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-488756.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【实物】京东OPPO积分拆盲盒抽400+份实物（12-22 15:48）",
-   "category": "线报活动",
-   "quota": "花积分拆盲盒抽400+份实物；奖品明细未明示",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-488750.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【现金】小红书冬日闪光派对领5元无门槛券（12-22 16:08）",
-   "category": "线报活动",
-   "quota": "5元无门槛券",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-488752.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【抽奖】vivo/iQOO应用商店双旦抽现金红包和实物（12-22 16:17）",
-   "category": "线报活动",
-   "quota": "抽现金红包和实物；金额/奖品明细未明示；不必中",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://new.xianbao.fun/huluxia/7842498.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【抽奖】归环完成任务抽实物（12-22 16:17）",
-   "category": "线报活动",
-   "quota": "完成任务抽实物；奖品明细未明示",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "https://new.xianbao.fun/huluxia/7842487.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【现金】富国基金微管家公众号右下13万份红包（12-22 16:22）",
-   "category": "线报活动",
-   "quota": "13万份红包；金额未明示",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://new.xianbao.fun/xiaodigu/7842499.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【实物】淘宝OPPO拆盲盒抽400+份实物（12-22 15:41）",
-   "category": "线报活动",
-   "quota": "拆盲盒试抽400+份实物；奖品明细未明示",
-   "date": "2026-12-22",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-488747.htm",
-   "api": "",
-   "deadline": ""
-  },
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
    "category": "福利",
@@ -1451,6 +1363,182 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://iehou.com/xianbao-488746.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东电脑版下载客户端+插件领588+588京豆（12-22 13:34）",
+   "category": "线报活动",
+   "quota": "下载并打开新版客户端588京豆+下载并打开新版插件588京豆；帖称合计1226京豆约12元",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488756.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】归环完成任务抽实物（12-22 16:17）",
+   "category": "线报活动",
+   "quota": "完成任务抽实物；奖品明细未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/huluxia/7842487.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】小红书冬日闪光派对领5元无门槛券（12-22 16:08）",
+   "category": "线报活动",
+   "quota": "5元无门槛券",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488752.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】京东OPPO积分拆盲盒抽400+份实物（12-22 15:48）",
+   "category": "线报活动",
+   "quota": "花积分拆盲盒抽400+份实物；奖品明细未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488750.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】vivo/iQOO应用商店双旦抽现金红包和实物（12-22 16:17）",
+   "category": "线报活动",
+   "quota": "抽现金红包和实物；金额/奖品明细未明示；不必中",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/huluxia/7842498.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】富国基金微管家公众号右下13万份红包（12-22 16:22）",
+   "category": "线报活动",
+   "quota": "13万份红包；金额未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7842499.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】淘宝OPPO拆盲盒抽400+份实物（12-22 15:41）",
+   "category": "线报活动",
+   "quota": "拆盲盒试抽400+份实物；奖品明细未明示",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488747.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】电信星级客户集卡抽话费+1积分兑好物（12-22 16:40）",
+   "category": "线报活动",
+   "quota": "集卡抽话费（金额未明示；往期最高20元）；有反馈抽到1积分兑好物N选1",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488765.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NiuProxy 免费1GB动态住宅流量",
+   "category": "家宽",
+   "quota": "新用户及未用过该档老用户免费1GB动态住宅流量；兑换码在X帖内",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/fanfankp/status/2135285854159479093",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Inferaft DeepSeek V4.1 Flash 免费5M tokens/天",
+   "category": "API和公益站",
+   "quota": "00:00 UTC重置；2并发；帖称至2027-03-30",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://inferaft.com/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "OrcaRouter 免费档50请求/天",
+   "category": "API和公益站",
+   "quota": "50请求/天、10 RPM；模型DeepSeek V4.1 Flash/GLM 5.3 Flash（已由5个缩至2个）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Plugsky Free 50K tokens/天",
+   "category": "API和公益站",
+   "quota": "",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://plugsky.com/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "PyxOne Starter 免费3个月",
+   "category": "其他",
+   "quota": "原价3500日元/月；4000 AI积分/月、10项目、15GB、带MCP；免费至2027-03-31",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "http://pyxone.com/",
+   "api": "",
+   "deadline": "2027-01-31"
+  },
+  {
+   "service": "Hollow 公益站注册绑TG送500",
+   "category": "API和公益站",
+   "quota": "帖称有6.1s/6.2s模型（单位未明示）",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://hollow.kz.ci/sign-up",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】北京招行周二红包雨抽最高88元数币红包（12-22 17:01）",
+   "category": "线报活动",
+   "quota": "最高88元数币红包；帖称本月最后一次",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7842897.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】美团2027聚光计划抽现金红包（12-22 17:03）",
+   "category": "线报活动",
+   "quota": "现金红包；有0.88/3.8元等反馈；邀人可得次数",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7842928.html",
    "api": "",
    "deadline": ""
   },
@@ -3270,6 +3358,17 @@
    "deadline": ""
   },
   {
+   "service": "【实物】美团搜露门任务抢兑联名萌盒/化妆包（12-21 23:11）",
+   "category": "线报活动",
+   "quota": "2.6k份联名萌盒/化妆包等；做任务攒宠分值抢兑；今日17点场已过",
+   "date": "2026-12-21",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7842886.html",
+   "api": "",
+   "deadline": "2027-01-01"
+  },
+  {
    "service": "【抽奖】淘宝搜88VIP进入抽奖（12-20 00:20）",
    "category": "线报活动",
    "quota": "奖品未明示",
@@ -4630,17 +4729,6 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7825523.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【话费】广电年末回馈免费领50G全国流量（12-19 11:39）",
-   "category": "线报活动",
-   "quota": "50G全国流量；评论称连续赠送12个月",
-   "date": "2026-12-19",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://new.xianbao.fun/huluxia/7811220.html",
    "api": "",
    "deadline": ""
   },
@@ -6423,6 +6511,17 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://wn.nr/WrzH9k4",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】广电年末回馈免费领50G全国流量（12-19 11:39）",
+   "category": "线报活动",
+   "quota": "50G全国流量；评论称连续赠送12个月",
+   "date": "2026-12-19",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/huluxia/7811220.html",
    "api": "",
    "deadline": ""
   },
