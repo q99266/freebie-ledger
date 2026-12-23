@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1170,
+ "count": 1171,
  "items": [
   {
    "service": "【抽奖】瑞幸周三抽3万份兔箪余1.8万份（12-23 22:01）",
@@ -1231,6 +1231,17 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://iehou.com/xianbao-489015.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】梧桐姥姥小红书抽1000份饮品品鉴官限江浙沪（12-23 22:33）",
+   "category": "线报活动",
+   "quota": "抽1000份饮品品鉴官；限江浙沪",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489048.htm",
    "api": "",
    "deadline": ""
   },
