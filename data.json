@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1085,
+ "count": 1094,
  "items": [
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -296,6 +296,105 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/xiaodigu/7848989.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "HidenCloud",
+   "category": "服务器",
+   "quota": "Free €0/周 2核ARM64/3GB/15GB 容器(Node/Python/C#/Minecraft非VPS)",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dash.hidencloud.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】农行数币转账得5元消费红包（12-23 10:35）",
+   "category": "线报活动",
+   "quota": "5元数字人民币消费红包",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7849381.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】瑞幸年度报告抽3万份免单券（12-23 10:37）",
+   "category": "线报活动",
+   "quota": "3万份免单/自提券；只能抽1次",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488883.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】云南彩云美物消费券满100减15起（12-23 10:37）",
+   "category": "线报活动",
+   "quota": "满100减15/满200减30/满300减50",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7849445.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】支付宝还工行信用卡满500减2共5次（12-23 10:37）",
+   "category": "线报活动",
+   "quota": "满500减2左右；共5次",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488882.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】美团天天津贴5万份免单整点抽（12-23 10:46）",
+   "category": "线报活动",
+   "quota": "今日5万份；每整点随机抽5000份；封顶20元",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7849529.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】黑龙江银联多场景立减抽最高500元红包（12-23 10:52）",
+   "category": "线报活动",
+   "quota": "多场景立减+最高500元红包抽奖",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kanong/7849657.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】张家口社保卡支付宝首绑至高188元红包（12-23 10:53）",
+   "category": "线报活动",
+   "quota": "首绑至高188元红包+滴滴/话费随机减",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://new.xianbao.fun/kanong/7849670.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东现金抽抽乐抽5元拉一人拿（12-23 10:54）",
+   "category": "线报活动",
+   "quota": "5元现金",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488887.htm",
    "api": "",
    "deadline": ""
   },
@@ -6517,7 +6616,7 @@
   {
    "service": "IPdunar住宅代理圣诞盲盒+7天1GB试用",
    "category": "家宽",
-   "quota": "住宅剩余3.0GB/共3.0GB(盲盒12-19/21/22各1GB自动到账；活动至12-27每日1抽；24/25双倍；已开4/8；7天1GB试用工单HD-20261219-00219待客服",
+   "quota": "住宅剩余4.0GB/共4.0GB(盲盒各1GB自动到账累计4GB)；活动至12-27每日1抽；24/25双倍；已开5/8；7天1GB试用工单HD-20261219-00219待客服",
    "date": "2026-12-19",
    "status": "已实测可用",
    "claim": "联系客服发放",
