@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1074,
+ "count": 1076,
  "items": [
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -177,6 +177,28 @@
    "url": "https://new.xianbao.fun/weibo/7847879.html",
    "api": "",
    "deadline": ""
+  },
+  {
+   "service": "Mistral Vibe 免费档",
+   "category": "API和公益站",
+   "quota": "Free $0：限量消息/搜索/编程会话；web/CLI/IDE/移动端；含Studio；无API用量",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://mistral.ai/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】115生活18周年免费长期空间（12-23 09:00）",
+   "category": "福利",
+   "quota": "年限空间每满1年5TB封顶90TB+付费支持空间封顶115TB；合计最高205TB；长期空间每号各限领1次",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://115.com/storage/endorse",
+   "api": "",
+   "deadline": "2027-02-20"
   },
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
@@ -1723,7 +1745,7 @@
    "category": "其他",
    "quota": "免费:10k metrics/50GB logs/50GB traces/50GB profiles/100k synthetics/500VUh k6/50k frontend/14天/3用户",
    "date": "2026-12-22",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://grafana.com/",
    "api": "",
