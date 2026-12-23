@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1076,
+ "count": 1080,
  "items": [
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -199,6 +199,50 @@
    "url": "https://115.com/storage/endorse",
    "api": "",
    "deadline": "2027-02-20"
+  },
+  {
+   "service": "【实物】淘宝搜益周适牙龈牙膏弹窗抽0.01元实物（12-23 09:09）",
+   "category": "线报活动",
+   "quota": "0.01元实物（抽奖概率/实物品类待核实）",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7848249.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】拼多多9块9特卖部分弹3元无门槛券0.01元购（12-23 09:24）",
+   "category": "线报活动",
+   "quota": "可0.01元购",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7848425.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费券】移动灵犀发平安果送福得12-24提前入场抢9元话费券资格（12-23 09:34）",
+   "category": "线报活动",
+   "quota": "12月24日9:50提前入场资格；有机会抢9元话费券",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488863.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】中信银行年终感恩回馈至高500元支付宝红包等（12-23 09:40）",
+   "category": "线报活动",
+   "quota": "至高500元支付宝红包、星巴克代金券、爱奇艺VIP月卡、古茗券等（标题截断；细则待核实）",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7848599.html",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
