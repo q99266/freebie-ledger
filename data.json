@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1151,
+ "count": 1157,
  "items": [
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -819,7 +819,7 @@
   {
    "service": "Prisma Compute+Postgres Free【PaaS探活】",
    "category": "服务器",
-   "quota": "Free $0免卡:Compute 1M requests/360GB-h/4vCPU-h/10GB出站每月；Postgres 200k ops/2GB/50 DBs；无usage billing",
+   "quota": "Free $0免绑卡：Compute 1M请求/月；Postgres 200k ops/2GB",
    "date": "2026-12-23",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -874,22 +874,22 @@
   {
    "service": "Back4app Containers",
    "category": "服务器",
-   "quota": "Free $0免卡 0.25CPU/256MB/100GB transfer",
+   "quota": "Containers Free $0免绑卡 0.25vCPU/256MB/100GB流量",
    "date": "2026-12-23",
    "status": "已实测可用",
    "claim": "注册即得",
-   "url": "https://dashboard.back4app.com/",
+   "url": "https://www.back4app.com/",
    "api": "",
    "deadline": ""
   },
   {
    "service": "Unbroker Cloud",
    "category": "服务器",
-   "quota": "Free $0免卡 1项目2服务 250mCPU/256MiB每服务 10GB出站/月 3 deploys/天 闲置休眠",
+   "quota": "Free $0免绑卡：1项目2服务；静态站无限；10GB出站/月",
    "date": "2026-12-23",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
-   "url": "https://app.unbroker.cloud/login",
+   "url": "https://app.unbroker.cloud/",
    "api": "",
    "deadline": ""
   },
@@ -1017,11 +1017,77 @@
   {
    "service": "Querit 圣诞$50搜索API额度",
    "category": "API和公益站",
-   "quota": "兑换码Xmas26送$50（$36至2027-03；$8+$6至2027-01）；免费档1000次/月【非chat搜索API】",
+   "quota": "Xmas26 $50券：Search 7000次/Webpage 8000/Contents 6000/Monitors 6000；非chat",
+   "date": "2026-12-23",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://www.querit.ai/en/dashboard/home",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【免费会员】Keep会员中心抽网易云/腾讯月卡（12-23 17:14）",
+   "category": "线报活动",
+   "quota": "网易云/腾讯等月卡抽奖；非必中",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488994.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】浦发银行受邀领5元立减券（12-23 17:39）",
+   "category": "线报活动",
+   "quota": "5元立减券；受邀用户自测可领",
    "date": "2026-12-23",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://www.querit.ai/",
+   "url": "https://iehou.com/xianbao-488996.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】杭州银行受邀5元立减金（12-23 17:00）",
+   "category": "线报活动",
+   "quota": "5元立减金；限受邀客户；先到先得",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489006.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】联通小红包活动不秒到（12-23 18:19）",
+   "category": "线报活动",
+   "quota": "小红包；金额未明示；不秒到",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489004.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】饿了么1对1急送抽1.5万份20-20爷爷不泡茶券（12-23 18:03）",
+   "category": "线报活动",
+   "quota": "1.5万份20-20大牌红包/爷爷不泡茶20-20券；支付宝8.8元红包反馈；每天可抽",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489001.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】招商银行红包最高188元（12-23 17:59）",
+   "category": "线报活动",
+   "quota": "红包最高188元；实际金额/门槛待核实",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489000.htm",
    "api": "",
    "deadline": ""
   },
