@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-24",
- "count": 1179,
+ "count": 1188,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
    "category": "线报活动",
-   "quota": "点亮/1元破0立减金；金额待核实",
+   "quota": "立减金金额待核实（帖称1破0）",
    "date": "2026-12-24",
    "status": "待验证",
    "claim": "注册即得",
@@ -16,35 +16,13 @@
   {
    "service": "【抽奖】美团岁尾外卖横幅抽奖小概率中奈雪（12-24 00:27）",
    "category": "线报活动",
-   "quota": "小概率中奈雪饮品",
+   "quota": "小概率中奈雪（具体奖品待核实）",
    "date": "2026-12-24",
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7858086.html",
    "api": "",
    "deadline": ""
-  },
-  {
-   "service": "【福利】Claude SMB Workshop送1个月Max（12-23 22:54）",
-   "category": "福利",
-   "quota": "参加线上研讨会送1个月Claude Max（官网价$100）；仅限从未用过Max者、每人一码",
-   "date": "2026-12-24",
-   "status": "待验证",
-   "claim": "需审核验证",
-   "url": "https://luma.com/elt7174s",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【福利】Kimi-K3.2-Flash限时免费WorkBuddy/TRAE（12-23 21:50）",
-   "category": "福利",
-   "quota": "Kimi-K3.2-Flash 1M上下文限时免费；WorkBuddy国际版0.00x不扣积分至12-26；TRAE中国版新注册用户限免至12-26 00:00",
-   "date": "2026-12-24",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://www.workbuddy.ai/",
-   "api": "",
-   "deadline": "2026-12-26"
   },
   {
    "service": "【福利】支付宝AI福利社8家打包新一期（12-23 23:19）",
@@ -58,9 +36,31 @@
    "deadline": ""
   },
   {
+   "service": "【福利】Kimi-K3.2-Flash限时免费WorkBuddy/TRAE（12-23 21:50）",
+   "category": "福利",
+   "quota": "Kimi-K3.2-Flash 1M上下文限时免费；WorkBuddy国际版0.00x不扣积分至12-26；TRAE中国版新注册限免至12-26 00:00",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.workbuddy.ai/",
+   "api": "",
+   "deadline": "2026-12-26"
+  },
+  {
+   "service": "【福利】Claude SMB Workshop送1个月Max（12-23 22:54）",
+   "category": "福利",
+   "quota": "参加线上研讨会送1个月Claude Max（官网价$100）；仅限从未用过Max者、每人一码",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://luma.com/elt7174s",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "OpenAI ChatGPT Pro/Business每月API赠金+Business数据共享额度（12-23 21:51）",
    "category": "API和公益站",
-   "quota": "付费满7天Pro按档每月送$100/$200/$500 API赠金、Business Standard每付费席位$20/Premium$100（工作区月上限$500；不滚存）；Business开数据共享每付费席位每周$5连4周共$20",
+   "quota": "付费满7天Pro按档每月送$100/$200/$500 API赠金、Business Standard每付费席位$20/Premium$100（月上限$500不滚存）；数据共享每付费席位每周$5连4周",
    "date": "2026-12-24",
    "status": "待验证",
    "claim": "需审核验证",
@@ -69,101 +69,57 @@
    "deadline": ""
   },
   {
-   "service": "【抽奖】瑞幸周三抽3万份兔箪余1.8万份（12-23 22:01）",
-   "category": "线报活动",
-   "quota": "抽3万份兔箪；余约1.8万份",
-   "date": "2026-12-23",
-   "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【话费流量】广东移动周末口令移路相伴领5GB3天流量（12-23 21:41）",
-   "category": "线报活动",
-   "quota": "5GB流量；有效期3天",
-   "date": "2026-12-23",
+   "service": "Google Express Mode 90天免费Gemini API（12-24 02:09）",
+   "category": "API和公益站",
+   "quota": "干净Gmail新用户免绑卡90天免费调Gemini 3.1 Pro/3 Flash",
+   "date": "2026-12-24",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-489044.htm",
+   "url": "https://console.cloud.google.com/expressmode",
    "api": "",
    "deadline": ""
   },
   {
-   "service": "【抽奖】cmlink eSIM每周抽奖（12-23 18:06）",
-   "category": "线报活动",
-   "quota": "每周抽1张代激活cmlink eSIM（官网自行补卡）；另有概率住宅/学生公寓DZ首卡免费",
-   "date": "2026-12-23",
+   "service": "【现金活动】CapCut×ADC AI短片大赛30000积分+金奖$8000（12-24 02:17）",
+   "category": "其他",
+   "quota": "免费报名先申请30000 Seedance创作积分（2-3工作日到账）；金奖8000美元",
+   "date": "2026-12-24",
    "status": "待验证",
-   "claim": "抽奖领取",
-   "url": "",
+   "claim": "注册即得",
+   "url": "https://adcawards.org/ai-filmmaking-capcut-ai",
    "api": "",
    "deadline": ""
   },
   {
-   "service": "MOSS-MOVA-1.1限时0积分【非chat视频】",
+   "service": "Wafer Startups最高$10000算力额度（12-24 03:20）",
    "category": "API和公益站",
-   "quota": "文生视频带声音4-15秒最高768p；限时0积分；水印可关",
-   "date": "2026-12-23",
+   "quota": "创业团队申请$1000-$10000模型调用额度；优先有融资背景/用量增长团队；需审核",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.wafer.ai/startups",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Ashampoo UnInstaller 16永久授权（12-24 03:20）",
+   "category": "福利",
+   "quota": "Windows专业卸载清理工具完整版激活码；填邮箱并同意接收产品邮件申请",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.ashampoo.com/frontend/registration/php/trial_step1.php",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Epic圣诞Extras礼包+Discord Nitro1个月/Steam四款DLC限免（12-24 03:20）",
+   "category": "福利",
+   "quota": "Epic圣诞15份游戏礼包+Discord Nitro免费1个月（2027-01-08截；到期自动续费须取消）；Steam战舰世界/Avatar Legends/The Holiday Express/火车模拟DLC限免（需本体）",
+   "date": "2026-12-24",
    "status": "待验证",
    "claim": "需审核验证",
-   "url": "https://platform.moss.cn/",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "MacStadium开源项目Mac mini赞助",
-   "category": "服务器",
-   "quota": "获批开源项目远程托管M2 Mac mini（美/爱尔兰机房）供macOS构建测试",
-   "date": "2026-12-23",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://macstadium.com/company/opensource",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Grok for Startups额度申请",
-   "category": "API和公益站",
-   "quota": "审核通过赠Grok全家桶额度（对话/生图视频/Bot/Build/API）；默认有效期约半年；额度按团队定",
-   "date": "2026-12-23",
-   "status": "待验证",
-   "claim": "需审核验证",
-   "url": "https://grok.com/startups/apply",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "Sybil 43模型限免API",
-   "category": "API和公益站",
-   "quota": "43个开源模型网页+API全免费至2027-01-02 CST；不扣积分；到期后无免费档",
-   "date": "2026-12-23",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://sybil.com/",
-   "api": "https://api.hub.sybil.com/v1",
-   "deadline": ""
-  },
-  {
-   "service": "【立减金】建行APP搜月来越金喜受邀抽1.88/3/3.88元立减金（12-23 19:01）",
-   "category": "线报活动",
-   "quota": "1.88/3/3.88元立减金",
-   "date": "2026-12-23",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-489023.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【现金】南方基金节前理财口令红包0.66元3万份（12-23 19:07）",
-   "category": "线报活动",
-   "quota": "0.66元口令红包；3万份",
-   "date": "2026-12-23",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://mp.weixin.qq.com/s/MC3XsSFnEFm1YBOmqaObIg",
+   "url": "https://store.epicgames.com/sales-and-specials/epic-extras",
    "api": "",
    "deadline": ""
   },
@@ -359,7 +315,7 @@
    "category": "福利",
    "quota": "年限空间每满1年5TB封顶90TB+付费支持空间封顶115TB；合计最高205TB；长期空间每号各限领1次",
    "date": "2026-12-23",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://115.com/storage/endorse",
    "api": "",
@@ -764,11 +720,11 @@
   {
    "service": "Inola 分类/路由API【非chat】每月约2.5万文档",
    "category": "API和公益站",
-   "quota": "分类/路由/prompt-injection检查；欧盟处理；非OpenAI兼容",
+   "quota": "period至2027-01-23；60rpm/100k tpm；分类/路由/prompt-injection检查【非chat】",
    "date": "2026-12-23",
    "status": "待验证",
-   "claim": "需审核验证",
-   "url": "http://free-llm.com/provider/inola",
+   "claim": "注册即得",
+   "url": "",
    "api": "",
    "deadline": ""
   },
@@ -1041,7 +997,7 @@
    "category": "服务器",
    "quota": "Containers Free $0免绑卡 0.25vCPU/256MB/100GB流量",
    "date": "2026-12-23",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "注册即得",
    "url": "https://www.back4app.com/",
    "api": "",
@@ -1094,7 +1050,7 @@
   {
    "service": "Infron 免费模型专区",
    "category": "API和公益站",
-   "quota": "支持推理/Tool Calling）",
+   "quota": "限免模型GLM 5.3 Flash Abliterated Free（推理/Tool Calling）",
    "date": "2026-12-23",
    "status": "待验证",
    "claim": "注册即得",
@@ -1301,9 +1257,119 @@
    "deadline": ""
   },
   {
+   "service": "【立减金】建行APP搜月来越金喜受邀抽1.88/3/3.88元立减金（12-23 19:01）",
+   "category": "线报活动",
+   "quota": "1.88/3/3.88元立减金",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489023.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】南方基金节前理财口令红包0.66元3万份（12-23 19:07）",
+   "category": "线报活动",
+   "quota": "0.66元口令红包；3万份",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://mp.weixin.qq.com/s/MC3XsSFnEFm1YBOmqaObIg",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Sybil 43模型限免API",
+   "category": "API和公益站",
+   "quota": "43个开源模型网页+API全免费至2027-01-02 CST；不扣积分；到期后无免费档",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://sybil.com/",
+   "api": "https://api.hub.sybil.com/v1",
+   "deadline": ""
+  },
+  {
+   "service": "Grok for Startups额度申请",
+   "category": "API和公益站",
+   "quota": "审核通过赠Grok全家桶额度（对话/生图视频/Bot/Build/API）；默认有效期约半年；额度按团队定",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://grok.com/startups/apply",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "MacStadium开源项目Mac mini赞助",
+   "category": "服务器",
+   "quota": "获批开源项目远程托管M2 Mac mini（美/爱尔兰机房）供macOS构建测试",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://macstadium.com/company/opensource",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "MOSS-MOVA-1.1限时0积分【非chat视频】",
+   "category": "API和公益站",
+   "quota": "文生视频带声音4-15秒最高768p；限时0积分；水印可关",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://platform.moss.cn/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】cmlink eSIM每周抽奖（12-23 18:06）",
+   "category": "线报活动",
+   "quota": "每周抽1张代激活cmlink eSIM（官网自行补卡）；另有概率住宅/学生公寓DZ首卡免费",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费流量】广东移动周末口令移路相伴领5GB3天流量（12-23 21:41）",
+   "category": "线报活动",
+   "quota": "5GB流量/3天；限广东移动",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489044.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Inola",
+   "category": "API和公益站",
+   "quota": "",
+   "date": "2026-12-23",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://console.inola.ai/",
+   "api": "https://api.inola.ai/v1/infer",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】瑞幸周三抽3万份兔箪余1.8万份（12-23 22:01）",
+   "category": "线报活动",
+   "quota": "3万份兔箪；22:01报余1.8万份未抽出",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489045.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "【抽奖】梧桐姥姥小红书抽1000份饮品品鉴官限江浙沪（12-23 22:33）",
    "category": "线报活动",
-   "quota": "抽1000份饮品品鉴官；限江浙沪",
+   "quota": "1000份饮品品鉴官",
    "date": "2026-12-23",
    "status": "待验证",
    "claim": "抽奖领取",
@@ -1325,7 +1391,7 @@
   {
    "service": "【实物】SK-II限新会员星品体验礼+皮肤测试需线下门店（12-23 23:16）",
    "category": "线报活动",
-   "quota": "星品体验礼+皮肤测试；限新会员",
+   "quota": "星品体验礼+皮肤测试（限新会员；线下门店领取）",
    "date": "2026-12-23",
    "status": "待验证",
    "claim": "注册即得",
@@ -2535,7 +2601,7 @@
   {
    "service": "Auth0",
    "category": "其他",
-   "quota": "25k MAU",
+   "quota": "Free 25,000 MAU；免绑卡",
    "date": "2026-12-22",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -2876,7 +2942,7 @@
   {
    "service": "Grafana Cloud",
    "category": "其他",
-   "quota": "免费:10k metrics/50GB logs/50GB traces/50GB profiles/100k synthetics/500VUh k6/50k frontend/14天/3用户",
+   "quota": "stack largecatamaran444（Japan）；Free：10k metrics/50GB logs/50GB traces/50GB profiles/100k synthetics/500VUh k6/50k frontend/14天保留/3用户",
    "date": "2026-12-22",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -3387,6 +3453,39 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7846627.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "MongoDB Atlas Free",
+   "category": "其他",
+   "quota": "Free档Cluster0 512MB、$0/hour；AWS Singapore ap-southeast-1；Version 8.0.40；控制台ACTIVE",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://cloud.mongodb.com/v2/6b2a3c453b15a0b8fec50fcd",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Aiven 免费档",
+   "category": "其他",
+   "quota": "PostgreSQL Free $0/月 1 CPU/1GB RAM/1GB存储；免绑卡无时限口径",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Runta $50试用额度",
+   "category": "服务器",
+   "quota": "每组织一次性仅抵用量；trial聚合上限32 vCPU/64 GiB；无明确日历到期日",
+   "date": "2026-12-22",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
    "api": "",
    "deadline": ""
   },
@@ -10763,7 +10862,7 @@
   {
    "service": "AnyRouter $100+签到$25",
    "category": "API和公益站",
-   "quota": "需LinuxDO LV2口径；实际可用模型以实测为准",
+   "quota": "",
    "date": "2026-12-18",
    "status": "已实测可用",
    "claim": "签到任务",
@@ -10879,17 +10978,6 @@
    "claim": "注册即得",
    "url": "https://dash.neoheberg.fr/login",
    "api": "https://dash.neoheberg.fr/mcp",
-   "deadline": ""
-  },
-  {
-   "service": "InstaBox",
-   "category": "服务器",
-   "quota": "免费1台 4vCPU/8GiB/20GiB数据盘；100GiB/月出站；空闲30min暂停",
-   "date": "2026-12-17",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://dashboard.instabox.sh/machines",
-   "api": "https://api.instabox.sh/",
    "deadline": ""
   },
   {
@@ -11088,6 +11176,17 @@
    "claim": "联系客服发放",
    "url": "https://dashboard.9http.com/overview",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "InstaBox",
+   "category": "服务器",
+   "quota": "免费4vCPU/8GiB/20GiB数据盘；100GiB/月出站；用户称共有3台",
+   "date": "2026-12-17",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dashboard.instabox.sh/machines",
+   "api": "https://api.instabox.sh/",
    "deadline": ""
   },
   {
@@ -11489,9 +11588,9 @@
   {
    "service": "Rainproxy 住宅试用",
    "category": "家宽",
-   "quota": "250MB（125 Premium+125 Exclusive）；截至2026-12-20晚仍未用；2026-12-22到期",
+   "quota": "250MB（125 Premium+125 Exclusive）；到期前未用掉",
    "date": "2026-12-16",
-   "status": "已实测可用",
+   "status": "已结束",
    "claim": "联系客服发放",
    "url": "https://dashboard.rainproxy.io/",
    "api": "",
@@ -11566,7 +11665,7 @@
   {
    "service": "Blitz Cloud 免费PaaS",
    "category": "服务器",
-   "quota": "免费PaaS 5应用/512MB/10GB；免绑卡",
+   "quota": "免费PaaS 5应用/512MB shared/10GB/1 DB；免绑卡；30min idle sleep",
    "date": "2026-12-16",
    "status": "待验证",
    "claim": "注册即得",
@@ -12075,10 +12174,10 @@
    "quota": "1M上下文/128K输出；模型qiniu/conatus-free；单笔充值>100元升每日10亿（不建议）",
    "date": "2026-12-15",
    "status": "待验证",
-   "claim": "需审核验证",
+   "claim": "注册即得",
    "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "api": "https://api.qnaigc.com/v1",
-   "deadline": "2026-12-31"
+   "deadline": ""
   },
   {
    "service": "TrueProxies 住宅试用1小时",
@@ -12248,9 +12347,9 @@
   {
    "service": "OpenMinds 公益站",
    "category": "API和公益站",
-   "quota": "gpt-6.1-sol/gpt-6-astra可用；gpt-6.3-astra上游暂停已停用",
+   "quota": "gpt-6.1-sol/gpt-6-astra曾可用",
    "date": "2026-12-15",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "签到任务",
    "url": "https://openminds.one/dashboard",
    "api": "https://openminds.one/v1",
@@ -12347,10 +12446,10 @@
   {
    "service": "星驰公益站",
    "category": "API和公益站",
-   "quota": "",
+   "quota": "仅gpt-6.1-sol/gpt-6.3-astra可用（Responses接口+codex_vscode指纹）",
    "date": "2026-12-15",
-   "status": "待验证",
-   "claim": "注册即得",
+   "status": "已实测可用",
+   "claim": "签到任务",
    "url": "",
    "api": "",
    "deadline": ""
@@ -12677,12 +12776,12 @@
   {
    "service": "keyrou 公益站",
    "category": "API和公益站",
-   "quota": "上游限Claude Code客户端）",
+   "quota": "",
    "date": "2026-12-14",
    "status": "待验证",
    "claim": "签到任务",
    "url": "https://keyruo.com/redeem",
-   "api": "",
+   "api": "https://api.keyruo.com/",
    "deadline": ""
   },
   {
