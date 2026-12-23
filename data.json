@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1094,
+ "count": 1099,
  "items": [
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -139,7 +139,7 @@
    "category": "API和公益站",
    "quota": "Christmas free deepseek-v4.1-flash-1214-free $0 1M上下文 并发2",
    "date": "2026-12-23",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://flyrouter.ai/console/keys",
    "api": "https://api.flyrouter.ai/v1",
@@ -395,6 +395,61 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-488887.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【积分】人保寿险E服务签到攒保豆兑E卡（12-23 11:04）",
+   "category": "线报活动",
+   "quota": "额度待核实",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://iehou.com/xianbao-488893.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】工行1元通用券速领（12-23 11:24）",
+   "category": "线报活动",
+   "quota": "1元通用券",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488894.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东页面抽实物或京豆（12-23 11:27）",
+   "category": "线报活动",
+   "quota": "抽实物或京豆；奖品/次数待核实",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-488895.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】建行信用卡3元撸14元立减金（12-23 11:30）",
+   "category": "线报活动",
+   "quota": "3元得14元立减金；虚拟广东/浙江/上海/北京",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488896.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】阿里巴巴88VIP免费月卡领2+5元无门槛红包（12-23 11:45）",
+   "category": "线报活动",
+   "quota": "2+5元无门槛红包；0元购可抵扣",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-488900.htm",
    "api": "",
    "deadline": ""
   },
@@ -10402,7 +10457,7 @@
    "category": "积分",
    "quota": "月上限15000口径；免绑卡",
    "date": "2026-12-17",
-   "status": "已实测可用",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://runable.com/",
    "api": "",
@@ -10655,7 +10710,7 @@
    "category": "服务器",
    "quota": "4容器×512MB/0.25核；100容器小时/月；免绑卡",
    "date": "2026-12-16",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://snapdeploy.dev/",
    "api": "",
