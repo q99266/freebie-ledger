@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "count": 1071,
+ "count": 1074,
  "items": [
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -16,11 +16,11 @@
   {
    "service": "Ghostdock 免费云主机 2核4G/50G",
    "category": "服务器",
-   "quota": "Free档€0长期、免绑卡：2vCPU/4GiB/50GiB盘；每月200小时开机（闲置15分钟睡、睡不计时）；5静态站；德国机房；early access不承诺可用性",
+   "quota": "Free €0长期免绑卡：2vCPU/4GiB/50GiB盘；每月200小时开机（闲置15分钟睡、睡不计时）；5静态站；德国机房",
    "date": "2026-12-23",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://ghostdock.ai/",
+   "url": "https://app.ghostdock.ai/",
    "api": "",
    "deadline": ""
   },
@@ -143,6 +143,39 @@
    "claim": "注册即得",
    "url": "https://flyrouter.ai/console/keys",
    "api": "https://api.flyrouter.ai/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】好想来每周三1积分抽10万份零食券（12-23 01:50）",
+   "category": "线报活动",
+   "quota": "1积分抽10万份零食券（面额帖称50元；待核实）",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7847264.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费券】移动周三充值日抽最高100-88元话费券/签7天50元8折（12-23 08:00）",
+   "category": "线报活动",
+   "quota": "话费满减/折扣券最高100-88元",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://iehou.com/xianbao-488846.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东搜好运明星随机无门槛红包+直播签到1-2元（12-23 08:11）",
+   "category": "线报活动",
+   "quota": "随机无门槛红包",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/weibo/7847879.html",
+   "api": "",
    "deadline": ""
   },
   {
