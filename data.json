@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1250,
+ "count": 1252,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -791,6 +791,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://workbuddy.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】农行佛山顺德大聚惠领1-2元立减金（12-24 16:23）",
+   "category": "线报活动",
+   "quota": "立减金1-2元（两帖金额不一；待核实）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7865180.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】浙江交行信用卡盒马买100元礼品卡减20（12-24 16:41）",
+   "category": "线报活动",
+   "quota": "盒马App买100元礼品卡减20元",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7865403.html",
    "api": "",
    "deadline": ""
   },
