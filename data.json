@@ -194,8 +194,8 @@
    "category": "API和公益站",
    "quota": "每月1000积分=1000次调用(网页/HTML/Markdown/Office转PDF、PDF合并、网页截图最高4096px)；每月1号重置；免绑卡；用完402不扣费",
    "date": "2026-12-24",
-   "status": "待验证",
-   "claim": "需审核验证",
+   "status": "已实测可用",
+   "claim": "注册即得",
    "url": "https://ploi.cloud/tools",
    "api": "https://ploi.cloud/api/v1/tools/pdf/convert/url",
    "deadline": ""
