@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1194,
+ "count": 1192,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -34,17 +34,6 @@
    "url": "https://www.allagent.wiki/blog/ai-freebies-20261223",
    "api": "",
    "deadline": ""
-  },
-  {
-   "service": "【福利】Kimi-K3.2-Flash限时免费WorkBuddy/TRAE（12-23 21:50）",
-   "category": "福利",
-   "quota": "Kimi-K3.2-Flash 1M上下文限时免费；WorkBuddy国际版0.00x不扣积分至12-26；TRAE中国版新注册限免至12-26 00:00",
-   "date": "2026-12-24",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://www.workbuddy.ai/",
-   "api": "",
-   "deadline": "2026-12-26"
   },
   {
    "service": "【福利】Claude SMB Workshop送1个月Max（12-23 22:54）",
@@ -102,17 +91,6 @@
    "deadline": ""
   },
   {
-   "service": "【福利】Ashampoo UnInstaller 16永久授权（12-24 03:20）",
-   "category": "福利",
-   "quota": "Windows专业卸载清理工具完整版激活码；填邮箱并同意接收产品邮件申请",
-   "date": "2026-12-24",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://www.ashampoo.com/frontend/registration/php/trial_step1.php",
-   "api": "",
-   "deadline": ""
-  },
-  {
    "service": "【福利】Epic圣诞Extras礼包+Discord Nitro1个月/Steam四款DLC限免（12-24 03:20）",
    "category": "福利",
    "quota": "Epic圣诞15份游戏礼包+Discord Nitro免费1个月（2027-01-08截；到期自动续费须取消）；Steam战舰世界/Avatar Legends/The Holiday Express/火车模拟DLC限免（需本体）",
@@ -148,13 +126,13 @@
   {
    "service": "Kimi-K3.2-Flash限免",
    "category": "API和公益站",
-   "quota": "国际版WorkBuddy x0.00限免至2026-12-26",
+   "quota": "国际版WorkBuddy global:kimi-k3.2-flash x0.00限免至2026-12-26；TRAE中国版新注册限免至12-26 00:00",
    "date": "2026-12-24",
    "status": "已实测可用",
    "claim": "注册即得",
-   "url": "",
+   "url": "https://www.workbuddy.ai/",
    "api": "",
-   "deadline": ""
+   "deadline": "2026-12-26"
   },
   {
    "service": "【公众号抽奖】交银理财冬夜活动私信右上抽奖5中5（12-24 08:12）",
