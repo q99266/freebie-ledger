@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1258,
+ "count": 1264,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -879,6 +879,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7866408.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】拼多多搜晒单领现金反馈6~29.94元（12-24 18:12）",
+   "category": "线报活动",
+   "quota": "反馈6元、爱Q反馈29.94元秒到微信（因人而异）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7866634.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【免费会员】爱奇艺视频页面抽VIP（12-24 18:20）",
+   "category": "线报活动",
+   "quota": "抽VIP（时长/份数待核实）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489201.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】得物搜年度报告生成报告抽实物（12-24 18:39）",
+   "category": "线报活动",
+   "quota": "抽实物（具体奖品待核实）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489204.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】蓝小卫小程序6关答题全对抽奖疑限四川广安（12-24 18:46）",
+   "category": "线报活动",
+   "quota": "答题抽奖（奖品待核实）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489210.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【免单】幸运咖发帖回传前1000名领车厘子系列饮品券（12-24 18:49）",
+   "category": "线报活动",
+   "quota": "1000份车厘子系列饮品免单券；前1000名回传得",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489207.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】中行App转账领3元微信立减金（12-24 18:50）",
+   "category": "线报活动",
+   "quota": "3元微信立减金",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7867054.html",
    "api": "",
    "deadline": ""
   },
