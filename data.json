@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1222,
+ "count": 1226,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -13443,6 +13443,50 @@
    "url": "https://iehou.com/xianbao-489122.htm",
    "api": "",
    "deadline": "2026-12-24"
+  },
+  {
+   "service": "Qoder Pro 1个月邀请名额",
+   "category": "其他",
+   "quota": "Pro 1个月，先到先得",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://qoder.com",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Revolut×ChatGPT Go 免费3个月",
+   "category": "其他",
+   "quota": "Standard/Plus 3个月，Premium 6个月，Metal/Ultra 12个月",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】iFAST GB 存£1000得£50",
+   "category": "线报活动",
+   "quota": "存入£1000保持60天双方各得£50",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "德国O2 eSIM 0月租保号",
+   "category": "其他",
+   "quota": "0月租收验证码，Wise充€0.02延长半年",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
   }
  ]
 }
