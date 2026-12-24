@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1271,
+ "count": 1273,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -1022,6 +1022,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-489223.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【红包】京东搜刮好事试1.88元（12-24 20:08）",
+   "category": "线报活动",
+   "quota": "京东/京东金融搜刮好事；试抽1.88元红包（部分账号有）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489228.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费券】广东电信App充值抽5折券充100送200（12-24 20:08）",
+   "category": "线报活动",
+   "quota": "广东电信App首页充值抽5折券入口抽10次得5折券；帖称充100送200（规则待核实；疑限广东电信且需充值）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489226.htm",
    "api": "",
    "deadline": ""
   },
