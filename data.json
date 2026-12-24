@@ -1,7 +1,62 @@
 {
  "updated": "2026-12-25",
- "count": 1294,
+ "count": 1301,
  "items": [
+  {
+   "service": "【话费】移动灵犀猜口令赢抢先最高赠100话费（12-25 00:12）",
+   "category": "线报活动",
+   "quota": "12-29 09:50提前入场资格+最高赠100话费",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489250.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】宁波交通银行横幅领10元+9元数币（12-25 00:41）",
+   "category": "线报活动",
+   "quota": "10元数币+另9元数币（卡农反馈）",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7870964.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】苏州银行开启奇遇三次抽奖机会（12-25 03:08）",
+   "category": "线报活动",
+   "quota": "三次抽奖机会；奖品未明示",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kanong/7871409.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】支付宝我的快递抽通用红包或实物（12-25 03:18）",
+   "category": "线报活动",
+   "quota": "通用红包或实物；多个红包可叠加（金额待核实）",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489252.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】ChatGPT圣诞定向0元Plus/Pro首月$20（12-25 02:43）",
+   "category": "福利",
+   "quota": "帖称定向：0元Plus、Pro100首月20美元、Plus连续三月半价（定向无则无）",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://chatgpt.com/",
+   "api": "",
+   "deadline": ""
+  },
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
    "category": "线报活动",
@@ -1259,24 +1314,35 @@
   {
    "service": "【现金】山东招行工资卡试抽现金保底2元红包（12-24 23:05）",
    "category": "线报活动",
-   "quota": "保底2元红包（新赚吧帖称）；疑限山东招行工资卡，抽现金上限未明示",
+   "quota": "保底2元红包（新赚吧帖称）；抽现金金额上限未明示",
    "date": "2026-12-24",
    "status": "待验证",
-   "claim": "抽奖领取",
+   "claim": "注册即得",
    "url": "https://iehou.com/xianbao-489248.htm",
    "api": "",
    "deadline": ""
   },
   {
-   "service": "【话费】移动灵犀猜口令赢抢先最高赠100话费（12-25 00:12）",
-   "category": "线报活动",
-   "quota": "12-29 09:50提前入场资格+最高赠100话费；移动App灵犀猜口令赢抢先（卡农00:12最早）",
-   "date": "2026-12-25",
+   "service": "LightVela AI云电脑首月免费",
+   "category": "服务器",
+   "quota": "首单$0免绑卡1个月（原价$10/月）：2核8GB/50GB云电脑24/7在线+每月4500 AI积分；GLM/DeepSeek模型API可调",
+   "date": "2026-12-24",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-489250.htm",
+   "url": "",
+   "api": "https://token.lightvela.ai/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Perplexity邮件送1000美元编程额度",
+   "category": "API和公益站",
+   "quota": "$1000 Credits给Perplexity for Engineering；仅桌面App/CLI可用；叠加在原套餐额度上",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
    "api": "",
-   "deadline": "2026-12-29"
+   "deadline": ""
   },
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -2562,6 +2628,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/zuankeba/7859137.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】支付宝我的快递年度账单抽通用红包/实物（12-23 18:09）",
+   "category": "线报活动",
+   "quota": "通用红包或实物；反馈6.66元；多个红包可叠加",
+   "date": "2026-12-23",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489252.htm",
    "api": "",
    "deadline": ""
   },
