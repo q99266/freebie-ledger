@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1288,
+ "count": 1290,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -1211,6 +1211,28 @@
    "url": "https://new.xianbao.fun/weibo/7868777.html",
    "api": "",
    "deadline": ""
+  },
+  {
+   "service": "【现金】贝壳找房郑州红包雨（12-24 22:12）",
+   "category": "线报活动",
+   "quota": "红包金额未明示；疑限郑州（左上改郑州）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/732080.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】大众点评暖冬打卡地图签到抽0.88-88元（12-24 22:08）",
+   "category": "线报活动",
+   "quota": "随机掉0.88-88元；12-25/31、1-1打卡解锁瓜分万元现金资格",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-489243.htm",
+   "api": "",
+   "deadline": "2027-01-06"
   },
   {
    "service": "【免单】菜鸟同城闪送周三领20元免单券（12-23 00:23）",
@@ -2496,6 +2518,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/zuankeba/7859137.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "HelioHost Johnny免费托管",
+   "category": "服务器",
+   "quota": "Johnny免费：磁盘1000MB、流量无限；域名/数据库/邮箱面板显示Unlimited",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://heliohost.org/",
    "api": "",
    "deadline": ""
   },
@@ -4456,17 +4489,6 @@
    "url": "https://m.auth.gname.com/zhcn/tld-eu-cc.html",
    "api": "",
    "deadline": "2027-12-22"
-  },
-  {
-   "service": "HelioHost Johnny免费托管",
-   "category": "服务器",
-   "quota": "Johnny免费：磁盘1000MB、流量无限；域名/数据库/邮箱面板显示Unlimited",
-   "date": "2026-12-22",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://heliohost.org/",
-   "api": "",
-   "deadline": ""
   },
   {
    "service": "PostHog免费档",
@@ -8750,10 +8772,10 @@
   {
    "service": "IPdunar住宅代理圣诞盲盒+7天1GB试用",
    "category": "家宽",
-   "quota": "住宅剩余4.0GB/共4.0GB(盲盒各1GB自动到账累计4GB)；活动至12-27每日1抽；24/25双倍；已开5/8；7天1GB试用工单HD-20261219-00219待客服",
+   "quota": "住宅总量6.0GB（2026-12-24双倍盲盒开出2GB；累计已开6/8）；活动至12-27每日1抽；7天1GB试用工单HD-20261219-00219仍Pending",
    "date": "2026-12-19",
    "status": "已实测可用",
-   "claim": "联系客服发放",
+   "claim": "注册即得",
    "url": "https://dashboard.ipdunar.com/",
    "api": "",
    "deadline": ""
@@ -12081,9 +12103,20 @@
    "deadline": ""
   },
   {
+   "service": "InstaBox",
+   "category": "服务器",
+   "quota": "免费4vCPU/8GiB/20GiB数据盘；100GiB/月出站；闲置30分钟自动暂停；单次最长2小时（随使用增长）",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://dashboard.instabox.sh/machines",
+   "api": "https://api.instabox.sh/",
+   "deadline": ""
+  },
+  {
    "service": "Simular Box Free",
    "category": "服务器",
-   "quota": "",
+   "quota": "4vCPU/8GB Box",
    "date": "2026-12-17",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -12276,17 +12309,6 @@
    "claim": "联系客服发放",
    "url": "https://dashboard.9http.com/overview",
    "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "InstaBox",
-   "category": "服务器",
-   "quota": "免费4vCPU/8GiB/20GiB数据盘；100GiB/月出站；用户称共有3台",
-   "date": "2026-12-17",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://dashboard.instabox.sh/machines",
-   "api": "https://api.instabox.sh/",
    "deadline": ""
   },
   {
@@ -13876,7 +13898,7 @@
   {
    "service": "keyrou 公益站",
    "category": "API和公益站",
-   "quota": "",
+   "quota": "2026-12-24重开只开放GPT-6.3 Astra；暂调不通",
    "date": "2026-12-14",
    "status": "待验证",
    "claim": "签到任务",
@@ -14041,7 +14063,7 @@
   {
    "service": "Solare",
    "category": "服务器",
-   "quota": "Dawn计划；下次约2026-12-21 CST可领+8；LA KVM需100 Sun",
+   "quota": "Dawn计划；+8/天）；LA KVM需100 Sun；预计2026-12-25左右满",
    "date": "2026-12-12",
    "status": "待验证",
    "claim": "签到任务",
