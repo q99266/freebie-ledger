@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1194,
+ "count": 1199,
  "items": [
   {
    "service": "【流量卡】支付宝惠出境20积分兑换境外流量卡3天5GB（12-24 09:01）",
@@ -175,6 +175,61 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/zuankeba/7859143.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Devin×ChatGPT免费30天Max档用量$200云额度（12-24 07:27）",
+   "category": "API和公益站",
+   "quota": "连接付费ChatGPT(Go/Plus/Pro/Business；免费版不支持)+GitHub；得最高$200 Devin Cloud credit；兑换起30天；模型走自己ChatGPT额度；仅Devin免费档/新用户；免绑卡",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://app.devin.ai/chatgpt",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Ploi Cloud文档/截图API每月1000免费积分【非chat】（12-24 08:33）",
+   "category": "API和公益站",
+   "quota": "每月1000积分=1000次调用(网页/HTML/Markdown/Office转PDF、PDF合并、网页截图最高4096px)；每月1号重置；免绑卡；用完402不扣费",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://ploi.cloud/tools",
+   "api": "https://ploi.cloud/api/v1/tools/pdf/convert/url",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Epic假日限免《算命商》Fortune Seller（12-24 07:27）",
+   "category": "福利",
+   "quota": "原价$6.99现0元；肉鸽卡牌背包管理；简中文本；Win/Mac；领取永久入库",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://store.epicgames.com/p/fortune-seller-218103",
+   "api": "",
+   "deadline": "2026-12-25"
+  },
+  {
+   "service": "Capy AI编程免费档Particle-1不限量（12-24 07:27）",
+   "category": "API和公益站",
+   "quota": "免费档$0免绑卡；Particle-1全球不限量免费无广告；每月100审查积分；成员不限；另两模型仅美加英澳",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://capy.ai/free",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Visible美国运营商15天免费试用eSIM无限流量+美国号（12-24 08:36）",
+   "category": "其他",
+   "quota": "15天流量/通话/短信不限量含热点；Verizon 5G/LTE；免绑卡不自动续费；到期自动停",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.visible.com/free-trial",
    "api": "",
    "deadline": ""
   },
