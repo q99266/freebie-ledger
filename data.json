@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "count": 1255,
+ "count": 1258,
  "items": [
   {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
@@ -846,6 +846,39 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7866160.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【游戏礼包】OPPO游戏中心搜无限大预约/分享抽1元红包（12-24 17:47）",
+   "category": "线报活动",
+   "quota": "1元红包（抽奖；非必中）",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7866256.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【免费会员】腾讯云包场《明日乐园》看15分钟领座位（12-24 17:57）",
+   "category": "线报活动",
+   "quota": "云包场座位；30天内领一次；今晚18:00-22:00每半小时场2010/1306/1500/2166/2522/3000/3900/2055/1816份",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7866406.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】支付宝建行储蓄卡收款满1000减2元两次（12-24 17:58）",
+   "category": "线报活动",
+   "quota": "满1000减2元；共2次",
+   "date": "2026-12-24",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7866408.html",
    "api": "",
    "deadline": ""
   },
