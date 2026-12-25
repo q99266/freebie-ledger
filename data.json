@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "count": 1381,
+ "count": 1383,
  "items": [
   {
    "service": "【话费】移动灵犀猜口令赢抢先最高赠100话费（12-25 00:12）",
@@ -934,6 +934,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-489418.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】豆包APP发口令抽6~8元无门槛红包（12-25 21:32）",
+   "category": "线报活动",
+   "quota": "6~8元无门槛红包（部分号；微博自测5/6元）",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-489429.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【优惠券】京东特价小程序领4.9-4元券（12-25 22:18）",
+   "category": "线报活动",
+   "quota": "满4.9减4元券",
+   "date": "2026-12-25",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://u.jd.com/hrfWdGJ",
    "api": "",
    "deadline": ""
   },
