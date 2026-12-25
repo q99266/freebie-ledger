@@ -14237,9 +14237,9 @@
    "deadline": ""
   },
   {
-   "service": "keyrou 公益站",
+   "service": "keyruo 公益站",
    "category": "API和公益站",
-   "quota": "2026-12-24重开只开放GPT-6.3 Astra；暂调不通",
+   "quota": "TG每日打卡100；连续第3天起300/天；2026-12-24重开只开放GPT-6.3 Astra；上游池503暂不可用；待恢复后实测",
    "date": "2026-12-14",
    "status": "待验证",
    "claim": "签到任务",
