@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1475,
+ "count": 1488,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -10,6 +10,61 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/kanong/7891984.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【白嫖】浙江电信App搜会员日反馈肯德基20元券（12-27 01:03）",
+   "category": "线报活动",
+   "quota": "反馈肯德基20元券(认有用)",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7892359.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东积分刮刮乐试抽5元红包（12-27 01:14）",
+   "category": "线报活动",
+   "quota": "试抽5元红包(帖称)",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7892401.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】日本东北大学AI结业证书免费（12-27 01:35）",
+   "category": "福利",
+   "quota": "gacco选课；成绩≥60%得结业证书+数字徽章",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://lms.gacco.org/courses/course-v1:gacco+ga149+2026_06/about",
+   "api": "",
+   "deadline": "2027-03-23"
+  },
+  {
+   "service": "【福利】AR Camera iOS内购限免全解锁（12-27 01:34）",
+   "category": "福利",
+   "quota": "原68元特效包0元解锁；限免随时结束",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】IPGeolocation.io免费档1000次/天（12-27 03:44）",
+   "category": "API和公益站",
+   "quota": "免费档1000次/天IP查询【非chat】",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://ipgeolocation.io/",
    "api": "",
    "deadline": ""
   },
@@ -901,6 +956,94 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/kanong/7891798.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Freecode反代DeepSeek",
+   "category": "API和公益站",
+   "quota": "插件反代DeepSeek-V4.1-Flash-1214；1024K上下文",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://freecode.sh/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "9key注册送Token",
+   "category": "API和公益站",
+   "quota": "论坛留言再送1000万",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://9key.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Quotum免费DeepSeek API",
+   "category": "API和公益站",
+   "quota": "DeepSeek V4.1 Flash；之后每天1000万至1月1日",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://raisanwall.com/post/quotum-20m-free-deepseek-v4-1-flash-api-tokens-day",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "A6API每日签到额度",
+   "category": "API和公益站",
+   "quota": "免充值免绑卡；当天清零",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://a6api.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】WorldQuant数据基础证书免费",
+   "category": "福利",
+   "quota": "免费10-16周自定进度；数字徽章证书",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.wqu.edu/programs/labs/data-foundations",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】UNITAR联合国地理空间证书免费",
+   "category": "福利",
+   "quota": "联合国卫星中心/欧空局资助；4模块测验各80%拿证",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://event.unitar.org/full-catalog/geospatial-information-technology-git-fragile-contexts",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "火山方舟安心体验免费Token",
+   "category": "API和公益站",
+   "quota": "用完自动暂停不扣费",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://docs.volcengine.com/docs/ark/free-tokens-only-mode",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "IONOS域名购物车0元",
+   "category": "域名",
+   "quota": "多域名同车未确认",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.nodeloc.com/t/124398",
    "api": "",
    "deadline": ""
   },
