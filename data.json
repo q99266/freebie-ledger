@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "count": 1471,
+ "count": 1474,
  "items": [
   {
    "service": "【红包】中国石油报12-26晚6点支付宝口令红包预告（12-26 00:06）",
@@ -846,6 +846,39 @@
    "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://console.neon.tech/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Tigris 对象存储",
+   "category": "网盘",
+   "quota": "Free 5GB/月+10k ClassA+100k ClassB；零egress；免绑卡；超量计量无硬顶控在5GB内",
+   "date": "2026-12-26",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://console.tigris.dev/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【白嫖】抖音商城搜暖冬奶茶666领8元无门槛券（12-26 23:21）",
+   "category": "线报活动",
+   "quota": "8元无门槛券（低至1元喝奶茶；需下单）",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7891585.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【白嫖】上海野生动物园属羊免费（12-26 23:26）",
+   "category": "线报活动",
+   "quota": "属羊免费（门票口径待核实）",
+   "date": "2026-12-26",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7891617.html",
    "api": "",
    "deadline": ""
   },
