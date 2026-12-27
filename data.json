@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1523,
+ "count": 1528,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -450,6 +450,61 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://iehou.com/xianbao-489654.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "小红书 dots3-note-prev API限时免费",
+   "category": "API和公益站",
+   "quota": "280B/激活16B 512K上下文多模态 chat；窗口期免费不绑卡",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dots.ai/platform",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "DeCard Visa Platinum新加坡U卡",
+   "category": "其他",
+   "quota": "虚拟卡免费开通0年费；支持实体卡/Apple Pay；非美元手续费1.8%；新用户$5邀请活动",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.thedecard.com/dcscc/en/download",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Cloudflare Email Sending自定义域名发信免费",
+   "category": "其他",
+   "quota": "有域名即可免费搭建自动发信；支持SMTP/REST API/Workers",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://developers.cloudflare.com/email-service",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "克罗地亚bonbon eSIM保号卡",
+   "category": "其他",
+   "quota": "开卡€2.65含等额话费无月租免实名；每180天充€2保号；年均约30多元",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "ChatGPT Plus一个月免费试用promo",
+   "category": "其他",
+   "quota": "plus-1-month-free资格制试用",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://chatgpt.com/explore/plus",
    "api": "",
    "deadline": ""
   },
