@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1506,
+ "count": 1508,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -263,6 +263,28 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7894779.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】华莱士抽1600份笔记本（12-27 12:59）",
+   "category": "线报活动",
+   "quota": "笔记本1600份；答题抽奖",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7895053.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】电信APP网龄有礼一积分实物兑换（12-27 12:43）",
+   "category": "线报活动",
+   "quota": "每天10点/14点抢一积分实物兑换",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo-chaohua/7894971.html",
    "api": "",
    "deadline": ""
   },
