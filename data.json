@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1489,
+ "count": 1494,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -71,12 +71,67 @@
   {
    "service": "【话费券】联通10点抢50减10.2元话费券（12-27 08:15）",
    "category": "线报活动",
-   "quota": "联通号充50减10.2元话费券；今日10点抢",
+   "quota": "50减10.2元话费券；今日10点抢",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7893004.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Epic限免《UNBEATABLE》（12-27 07:50）",
+   "category": "福利",
+   "quota": "原价$27.99限免永久入库；12-28 00:00截止",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://store.epicgames.com/p/unbeatable",
+   "api": "",
+   "deadline": "2026-12-28"
+  },
+  {
+   "service": "OpenRouter GLM-5.4:free 1M上下文免费模型",
+   "category": "API和公益站",
+   "quota": "z-ai/glm-5.4:free 1M上下文；可喂图/视频；免费20次/分",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://openrouter.ai/z-ai/glm-5.4:free",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "讯飞AStudio新用户1000积分+每日登录100",
+   "category": "其他",
+   "quota": "体验版¥0免绑卡；新用户1000积分；每日登录客户端再领100（断签不补）；仅AStudio客户端内使用、非通用API【非chat】",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://agent.xfyun.cn/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "GPT Pro数据共享激励换API额度",
+   "category": "API和公益站",
+   "quota": "订Pro每月领等价API额度升Tier",
    "date": "2026-12-27",
    "status": "待验证",
    "claim": "注册即得",
    "url": "",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "dl.new免费档每周1000万Token",
+   "category": "API和公益站",
+   "quota": "Free $0/forever免绑卡；DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash-1214)；每周一00:00 UTC重置",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dl.new/keys",
+   "api": "https://api.dl.new/v1",
    "deadline": ""
   },
   {
@@ -16252,11 +16307,11 @@
   {
    "service": "Solare",
    "category": "服务器",
-   "quota": "Dawn计划；+8/天）；未兑换未建机",
+   "quota": "Dawn计划；未兑换未花Sun；Singapore 04免费队列#131（加入时#134）；KVM 1核/5GB/25GB Debian 12 golden-drift；Queued未就绪",
    "date": "2026-12-12",
    "status": "待验证",
    "claim": "签到任务",
-   "url": "https://me.solare.cc/",
+   "url": "https://me.solare.cc/servers/new",
    "api": "",
    "deadline": ""
   },
