@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "count": 1569,
+ "count": 1572,
  "items": [
   {
    "service": "【抽奖】锅圈抽50元券发文得1元红包（12-28 00:02）",
@@ -38,9 +38,9 @@
   {
    "service": "Devsky免费VPS 4核8G巴黎机",
    "category": "服务器",
-   "quota": "4核/8GB/30GB巴黎机 Debian/root/SSH/Docker 自带CLI/MCP",
+   "quota": "宣称4核/8GB/30GB巴黎机永久免费；实测翻车",
    "date": "2026-12-28",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "需审核验证",
    "url": "https://devsky.cloud/",
    "api": "",
@@ -203,11 +203,44 @@
   {
    "service": "【抽奖】腾讯AI年度报告抽奖（12-28 01:19）",
    "category": "线报活动",
-   "quota": "年度报告抽奖；奖品未明示",
+   "quota": "奖品/名额/参与方式未明示(帖仅一句+配图)",
    "date": "2026-12-28",
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/kanong/7900431.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东健康买药减重年终奖抽奖（12-28 01:10）",
+   "category": "线报活动",
+   "quota": "奖池未明示；反馈提羽绒服/E卡/10g黄金(转述非亲测)；每天抽1次概率低",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7900402.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝小荷包点支持随机红包（12-28 01:43）",
+   "category": "线报活动",
+   "quota": "随机红包帖称1元以上；无秒到/到账明示非秒到实证",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7900518.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】名字送上月球2028 FLEX月球车（12-28 04:40）",
+   "category": "福利",
+   "quota": "免费填姓名+邮箱把名字送上月球(纪念类)",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/tutuMochi/status/2137287636377334050",
    "api": "",
    "deadline": ""
   },
