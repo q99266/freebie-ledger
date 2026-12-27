@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1532,
+ "count": 1534,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -549,6 +549,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-489660.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】建行App搜惠省钱概率数币支付5折（12-27 19:23）",
+   "category": "线报活动",
+   "quota": "概率数币支付5折；建行生活App另有3买3+5+6立减金（帖称）",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7897850.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】淘宝搜适乐肤润肤霜概率抽0.01元小样（12-27 19:05）",
+   "category": "线报活动",
+   "quota": "概率中0.01元小样（帖称）",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7897713.html",
    "api": "",
    "deadline": ""
   },
