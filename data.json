@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "count": 1553,
+ "count": 1564,
  "items": [
   {
    "service": "【抽奖】锅圈抽50元券发文得1元红包（12-28 00:02）",
@@ -32,6 +32,127 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "https://new.xianbao.fun/xiaodigu/7900021.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Devsky免费VPS 4核8G巴黎机",
+   "category": "服务器",
+   "quota": "4核/8GB/30GB巴黎机 Debian/root/SSH/Docker 自带CLI/MCP",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://devsky.cloud/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "IBM LinuxONE免费VPS 120天",
+   "category": "服务器",
+   "quota": "2核/4G/50G s390x 120天",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://linuxone.cloud.marist.edu/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Modelence长期免费PaaS",
+   "category": "其他",
+   "quota": "1实例共享资源 PaaS",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "UncensoredLabs限时免费模型",
+   "category": "API和公益站",
+   "quota": "3款模型限时免费 chat",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://uncensoredlabs.dev/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "腾讯网盘内测免费5GB",
+   "category": "网盘",
+   "quota": "内测免费5GB",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://drive.tencent.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Munito AI每日1M tokens",
+   "category": "API和公益站",
+   "quota": "",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】三网年底积分换话费（12-27 22:04）",
+   "category": "线报活动",
+   "quota": "积分兑话费",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Epic限免Together After Dark（12-27 22:04）",
+   "category": "福利",
+   "quota": "限免游戏入库",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://store.epicgames.com/p/together-after-dark-fa0ce0",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "澳门电讯CTM Chill快卡三地eSIM",
+   "category": "家宽",
+   "quota": "澳门原生家宽IP eSIM",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Apple创作坊3个月免费（12-27 23:47）",
+   "category": "福利",
+   "quota": "6款创作App 3个月",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "IBM量子计算机每月10分钟免费",
+   "category": "其他",
+   "quota": "每月10分钟量子算力",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
    "api": "",
    "deadline": ""
   },
