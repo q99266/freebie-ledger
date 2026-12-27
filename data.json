@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "count": 1564,
+ "count": 1569,
  "items": [
   {
    "service": "【抽奖】锅圈抽50元券发文得1元红包（12-28 00:02）",
@@ -153,6 +153,61 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】买单吧1元辣翅蛋挞（12-28 00:00）",
+   "category": "线报活动",
+   "quota": "1元辣翅+1元蛋挞；每周2单",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7899937.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】茶颜悦色组团抽实物零食柠季集卡抽1万兔箪（12-28 00:25）",
+   "category": "线报活动",
+   "quota": "组团试抽实物/零食；柠季集卡试抽1万份兔箪",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7900180.html",
+   "api": "",
+   "deadline": "2027-01-20"
+  },
+  {
+   "service": "【抽奖】京东健康买药减重年终奖抽羽绒服E卡（12-28 00:31）",
+   "category": "线报活动",
+   "quota": "每天抽1次；反馈羽绒服/E卡/10g黄金；概率较低",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7900212.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】茶颜悦色拉4人助力抽至高999礼品卡（12-28 00:38）",
+   "category": "线报活动",
+   "quota": "拉4人助力抽至高999元礼品卡",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7900250.html",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "【抽奖】腾讯AI年度报告抽奖（12-28 01:19）",
+   "category": "线报活动",
+   "quota": "年度报告抽奖；奖品未明示",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kanong/7900431.html",
    "api": "",
    "deadline": ""
   },
