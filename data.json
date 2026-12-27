@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1494,
+ "count": 1498,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -132,6 +132,50 @@
    "claim": "注册即得",
    "url": "https://dl.new/keys",
    "api": "https://api.dl.new/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【话费券】联通APP底部10点抢200减50话费券（12-27 09:57）",
+   "category": "线报活动",
+   "quota": "200减50元话费券（另有100减10档）；约1.5万张；10点开抢",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7893632.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】兴业认证合格投资者领60元立减金（12-27 09:58）",
+   "category": "线报活动",
+   "quota": "60元立减金",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7893640.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】交行App领券中心1元还款券（12-27 10:04）",
+   "category": "线报活动",
+   "quota": "1元还款券",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7893693.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】书亦烧仙草组队任免单（12-27 10:04）",
+   "category": "线报活动",
+   "quota": "组队免单（名额/规则待核实）",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7893697.html",
+   "api": "",
    "deadline": ""
   },
   {
