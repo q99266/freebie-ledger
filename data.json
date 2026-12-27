@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1541,
+ "count": 1542,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -648,6 +648,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://developer.apple.com/swift-student-challenge",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】建行App搜地区名抽立减金（12-27 21:36）",
+   "category": "线报活动",
+   "quota": "立减金（金额未明示；每月1次）",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/732513.html",
    "api": "",
    "deadline": ""
   },
