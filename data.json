@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count": 1542,
+ "count": 1548,
  "items": [
   {
    "service": "【抽奖】荣耀应用市场我的-福利年度总结抽奖（12-27 00:08）",
@@ -659,6 +659,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://www.zhuanyes.com/xianbao/732513.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "腾讯EdgeOne免费套餐活动",
+   "category": "其他",
+   "quota": "免费套餐活动至2026-12-31；不计量流量（共同清单口径；官方细则待核）",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "腾讯轻量0元1个月",
+   "category": "服务器",
+   "quota": "0元1个月；每日限量；需实名（共同清单口径；配置/续费细则待核）",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": "2026-12-31"
+  },
+  {
+   "service": "【抽奖】抖音搜上抖音吃喝玩乐喜羊羊抽实物（12-27 22:11）",
+   "category": "线报活动",
+   "quota": "3次抽奖机会抽实物；奖品/份数待核实",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7899116.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】抖音扫下拉发视频投稿抽实物（12-27 22:35）",
+   "category": "线报活动",
+   "quota": "发视频投稿试抽实物；奖品/名额待核实",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7899331.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】活力伊利小程序签到3天抽随机红包摇一摇抽实物（12-27 22:37）",
+   "category": "线报活动",
+   "quota": "摇一摇也有实物/红包；金额待核实",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7899355.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】云闪付搜12306各银行火车票优惠最高减50元（12-27 22:49）",
+   "category": "线报活动",
+   "quota": "工行最高减30(每天8点补)、光大减10、华夏最高减50等；地区/银行卡专属",
+   "date": "2026-12-27",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7899447.html",
    "api": "",
    "deadline": ""
   },
@@ -1413,10 +1479,10 @@
   {
    "service": "Hygraph Hobby免费档",
    "category": "API和公益站",
-   "quota": "50万API/月+100GB流量（永久免费）",
+   "quota": "50万API/月+100GB流量（永久免费）；1000条内容/3席位/20模型【非chat、内容CMS】",
    "date": "2026-12-26",
    "status": "待验证",
-   "claim": "需审核验证",
+   "claim": "注册即得",
    "url": "https://hygraph.com/pricing",
    "api": "",
    "deadline": ""
@@ -1479,11 +1545,11 @@
   {
    "service": "Blitz Cloud",
    "category": "服务器",
-   "quota": "Free永久5apps/512MB/10GB/100GB流量【非chat】",
+   "quota": "Free永久5apps/512MB/10GB/100GB流量【非chat】；hello app idle休眠curl 503为预期、浏览器打开才醒",
    "date": "2026-12-26",
    "status": "已实测可用",
    "claim": "注册即得",
-   "url": "",
+   "url": "https://dashboard.blitz.cloud/ai",
    "api": "",
    "deadline": ""
   },
@@ -2720,6 +2786,17 @@
    "deadline": ""
   },
   {
+   "service": "OpenOrange免费试用",
+   "category": "API和公益站",
+   "quota": "免费试用7天US$10（用完可再领一次US$10）；含Claude/GLM/GPT/Kimi chat模型、联网/记忆搜索、Small agent computer 2vCPU/4GB、Tiny app server 1vCPU/2GB；未绑卡",
+   "date": "2026-12-24",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://app.openorange.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
    "category": "线报活动",
    "quota": "立减金金额待核实（帖称1破0）",
@@ -3783,17 +3860,6 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://cloud.google.com/startup",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "OpenOrange免费试用",
-   "category": "API和公益站",
-   "quota": "帖称$20试用14天+Sunport小机器；未核实；开通前Billing不显示额度/天数",
-   "date": "2026-12-24",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://app.openorange.ai/",
    "api": "",
    "deadline": ""
   },
@@ -7782,9 +7848,9 @@
   {
    "service": "Freestyle VMs免费档",
    "category": "服务器",
-   "quota": "Free $0免卡半档:5 VM/100 vCPU-hr+200 GiB-hr/月；单台最高4核8G/32GB；月重置硬停不扣费(宣传200为$1验证卡翻倍档；不绑)",
+   "quota": "Free $0免卡半档:5 VM/100 vCPU-hr+200 GiB-hr/月；单台最高4核8G/32GB；月重置硬停不扣费",
    "date": "2026-12-21",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "注册即得",
    "url": "https://www.freestyle.sh/pricing",
    "api": "",
@@ -11544,7 +11610,7 @@
   {
    "service": "IPdunar住宅代理圣诞盲盒+7天1GB试用",
    "category": "家宽",
-   "quota": "住宅总量6.0GB（2026-12-24双倍盲盒开出2GB；累计已开6/8）；活动至12-27每日1抽；7天1GB试用工单HD-20261219-00219仍Pending",
+   "quota": "住宅总量6.0GB（累计已开6/8）；圣诞盲盒活动2026-12-27已结束；12-26盲盒因CF未领；7天1GB试用工单仍Pending",
    "date": "2026-12-19",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -15119,7 +15185,7 @@
   {
    "service": "JetBrains Junie Lite",
    "category": "其他",
-   "quota": "",
+   "quota": "2026-12-27共同清单称Junie Lite为常驻免费档（非试用）；待核实新口径",
    "date": "2026-12-17",
    "status": "待验证",
    "claim": "注册即得",
@@ -16126,7 +16192,7 @@
    "claim": "抽奖领取",
    "url": "https://weeny.cloud/countdown",
    "api": "",
-   "deadline": ""
+   "deadline": "2026-12-28"
   },
   {
    "service": "Infercom €5 API额度",
@@ -16835,9 +16901,9 @@
   {
    "service": "Solare",
    "category": "服务器",
-   "quota": "Dawn计划；未兑换未花Sun；Singapore 04免费队列#131（加入时#134）；KVM 1核/5GB/25GB Debian 12 golden-drift；Queued未就绪",
+   "quota": "实例golden-drift Singapore 04 KVM Debian 12 1核/5GB/25GB已创建在线；槽位1/2；未扣Sun未绑卡",
    "date": "2026-12-12",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "签到任务",
    "url": "https://me.solare.cc/servers/new",
    "api": "",
