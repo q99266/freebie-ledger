@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "count": 1583,
+ "count": 1584,
  "items": [
   {
    "service": "【抽奖】锅圈抽50元券发文得1元红包（12-28 00:02）",
@@ -362,6 +362,17 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7901257.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【红包】招行黄金涨抽188红包2000份（12-28 09:31）",
+   "category": "线报活动",
+   "quota": "抽188红包；2000份",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7901535.html",
    "api": "",
    "deadline": ""
   },
