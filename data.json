@@ -1,7 +1,106 @@
 {
  "updated": "2026-12-28",
- "count": 1575,
+ "count": 1581,
  "items": [
+  {
+   "service": "【抽奖】拼多多百亿组队抽福袋（12-28 09:01）",
+   "category": "线报活动",
+   "quota": "福袋奖品未明",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7901257.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】美团每天2张好吃好喝券（12-28 08:49）",
+   "category": "线报活动",
+   "quota": "每天2张券；金额未明",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7901174.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】联通套餐试用领话费（12-28 08:38）",
+   "category": "线报活动",
+   "quota": "至高150元话费",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/732536.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "GLM-5.4 OpenRouter免费",
+   "category": "API和公益站",
+   "quota": "OpenRouter :free模型1M上下文免费调用（帖称）",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "腾讯网盘内测",
+   "category": "网盘",
+   "quota": "免费5GB",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://drive.tencent.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Epic限免《纪念碑谷3》",
+   "category": "福利",
+   "quota": "假日特卖第12款限免；无区域限制",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://store.epicgames.com/p/monument-valley-3-e8f642",
+   "api": "",
+   "deadline": "2026-12-29"
+  },
+  {
+   "service": "Aster Mail",
+   "category": "其他",
+   "quota": "免费10GB存储+5个别名隐私邮箱",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://aster.me/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Reducto",
+   "category": "API和公益站",
+   "quota": "$150额度/15000 credits免绑卡（文档解析；非chat）",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://reducto.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】微信农行信用卡分期满1000减16.8元（12-28 07:19）",
+   "category": "线报活动",
+   "quota": "微信支付农行信用卡分期付款满1000减16.8元；需叠加摇优惠券；名额/截止待核实",
+   "date": "2026-12-28",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7900831.html",
+   "api": "",
+   "deadline": ""
+  },
   {
    "service": "【抽奖】锅圈抽50元券发文得1元红包（12-28 00:02）",
    "category": "线报活动",
@@ -241,39 +340,6 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://x.com/tutuMochi/status/2137287636377334050",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【立减金】微信农行信用卡分期满1000减16.8元（12-28 07:19）",
-   "category": "线报活动",
-   "quota": "微信支付农行信用卡分期付款满1000减16.8元；需叠加摇优惠券；名额/截止待核实",
-   "date": "2026-12-28",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://new.xianbao.fun/zuankeba/7900831.html",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【话费】联通套餐试用领至尊150元话费（12-28 08:39）",
-   "category": "线报活动",
-   "quota": "套餐试用领至尊150元话费；试用条款/是否收费或变更套餐、名额、截止待核实",
-   "date": "2026-12-28",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://iehou.com/xianbao-489698.htm",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "【立减金】建行他行卡转账领5元微信立减金（12-28 09:03）",
-   "category": "线报活动",
-   "quota": "他行卡转账可直接领5元微信立减金；疑特邀；名额/截止待核实",
-   "date": "2026-12-28",
-   "status": "待验证",
-   "claim": "注册即得",
-   "url": "https://new.xianbao.fun/kanong/7901285.html",
    "api": "",
    "deadline": ""
   },
