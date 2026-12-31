@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "count": 2113,
+ "count": 2127,
  "items": [
   {
    "service": "【现金】肯德基APP首页爆红包无门槛（12-31 00:04）",
@@ -747,6 +747,160 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7939109.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】华伦天奴互动抽8万份新年好礼（12-31 17:09）",
+   "category": "线报活动",
+   "quota": "8万份香水/妆容服务等",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7939172.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】邮储借记卡查余额抽立减金（12-31 17:19）",
+   "category": "线报活动",
+   "quota": "立减金金额未明示",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7939265.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】邮储信用卡领支付宝碰一下6元券包（12-31 17:19）",
+   "category": "线报活动",
+   "quota": "6元券包",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7939271.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】YourIT韩国VPS抽15台（12-31 14:26）",
+   "category": "抽奖",
+   "quota": "Basic 2核/2GB/50GB/1TB月/固定IPv4；3个月免费",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://yourit.co.kr/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Beacon免费网站托管（12-31 16:11）",
+   "category": "其他",
+   "quota": "10GB存储/100GB月流量/不限站/25 Workers/SQL 100MiB；免绑卡商用",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://beacon.host/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Weir免费读X每月2000积分（12-31 15:22）",
+   "category": "API和公益站",
+   "quota": "每月2000积分免绑卡；约读1900条推文【非chat】",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://weirapp.io/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Tripo首次建API Key送2000 credits（12-31 16:15）",
+   "category": "API和公益站",
+   "quota": "2000 credits约$20；文生/图生3D【非chat】免绑卡",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://platform.tripo3d.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】阿里云万镜一刻首登200积分+5天会员（12-31 15:28）",
+   "category": "福利",
+   "quota": "200积分+5天标准会员；4K图/1K视频",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.aliyun.com/product/wonderclip",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】milesfroqx送20个muse拉满（12-31 15:58）",
+   "category": "抽奖",
+   "quota": "20份；奖品口径含糊疑邀请码",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/milesfroqx/status/2138545360054190455",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Cloudflare钱包用户名免费预约（12-31 15:02）",
+   "category": "其他",
+   "quota": "cloudflare.pay短用户名预约",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://cloudflare.pay/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】苏州银行羊年攒羊毛抽立减金京东卡（12-31 12:19）",
+   "category": "线报活动",
+   "quota": "抽奖得立减金/京东卡；洋气值可换立减金与京东卡；5次机会",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kanong/7936271.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】新湖南APP跨年夜半小时1轮抽奖（12-31 18:03）",
+   "category": "线报活动",
+   "quota": "跨年夜直播半小时1轮抽奖；奖品金额未明示",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7939694.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】京东跨晚同款19:30抽最高2027元现金红包（12-31 18:05）",
+   "category": "线报活动",
+   "quota": "19:30会场抽福利红包；最高2027元现金红包",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7939715.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】公众号轧机轴承关注回复老友抽2个666元（12-31 18:06）",
+   "category": "线报活动",
+   "quota": "2个666元抽奖",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7939729.html",
    "api": "",
    "deadline": ""
   },
