@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "count": 2054,
+ "count": 2061,
  "items": [
   {
    "service": "【现金】肯德基APP首页爆红包无门槛（12-31 00:04）",
@@ -97,6 +97,83 @@
    "date": "2026-12-31",
    "status": "待验证",
    "claim": "签到任务",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】星巴克抽2027张免单券（12-31 08:53）",
+   "category": "线报活动",
+   "quota": "抽2027张免单券；1次机会；非必中",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-490295.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】农夫山泉生肖水2027-01-01零点开抽5.2元（12-31 08:06）",
+   "category": "线报活动",
+   "quota": "生肖羊年水活动；帖称5.2元（奖品/红包口径待核实）；非必中",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.zhuanyes.com/xianbao/733131.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【积分】工行消费季冬日回归礼2888个i豆（12-31 08:13）",
+   "category": "线报活动",
+   "quota": "冬日回归礼2888个工银i豆；门槛待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7933674.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "System Duo免注册免费API",
+   "category": "API和公益站",
+   "quota": "",
+   "date": "2026-12-31",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://app.vllm-sr.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Epic假日限免《蟹蟹寻宝奇遇》",
+   "category": "其他",
+   "quota": "Epic限免游戏一份",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Tokopedia 1印尼盾领Google AI Plus 12个月",
+   "category": "其他",
+   "quota": "1印尼盾兑换Google AI Plus 12个月",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "LMArena API定向送$25额度",
+   "category": "API和公益站",
+   "quota": "定向$25 API额度；有效期约1月",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
    "url": "",
    "api": "",
    "deadline": ""
