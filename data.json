@@ -414,7 +414,7 @@
    "category": "服务器",
    "quota": "Free $0免绑卡；2项目/75K MAU/2GB存储/5GB带宽/750K执行每月；闲置1周暂停",
    "date": "2026-12-30",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://cloud.appwrite.io/",
    "api": "",
