@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "count": 2138,
+ "count": 2139,
  "items": [
   {
    "service": "【现金】肯德基APP首页爆红包无门槛（12-31 00:04）",
@@ -1022,6 +1022,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/kanong/7940855.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】广发基金公众号答题1道抽奖（12-31 20:38）",
+   "category": "线报活动",
+   "quota": "答题1道抽奖；奖品待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7941079.html",
    "api": "",
    "deadline": ""
   },
