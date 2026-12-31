@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "count": 2061,
+ "count": 2089,
  "items": [
   {
    "service": "【现金】肯德基APP首页爆红包无门槛（12-31 00:04）",
@@ -175,6 +175,314 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】光大银行看脸抽3元立减金（12-31 09:09）",
+   "category": "线报活动",
+   "quota": "看脸抽3元立减金；非必中；门槛/截止待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-490298.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】农行点图抽立减金（12-31 09:17）",
+   "category": "线报活动",
+   "quota": "农行云客服公众号推文点图抽立减金；金额/概率/截止待核实；非必中",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-490299.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【公众号/小程序】汤臣倍健试试小包口令祝你新年倍健康（12-31 09:28）",
+   "category": "线报活动",
+   "quota": "小程序口令小包；奖品金额待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-490301.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】河南邮储社保卡30-30券（12-31 09:45）",
+   "category": "线报活动",
+   "quota": "河南邮储社保卡30-30券；限河南社保卡；截止待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-490305.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】金典小程序抽2.9k份实物口令金典鲜活有机（12-31 10:07）",
+   "category": "线报活动",
+   "quota": "2.9k份实物",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7934709.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】美团外卖双旦狂欢季横幅抽饮品免单（12-31 10:16）",
+   "category": "线报活动",
+   "quota": "饮品免单概率中",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kanong/7934833.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】工行储蓄卡任务中心秒领1元（12-31 10:21）",
+   "category": "线报活动",
+   "quota": "1元",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7934868.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】江苏银行数字人民币钱包开通赠15元消费红包（12-31 10:11）",
+   "category": "线报活动",
+   "quota": "15元消费红包",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7934777.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【公众号/小程序】交通银行河南省分行公众号跨年活动（12-31 10:07）",
+   "category": "线报活动",
+   "quota": "奖品/金额未明示",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7934717.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】蜜雪冰城小程序口令开心果抽5万张免单（12-31 10:21）",
+   "category": "线报活动",
+   "quota": "5万张免单券概率中",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7934864.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】悸动小程序11点对口令抢1万份免单（12-31 10:57）",
+   "category": "线报活动",
+   "quota": "1万份免单/兔单概率抢",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7935325.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费券】中国移动制作贺卡领话费券（12-31 10:58）",
+   "category": "线报活动",
+   "quota": "话费券金额未明示",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东超市卡点赞抽0.88+0.5元（12-31 10:59）",
+   "category": "线报活动",
+   "quota": "0.88+0.5元概率抽",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://u.jd.com/t2CiiBb",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】美团底部加码整点抢券百果园等（12-31 10:52）",
+   "category": "线报活动",
+   "quota": "整点加码券金额未明示",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7935264.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】建行新春会福气抽不停抽猫超卡（12-31 11:21）",
+   "category": "线报活动",
+   "quota": "概率抽天猫超市卡；反馈抽到5元；可充值猫超卡",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7935645.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】建行信用卡月月享报名领100元京东卡（12-31 11:25）",
+   "category": "线报活动",
+   "quota": "报名后消费达标领100元京东卡（门槛待核实；非无条件免费）",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7935661.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】易方达限新必中1.08元+50积分抽奖（12-31 11:36）",
+   "category": "线报活动",
+   "quota": "限新用户必中1.08元；另50积分抽奖",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】支付宝消费图签抽奖亲测1.88元红包（12-31 11:38）",
+   "category": "线报活动",
+   "quota": "概率抽支付宝红包；亲测1.88元需手动领取；非必中",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】好想来抽5万份1元自取零食（12-31 11:54）",
+   "category": "线报活动",
+   "quota": "抽50000份1元自取零食；非必中；需自提",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7935958.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【免费会员】优酷云包场《我们生活在南京》多场领会员（12-31 11:56）",
+   "category": "线报活动",
+   "quota": "云包场共约299121份；30天内领一次；12:00看10分钟13790份/看30分钟81944份；12:30 37057份；13:00 27000份；13:30 10000份；14:00 7000份",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7935984.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】菊乐牛奶免费实物试用（12-31 12:00）",
+   "category": "线报活动",
+   "quota": "免费实物试用；份数/奖品规格待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-490365.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】农行小豆乐园投壶纳福抽5000份E卡（12-31 12:02）",
+   "category": "线报活动",
+   "quota": "抽5000份E卡；非必中；面额待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7936054.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】张糯糯小程序抽3次随机免单券（12-31 12:09）",
+   "category": "线报活动",
+   "quota": "小程序可抽3次随机免单券；反馈很好中；非必中；需有门店",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7936139.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【公众号/小程序】汇添富基金CUAM扫码活动（12-31 12:29）",
+   "category": "线报活动",
+   "quota": "奖品/金额待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7936348.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】江苏邮储银行数币加油200-20（12-31 12:43）",
+   "category": "线报活动",
+   "quota": "数币加油满200减20",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7936484.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【公众号/小程序】北京工会公众号回复新年快乐（12-31 13:03）",
+   "category": "线报活动",
+   "quota": "奖品/金额待核实",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7936636.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】邮储银联信用卡2027境外刷卡返现3%（12-31 12:32）",
+   "category": "线报活动",
+   "quota": "笔笔返3%每月每卡最高300元；当月境外满1万超出部分返7%每月最高200元",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.psbc.com/cn/grfw/yhhd/202612/t20261229_499507.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】SoSIM香港HK$33新客现金券延长（12-31 09:40）",
+   "category": "福利",
+   "quota": "官方码33back",
+   "date": "2026-12-31",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.sosimhk.com/tc/guide/mobile-port-in5A.html",
    "api": "",
    "deadline": ""
   },
@@ -852,11 +1160,11 @@
   {
    "service": "Render Hobby Free PaaS",
    "category": "服务器",
-   "quota": "Hobby Free $0永久免绑卡；512MB/750h月；闲置15min休眠",
+   "quota": "Hobby Free $0永久免绑卡；512MB/750h月；5GB带宽月；闲置15min休眠",
    "date": "2026-12-30",
    "status": "待验证",
    "claim": "注册即得",
-   "url": "",
+   "url": "https://dashboard.render.com/",
    "api": "",
    "deadline": ""
   },
@@ -885,11 +1193,11 @@
   {
    "service": "Malibu 免费1M tokens/天",
    "category": "API和公益站",
-   "quota": "glm-5.3-flash 200K【chat】",
+   "quota": "gpt-6-luna-free 25次/天、glm-5.3-flash-uncensored【chat】",
    "date": "2026-12-30",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
-   "url": "",
+   "url": "https://malibu.tech/console",
    "api": "https://api.malibu.tech/v1",
    "deadline": ""
   },
@@ -907,11 +1215,11 @@
   {
    "service": "CrowLLM",
    "category": "API和公益站",
-   "quota": "Free免绑卡11个free模型(glm-5.3-flash:free/deepseek-v4-flash:free/nemotron-ultra-550b:free等)",
+   "quota": "Free免绑卡11个free模型；直连实测9通200",
    "date": "2026-12-30",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
-   "url": "https://crowllm.com/sign-up",
+   "url": "https://crowllm.com/",
    "api": "https://crowllm.com/v1",
    "deadline": ""
   },
@@ -1215,7 +1523,7 @@
   {
    "service": "Zinn Deploy 永久免费容器托管",
    "category": "服务器",
-   "quota": "Free 1app/512MB/0.25vCPU/10GB带宽月/1GB volume+1GB Postgres",
+   "quota": "Free ctr_free $0免绑卡 1app/512MB/0.25vCPU/10GB带宽月/1GB volume+1GB Postgres",
    "date": "2026-12-30",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -2418,7 +2726,7 @@
    "date": "2026-12-30",
    "status": "已实测可用",
    "claim": "注册即得",
-   "url": "https://app.simplelogin.io/auth/register",
+   "url": "https://app.simplelogin.io/",
    "api": "",
    "deadline": ""
   },
@@ -4064,9 +4372,9 @@
   {
    "service": "LLM7.io免费chat",
    "category": "API和公益站",
-   "quota": "匿名default极小额度",
+   "quota": "无免费档；76模型全付费",
    "date": "2026-12-29",
-   "status": "待验证",
+   "status": "已结束",
    "claim": "注册即得",
    "url": "https://dash.llm7.io/",
    "api": "",
@@ -4350,11 +4658,11 @@
   {
    "service": "LLM.kiwi永久免费",
    "category": "API和公益站",
-   "quota": "永久免费；1M级auto/minimax/nemotron（registry口径）",
+   "quota": "Free永久免费免绑卡；auto自动路由【chat】",
    "date": "2026-12-29",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
-   "url": "",
+   "url": "https://llm.kiwi/dashboard",
    "api": "https://api.llm.kiwi/v1",
    "deadline": ""
   },
@@ -8440,17 +8748,6 @@
    "deadline": ""
   },
   {
-   "service": "OpenOrange免费试用",
-   "category": "API和公益站",
-   "quota": "免费试用7天US$10（用完可再领一次US$10）；含Claude/GLM/GPT/Kimi chat模型、联网/记忆搜索、Small agent computer 2vCPU/4GB、Tiny app server 1vCPU/2GB；未绑卡",
-   "date": "2026-12-24",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://app.openorange.ai/",
-   "api": "",
-   "deadline": ""
-  },
-  {
    "service": "【立减金】工行服务小程序点亮/1元破0立减金（12-24 00:23）",
    "category": "线报活动",
    "quota": "立减金金额待核实（帖称1破0）",
@@ -9514,6 +9811,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://cloud.google.com/startup",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "OpenOrange免费试用",
+   "category": "API和公益站",
+   "quota": "免费试用7天US$10（用完可再领一次US$10）；含Claude/GLM/GPT/Kimi chat模型、联网/记忆搜索、Small agent computer 2vCPU/4GB、Tiny app server 1vCPU/2GB；未绑卡",
+   "date": "2026-12-24",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://app.openorange.ai/",
    "api": "",
    "deadline": ""
   },
@@ -11025,17 +11333,6 @@
    "deadline": ""
   },
   {
-   "service": "HelioHost Johnny免费托管",
-   "category": "服务器",
-   "quota": "Johnny免费：磁盘1000MB、流量无限；域名/数据库/邮箱面板显示Unlimited",
-   "date": "2026-12-22",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://heliohost.org/",
-   "api": "",
-   "deadline": ""
-  },
-  {
    "service": "【福利】Idyoma终身高级会员限免（12-21 23:43）",
    "category": "福利",
    "quota": "语言交换App终身高级会员(原价$99.99)：不限课程/AI语音陪练",
@@ -12182,7 +12479,7 @@
   {
    "service": "Render",
    "category": "服务器",
-   "quota": "750h/月+5GB带宽",
+   "quota": "Hobby Free 750h/月+5GB带宽/月；512MB；闲置15min休眠",
    "date": "2026-12-22",
    "status": "待验证",
    "claim": "注册即得",
@@ -12983,6 +13280,17 @@
    "deadline": "2027-12-22"
   },
   {
+   "service": "HelioHost Johnny免费托管",
+   "category": "服务器",
+   "quota": "Johnny免费：磁盘1000MB、流量无限；域名/数据库/邮箱面板显示Unlimited",
+   "date": "2026-12-22",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://heliohost.org/",
+   "api": "",
+   "deadline": ""
+  },
+  {
    "service": "PostHog免费档",
    "category": "API和公益站",
    "quota": "Free: 分析1M/回放5K/flags1M/错误100K/日志10GB/邮件10K；周期2026-12-22至2027-01-21",
@@ -13100,17 +13408,6 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "",
-   "api": "",
-   "deadline": ""
-  },
-  {
-   "service": "KataBump免费Python服务器+域名",
-   "category": "服务器",
-   "quota": "",
-   "date": "2026-12-21",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://dashboard.katabump.com/dashboard",
    "api": "",
    "deadline": ""
   },
@@ -14334,6 +14631,17 @@
    "url": "https://my.dnshe.com/index.php",
    "api": "",
    "deadline": "2027-12-21"
+  },
+  {
+   "service": "KataBump免费Python服务器+域名",
+   "category": "服务器",
+   "quota": "",
+   "date": "2026-12-21",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://dashboard.katabump.com/dashboard",
+   "api": "",
+   "deadline": ""
   },
   {
    "service": "ChatAnywhere免费API",
@@ -20573,39 +20881,6 @@
    "deadline": ""
   },
   {
-   "service": "NeoHeberg 免费 VPS",
-   "category": "服务器",
-   "quota": "VPS FREE 0 Coin/月：1vCPU/512MB/5GB SSD/250GB流量/IPv6 only；Debian 13 LXC；网速上限10Mbps",
-   "date": "2026-12-17",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://dash.neoheberg.fr/login",
-   "api": "https://dash.neoheberg.fr/mcp",
-   "deadline": ""
-  },
-  {
-   "service": "InstaBox",
-   "category": "服务器",
-   "quota": "免费4vCPU/8GiB/20GiB数据盘；100GiB/月出站；闲置30分钟自动暂停；单次最长2小时（随使用增长）",
-   "date": "2026-12-17",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://dashboard.instabox.sh/machines",
-   "api": "https://api.instabox.sh/",
-   "deadline": ""
-  },
-  {
-   "service": "Simular Box Free",
-   "category": "服务器",
-   "quota": "4vCPU/8GB Box",
-   "date": "2026-12-17",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://platform.simular.ai/",
-   "api": "https://mcp.box.simular.ai/mcp",
-   "deadline": ""
-  },
-  {
    "service": "Enzonic Deploy",
    "category": "服务器",
    "quota": "Deploy免费托管200项目/140-150GB带宽；VPN免费100GB/月WireGuard 1设备50Mbit/s",
@@ -20614,6 +20889,17 @@
    "claim": "注册即得",
    "url": "https://vpn.enzonic.com/app",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NeoHeberg 免费 VPS",
+   "category": "服务器",
+   "quota": "VPS FREE 0 Coin/月：1vCPU/512MB/5GB SSD/250GB流量/IPv6 only；Debian 13 LXC；网速上限10Mbps",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://dash.neoheberg.fr/login",
+   "api": "https://dash.neoheberg.fr/mcp",
    "deadline": ""
   },
   {
@@ -20790,6 +21076,17 @@
    "claim": "联系客服发放",
    "url": "https://dashboard.9http.com/overview",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "InstaBox",
+   "category": "服务器",
+   "quota": "免费4vCPU/8GiB/20GiB数据盘；100GiB/月出站；闲置30分钟自动暂停；单次最长2小时（随使用增长）",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://dashboard.instabox.sh/machines",
+   "api": "https://api.instabox.sh/",
    "deadline": ""
   },
   {
@@ -21054,6 +21351,17 @@
    "claim": "抽奖领取",
    "url": "https://www.nodeseek.com/post-1131052-1",
    "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Simular Box Free",
+   "category": "服务器",
+   "quota": "4vCPU/8GB Box",
+   "date": "2026-12-17",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://platform.simular.ai/",
+   "api": "https://mcp.box.simular.ai/mcp",
    "deadline": ""
   },
   {
@@ -22058,17 +22366,6 @@
    "deadline": ""
   },
   {
-   "service": "Altare 免费服务器",
-   "category": "服务器",
-   "quota": "Debian13 4GiB/125%CPU/15GiB；Always Free无到期",
-   "date": "2026-12-14",
-   "status": "已实测可用",
-   "claim": "注册即得",
-   "url": "https://console.altare.gg/",
-   "api": "",
-   "deadline": ""
-  },
-  {
    "service": "OpenAI Codex for OSS",
    "category": "API和公益站",
    "quota": "入选给 6 个月 ChatGPT Pro（含 Codex）+ Codex Security 条件访问 + API credits",
@@ -22197,6 +22494,17 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Altare 免费服务器",
+   "category": "服务器",
+   "quota": "Debian13 4GiB/125%CPU/15GiB；Always Free无到期",
+   "date": "2026-12-14",
+   "status": "已实测可用",
+   "claim": "注册即得",
+   "url": "https://console.altare.gg/",
    "api": "",
    "deadline": ""
   },
