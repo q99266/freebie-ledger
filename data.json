@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "count": 2335,
+ "count": 2347,
  "items": [
   {
    "service": "【立减金】支付宝银行卡抽立减金5次最低2元（01-01 00:01）",
@@ -1957,6 +1957,138 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/xiaodigu/7952172.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】美团零元小食券码（01-01 20:39）",
+   "category": "线报活动",
+   "quota": "美团零元小食券码；面额/门槛待核实",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7952628.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】中国移动年度通信人设对暗号抽iPhone Duo（01-01 20:51）",
+   "category": "线报活动",
+   "quota": "移动App解锁2026年度通信人设后输入暗号参与抽iPhone Duo；非必中",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-490717.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "MIOSA每月$1循环托管额度（01-01）",
+   "category": "服务器",
+   "quota": "每月$1循环托管额度；未核官网",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "xevopay.ru称每天1000万token（01-01）",
+   "category": "API和公益站",
+   "quota": "须Google登录；可信度低",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "NoTrack首个密钥送$0.50/7天（01-01）",
+   "category": "API和公益站",
+   "quota": "首个密钥送$0.50；有效期7天",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】南京工行30-5（01-01 20:38）",
+   "category": "线报活动",
+   "quota": "南京工行30减5立减金",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】淘宝页面领2元红包（01-01 20:43）",
+   "category": "线报活动",
+   "quota": "淘宝页面领2元红包",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】建行付0.01得微信立减金限宁波（01-01 20:44）",
+   "category": "线报活动",
+   "quota": "建行付0.01元得微信立减金；限宁波",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】卫龙3kg礼包抽免单（01-01 20:54）",
+   "category": "线报活动",
+   "quota": "卫龙3kg礼包抽免单；非必中",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】浦发2027新客礼转1000领10元立减金（01-01 20:52）",
+   "category": "线报活动",
+   "quota": "浦发App转入1000元领10元立减金；帖称不用新客也可领",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7952736.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【积分】工行乐园新年迎好运心愿树邀3人得3000i豆（01-01 21:12）",
+   "category": "线报活动",
+   "quota": "工行App搜乐园-新年迎好运；心愿树邀3人得3000i豆",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7952894.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【消费券】淘宝闪购页面领10元无门槛+盒马10-15元无门槛（01-01 21:34）",
+   "category": "线报活动",
+   "quota": "淘宝闪购页面领10元无门槛券；盒马10-15元无门槛券",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7953094.html",
    "api": "",
    "deadline": ""
   },
@@ -14371,11 +14503,11 @@
   {
    "service": "PC Place免费云电脑100小时/月（12-22 05:35）",
    "category": "服务器",
-   "quota": "1GB内存/10GB盘；每月100运行小时；闲置15分钟休眠",
+   "quota": "邮箱注册免费$3额度免绑卡；1核1GB内存/10GB磁盘；约30天",
    "date": "2026-12-22",
-   "status": "待验证",
+   "status": "已实测可用",
    "claim": "注册即得",
-   "url": "https://pc.place/free",
+   "url": "https://app.pc.place/",
    "api": "",
    "deadline": ""
   },
