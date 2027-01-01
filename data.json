@@ -1,7 +1,40 @@
 {
- "updated": "2027-01-01",
- "count": 2355,
+ "updated": "2027-01-02",
+ "count": 2358,
  "items": [
+  {
+   "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
+   "category": "线报活动",
+   "quota": "抖音心动1001夜任务；奖品/截止待核实",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7954457.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】中信银行十连抽有水（01-02 00:05）",
+   "category": "线报活动",
+   "quota": "中信银行十连抽有水；奖品待核实",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7954380.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】广东中行卡3次10-3立减（01-02 00:10）",
+   "category": "线报活动",
+   "quota": "广东中行卡3次10-3立减；限广东中行卡",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7954419.html",
+   "api": "",
+   "deadline": ""
+  },
   {
    "service": "【立减金】支付宝银行卡抽立减金5次最低2元（01-01 00:01）",
    "category": "线报活动",
