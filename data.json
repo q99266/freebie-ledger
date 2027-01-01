@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "count": 2333,
+ "count": 2335,
  "items": [
   {
    "service": "【立减金】支付宝银行卡抽立减金5次最低2元（01-01 00:01）",
@@ -1935,6 +1935,28 @@
    "status": "已实测可用",
    "claim": "注册即得",
    "url": "https://cloakbrowser.dev/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【消费券】抖音每天领年终专属大额消费券（01-01 19:47）",
+   "category": "线报活动",
+   "quota": "抖音每天领年终专属大额消费券；金额未明示；口令打开抖音参与",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7952114.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】浦发快捷支付领6元立减金（01-01 19:53）",
+   "category": "线报活动",
+   "quota": "浦发快捷支付领6元立减金；需在活动页领取",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7952172.html",
    "api": "",
    "deadline": ""
   },
