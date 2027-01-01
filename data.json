@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "count": 2351,
+ "count": 2355,
  "items": [
   {
    "service": "【立减金】支付宝银行卡抽立减金5次最低2元（01-01 00:01）",
@@ -2133,6 +2133,50 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7953833.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】蚂蚁阿福新人任务领6元红包+3张问诊券（01-01 22:34）",
+   "category": "线报活动",
+   "quota": "蚂蚁阿福新人任务领6元红包+3张问诊券；详帖称到1月5日；任务涉上传体检/病历图片；勿上传真实医疗资料；反馈有完成未给红包",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7953908.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】OPPO手机钱包活动领10元（01-01 23:04）",
+   "category": "线报活动",
+   "quota": "门槛/截止待核实",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/huluxia/7953955.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】广西法制日报社答题抽奖（01-01 23:04）",
+   "category": "线报活动",
+   "quota": "广西法制日报社答题抽奖；奖品/截止待核实",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/huluxia/7953918.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】中行万事有礼哔哩哔哩万事达卡活动（01-01 23:42）",
+   "category": "线报活动",
+   "quota": "中行万事有礼哔哩哔哩万事达卡活动；奖品/门槛/截止待核实",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kuan/7954159.html",
    "api": "",
    "deadline": ""
   },
