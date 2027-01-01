@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "count": 2327,
+ "count": 2330,
  "items": [
   {
    "service": "【立减金】支付宝银行卡抽立减金5次最低2元（01-01 00:01）",
@@ -1869,6 +1869,39 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】兴业银行信用卡首绑支付宝最高188元绑卡礼包（01-01 17:02）",
+   "category": "线报活动",
+   "quota": "兴业银行信用卡首绑支付宝最高188元绑卡礼包",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://new.xianbao.fun/haodan/7950782.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】微信抽微博SVIP天卡或口罩（01-01 17:23）",
+   "category": "线报活动",
+   "quota": "微信抽微博SVIP天卡或口罩",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://iehou.com/xianbao-490682.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】平安金橙月月瓜分可领取（01-01 17:26）",
+   "category": "线报活动",
+   "quota": "平安金橙月月瓜分；金额待核实",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/xianbao-490683.htm",
    "api": "",
    "deadline": ""
   },
