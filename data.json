@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "count": 2330,
+ "count": 2333,
  "items": [
   {
    "service": "【立减金】支付宝银行卡抽立减金5次最低2元（01-01 00:01）",
@@ -1902,6 +1902,39 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://iehou.com/xianbao-490683.htm",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】农行微信扫码领3.88元立减金（01-01 19:30）",
+   "category": "线报活动",
+   "quota": "农行微信扫码领3.88元立减金",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7951982.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】抖音钱包保险领1-3元立减券（01-01 19:31）",
+   "category": "线报活动",
+   "quota": "",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7951979.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东搜胶个朋友抽100-50券（01-01 19:40）",
+   "category": "线报活动",
+   "quota": "京东搜胶个朋友抽100-50券；Plus可叠200-20券",
+   "date": "2027-01-01",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kuan/7952049.html",
    "api": "",
    "deadline": ""
   },
