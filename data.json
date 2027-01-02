@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2446,
+ "count": 2448,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -912,6 +912,28 @@
    "status": "待验证",
    "claim": "需审核验证",
    "url": "https://new.xianbao.fun/weibo/7961679.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【实物】必胜客x喜羊羊打卡领联名亚克力周边（01-02 22:50）",
+   "category": "线报活动",
+   "quota": "喜羊羊与灰太狼联名亚克力周边；先到先得",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7962032.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】百度APP搜「这题我会」答题每天几毛钱（01-02 22:35）",
+   "category": "线报活动",
+   "quota": "每天几毛钱；1月2日答案C:15分钟",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7961935.html",
    "api": "",
    "deadline": ""
   },
