@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2402,
+ "count": 2404,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -428,6 +428,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/haodan/7958174.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】湖南电信公众号久伴有礼领5元话费（01-02 14:44）",
+   "category": "线报活动",
+   "quota": "5元话费（试试领取；非必得）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【话费】移动APP首页抽666元话费（01-02 14:46）",
+   "category": "线报活动",
+   "quota": "抽666元话费（抽奖非必中）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "",
    "api": "",
    "deadline": ""
   },
