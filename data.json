@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2404,
+ "count": 2408,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -450,6 +450,50 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】微信零钱免费提现额度（01-02 15:09）",
+   "category": "线报活动",
+   "quota": "微信零钱免费提现额度（额度待核实）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7958679.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】益禾堂周末抽5000份1元喝（01-02 15:37）",
+   "category": "线报活动",
+   "quota": "抽5000份1元喝（非必中）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/weibo/7958900.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】柚子充值返回弹工行立减金约0.5元（01-02 15:22）",
+   "category": "线报活动",
+   "quota": "每次约0.5元立减金（帖称弹10次）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7958791.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】淘宝搜好运领金币得100至10万淘金币（01-02 15:32）",
+   "category": "线报活动",
+   "quota": "100至10万淘金币",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "签到任务",
+   "url": "https://new.xianbao.fun/kanong/7958919.html",
    "api": "",
    "deadline": ""
   },
