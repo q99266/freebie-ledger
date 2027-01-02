@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2386,
+ "count": 2389,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -263,6 +263,28 @@
    "status": "待验证",
    "claim": "抽奖领取",
    "url": "https://new.xianbao.fun/weibo/7957152.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【网盘扩容】115新年祝福长期空间18T（01-02 12:09）",
+   "category": "线报活动",
+   "quota": "长期空间18T（帖称统一发放）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7957372.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】中行羊年月有好礼人人1元（01-02 12:27）",
+   "category": "线报活动",
+   "quota": "人人1元（形式待核实）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xinzuanba/7957529.html",
    "api": "",
    "deadline": ""
   },
@@ -7931,6 +7953,17 @@
    "claim": "注册即得",
    "url": "https://llm.kiwi/dashboard",
    "api": "https://api.llm.kiwi/v1",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】兴业新春马拉松最高627元立减金（12-29 21:59）",
+   "category": "线报活动",
+   "quota": "最高627元立减金",
+   "date": "2026-12-29",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7957524.html",
+   "api": "",
    "deadline": ""
   },
   {
