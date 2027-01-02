@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2417,
+ "count": 2423,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -593,6 +593,72 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/xiaodigu/7959443.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Monmi永久免费最小服务",
+   "category": "服务器",
+   "quota": "账单实证$0；悉尼IP（帖称）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Dataship 30GB加密云盘",
+   "category": "网盘",
+   "quota": "30GB永久免费不用绑卡（帖称）；本地AES-256加密；24词恢复密钥丢失文件无法找回",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://dataship.xyz/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Dial美国虚拟号$5赠金",
+   "category": "其他",
+   "quota": "送$5赠金、号码$1.5/月、不绑卡（帖称）；短信需10DLC注册$25/次等3-5工作日；接电话可用收验证码别急",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://getdial.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】Grok社区大使招募",
+   "category": "福利",
+   "quota": "入选免费Grok Ultra（原价$200/月）+活动经费/周边；年满18无粉丝/学历要求；名额有限截止未明示（帖称）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://grok.com/community/ambassadors",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】ATK New Year Lucky Draw",
+   "category": "抽奖",
+   "quota": "奖品含ATK Phantom/A9 Air+/Ghost Extreme鼠标、RS7 Air/Yogo75键盘等；门槛/截止帖内未明示",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://wn.nr/w2gKZJs",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "阿里云国际站$200云额度",
+   "category": "服务器",
+   "quota": "$200无最低消费有效期60天可用于ECS/AI（帖称）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://www.alibabacloud.com/en/campaign/smb-coupon",
    "api": "",
    "deadline": ""
   },
