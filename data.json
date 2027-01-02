@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2451,
+ "count": 2453,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -956,6 +956,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/mianfei/7962238.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】BitsFlowCloud东京VPS免费1年（01-02 22:45）",
+   "category": "抽奖",
+   "quota": "TYO-NY27-L 4核/4GB/40GB NVMe/4TB月流量；1名；官方价¥619/年",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/gwvpsceping/status/2139372438186254531",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】e2x API额度30天每天10人$40（01-02 19:19）",
+   "category": "API和公益站",
+   "quota": "总$12k e2x credits；每天10人各$40；Day1前5真实回复即时中、另5人24h随机抽",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://x.com/yusufmakes/status/2139320651118678273",
    "api": "",
    "deadline": ""
   },
