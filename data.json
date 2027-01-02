@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2434,
+ "count": 2436,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -780,6 +780,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/kanong/7961009.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】汕头惠民保发送元旦福利抽奖（01-02 20:38）",
+   "category": "线报活动",
+   "quota": "奖品未明示",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/kanong/7961109.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】交行千元资产领福利三档抽奖（01-02 20:54）",
+   "category": "线报活动",
+   "quota": "奖品未明示；千元/1万/5万三档",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/xiaodigu/7961233.html",
    "api": "",
    "deadline": ""
   },
