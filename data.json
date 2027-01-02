@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2443,
+ "count": 2446,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -162,7 +162,7 @@
    "quota": "免费档免绑卡每月900 GB-minutes（128MB规格常驻约120小时、闲置约5分钟缩零、单请求30秒上限）；美区机房线非家宽",
    "date": "2027-01-02",
    "status": "待验证",
-   "claim": "注册即得",
+   "claim": "需审核验证",
    "url": "https://x.com/404jsh/status/2139009376887419278",
    "api": "",
    "deadline": ""
@@ -879,6 +879,39 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/kuan/7961525.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【福利】苏州招行财富登高礼又能做（01-02 22:10）",
+   "category": "线报活动",
+   "quota": "招商银行苏州财富登高礼复现可做；奖品/资产门槛/截止待核实；限苏州",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7961783.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【消费券】美团民宿200元券包20/30/50/100无门槛立减（01-02 22:02）",
+   "category": "线报活动",
+   "quota": "美团民宿特惠7折起；200元券包含20/30/50/100各一张无门槛立减；是否需付费购券/门槛待核实；不付费参与",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7961731.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【免单】美团签到3/7天必得奶茶免单卡/2元免单卡（01-02 21:54）",
+   "category": "线报活动",
+   "quota": "22:07帖称重新开放但缩水、签7天必得2元免单卡可兑换",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "需审核验证",
+   "url": "https://new.xianbao.fun/weibo/7961679.html",
    "api": "",
    "deadline": ""
   },
@@ -2639,7 +2672,7 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://botcf.com/",
-   "api": "",
+   "api": "https://botcf.com/v1",
    "deadline": "2027-01-03"
   },
   {
@@ -3041,7 +3074,7 @@
   {
    "service": "Salgrouter 注册送$12",
    "category": "API和公益站",
-   "quota": "",
+   "quota": "官网实显注册后账户内$8.00（非巡检传闻$12）",
    "date": "2027-01-01",
    "status": "待验证",
    "claim": "签到任务",
@@ -3063,7 +3096,7 @@
   {
    "service": "FJ域名1000个PSL额度兑换码",
    "category": "域名",
-   "quota": "fanfankp称发1000个PSL额度兑换码先到先得、每人限1次；兑换页划找兑换码(码在原汇总帖)",
+   "quota": "fanfankp称发1000个PSL额度兑换码先到先得、每人限1次",
    "date": "2027-01-01",
    "status": "待验证",
    "claim": "注册即得",
@@ -6090,7 +6123,7 @@
    "category": "域名",
    "quota": "Free $0永久免绑卡 1域名/25别名/500转发封/天；无SMTP",
    "date": "2026-12-30",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "注册即得",
    "url": "https://app.improvmx.com/",
    "api": "",
@@ -12644,7 +12677,7 @@
   {
    "service": "OpenOrange免费试用",
    "category": "API和公益站",
-   "quota": "试用US$10未用（用完后才可领免费US$10 top-up）；含chat模型、Small agent computer 2vCPU/4GB、Tiny app server 1vCPU/2GB；未绑卡",
+   "quota": "用完后才可领免费US$10 top-up；含chat模型、Small agent computer 2vCPU/4GB、Tiny app server 1vCPU/2GB；未绑卡",
    "date": "2026-12-24",
    "status": "已实测可用",
    "claim": "注册即得",
@@ -17310,7 +17343,7 @@
    "category": "服务器",
    "quota": "",
    "date": "2026-12-21",
-   "status": "已实测可用",
+   "status": "待验证",
    "claim": "注册即得",
    "url": "https://dashboard.katabump.com/dashboard",
    "api": "",
@@ -26746,7 +26779,7 @@
   {
    "service": "Solare",
    "category": "服务器",
-   "quota": "实例golden-drift Singapore 04 KVM Debian 12 1核/5GB/25GB在线；未扣Sun未绑卡",
+   "quota": "实例golden-drift Singapore KVM 1核/5GB/25GB；未绑卡",
    "date": "2026-12-12",
    "status": "已实测可用",
    "claim": "签到任务",
