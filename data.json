@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2392,
+ "count": 2402,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -269,7 +269,7 @@
   {
    "service": "【网盘扩容】115新年祝福长期空间18T（01-02 12:09）",
    "category": "线报活动",
-   "quota": "长期空间18T（帖称统一发放）",
+   "quota": "长期空间18T起；按账户年限最高90TB（满1年5TB；新用户也有；X帖口径）",
    "date": "2027-01-02",
    "status": "待验证",
    "claim": "注册即得",
@@ -318,6 +318,116 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/xiaodigu/7957701.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Unikraft Cloud Hobby免费档",
+   "category": "服务器",
+   "quota": "永久免费：运行实例合计2个/2vCPU/4GiB；待机5个；存储8GiB；镜像10GiB；scale-to-zero",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://unikraft.com/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "River AI免费模型",
+   "category": "API和公益站",
+   "quota": "免费模型Kimi 3.1 Pro/DeepSeek V4.1 Flash；限时Claude Opus 5.6等",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://river.ai/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】Attack Shark V2 AIR鼠标giveaway（01-01 22:03）",
+   "category": "抽奖",
+   "quota": "V2 AIR鼠标（帖内标签口径）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://wn.nr/x9zTCjy",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】平安口袋支付会员立减金礼包（01-02 13:16）",
+   "category": "线报活动",
+   "quota": "立减金礼包（金额未明示；待核实）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7957856.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【红包】闪购膨胀18.8元红包（01-02 13:31）",
+   "category": "线报活动",
+   "quota": "18.8元膨胀红包（酷安自测）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kuan/7957961.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】高德地图医院停车券领10-20元支付宝余额（01-02 13:37）",
+   "category": "线报活动",
+   "quota": "部分地区有）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://iehou.com/",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【白嫖】微信提现笔笔省中行转账3000得5000提现券（01-02 13:42）",
+   "category": "线报活动",
+   "quota": "5000元银行提现券额度（工行也有；帖称）",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/xiaodigu/7958043.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】厦门建行惠省钱0.99元购10元立减（01-02 14:05）",
+   "category": "线报活动",
+   "quota": "0.99元购买10元立减金；限厦门建行/有道具自测",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/kanong/7958206.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】邮政手机银行营业厅签约抽立减金必得（01-02 14:18）",
+   "category": "线报活动",
+   "quota": "签约抽立减金必得；金额待核实",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/huluxia/7958320.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】工行信用卡邀请好友得刷卡金（01-02 14:00）",
+   "category": "线报活动",
+   "quota": "邀请好友得刷卡金；金额/门槛待核实",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/haodan/7958174.html",
    "api": "",
    "deadline": ""
   },
