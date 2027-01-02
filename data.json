@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2374,
+ "count": 2379,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -131,6 +131,61 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://hyperbrowser.ai/pricing",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】农行消费礼天天返现周末惊喜抽奖（01-02 08:30）",
+   "category": "线报活动",
+   "quota": "奖品/金额未明示；周末惊喜抽奖",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://www.zhuanyes.com/xianbao/733596.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【银行立减金】邮储信用卡20元福利4张5元支付宝立减金（01-02 08:57）",
+   "category": "线报活动",
+   "quota": "4张5元支付宝立减金共20元；自测有无",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://www.zhuanyes.com/xianbao/733598.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "Catalyst by Zoho AppSail免费档",
+   "category": "服务器",
+   "quota": "免费档免绑卡每月900 GB-minutes（128MB规格常驻约120小时、闲置约5分钟缩零、单请求30秒上限）；美区机房线非家宽",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/404jsh/status/2139009376887419278",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】Binance USD1持仓活动（01-01 22:16）",
+   "category": "线报活动",
+   "quota": "持有≥0.01 USD1按每日最低小时快照计周奖励；APR浮动未公布（示例20%下100 USD1约0.38/周）；美英加日俄及多欧洲国家排除",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://x.com/WuRichard_/status/2139002869470679407",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【抽奖】京东超市向前冲抽最高1111元超市卡（01-02 09:25）",
+   "category": "线报活动",
+   "quota": "最高1111元超市卡",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "抽奖领取",
+   "url": "https://new.xianbao.fun/iqnew/7204888.html",
    "api": "",
    "deadline": ""
   },
