@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2448,
+ "count": 2450,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -934,6 +934,28 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/weibo/7961935.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【立减金】山东工行0点立减券收款/转账/还款（01-02 23:34）",
+   "category": "线报活动",
+   "quota": "收款3000-5/1000-2、转账3000-3、还款1000-4/500-2若干次",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/zuankeba/7962332.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】猴哥记账导入账单免费领0.5-7.5元（01-02 23:12）",
+   "category": "线报活动",
+   "quota": "0.5-7.5元",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/mianfei/7962238.html",
    "api": "",
    "deadline": ""
   },
