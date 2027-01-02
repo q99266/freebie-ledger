@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-02",
- "count": 2432,
+ "count": 2433,
  "items": [
   {
    "service": "【抽奖】抖音心动1001夜任务（01-02 00:14）",
@@ -758,6 +758,17 @@
    "status": "待验证",
    "claim": "注册即得",
    "url": "https://new.xianbao.fun/kanong/7960407.html",
+   "api": "",
+   "deadline": ""
+  },
+  {
+   "service": "【现金】大众点评真探官本月次数刷新惊喜大礼包反馈50元（01-02 19:33）",
+   "category": "线报活动",
+   "quota": "惊喜大礼包有反馈50元；非必得",
+   "date": "2027-01-02",
+   "status": "待验证",
+   "claim": "注册即得",
+   "url": "https://new.xianbao.fun/weibo/7960624.html",
    "api": "",
    "deadline": ""
   },
